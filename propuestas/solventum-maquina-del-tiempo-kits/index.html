@@ -193,6 +193,28 @@
     .badge span { font-size: 10px; }
   }
 </style>
+<style>
+  .sm-dec { background:#050B0A; padding:clamp(56px,8vw,96px) 0; border-top:1px solid #1C3A34; }
+  .sm-dec .sm-dec-wrap { width:min(1120px, calc(100% - 40px)); margin:0 auto; }
+  .sm-dec .sm-dec-eb { font-size:12px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:#05DD4D; margin:0 0 10px; }
+  .sm-dec h2 { font-family:var(--display, inherit); font-size:clamp(28px,4vw,44px); line-height:1.1; color:#EEF4F2; margin:0 0 12px; font-weight:600; }
+  .sm-dec .sm-dec-lead { color:#B9C7C3; font-size:16px; line-height:1.55; max-width:68ch; margin:0; }
+  .sm-dec .sm-dec-pdf { display:inline-block; margin-top:20px; padding:12px 24px; border-radius:999px; border:1.5px solid #05DD4D; color:#05DD4D; font-weight:700; text-decoration:none; font-size:15px; }
+  .sm-dec .sm-dec-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:clamp(28px,4vw,40px); }
+  .sm-dec .sm-dec-opt { background:#0A2621; border:1px solid #1C3A34; border-radius:18px; padding:26px; display:flex; flex-direction:column; gap:10px; }
+  .sm-dec .sm-dec-opt.ok { background:#01332B; border-color:#01332B; }
+  .sm-dec .sm-dec-n { width:36px; height:36px; border-radius:50%; display:grid; place-items:center; font-weight:700; background:#1C3A34; color:#05DD4D; }
+  .sm-dec .ok .sm-dec-n { background:#05DD4D; color:#01332B; }
+  .sm-dec h3 { font-family:var(--display, inherit); font-size:21px; font-weight:600; color:#EEF4F2; margin:0; }
+  .sm-dec .ok h3 { color:#EEF4F2; }
+  .sm-dec .sm-dec-opt p { color:#B9C7C3; font-size:15px; line-height:1.5; margin:0; flex:1; }
+  .sm-dec .ok p { color:#B9C7C3; }
+  .sm-dec .sm-dec-btn { align-self:flex-start; margin-top:6px; padding:12px 22px; border-radius:999px; border:1.5px solid #05DD4D; color:#05DD4D; font-weight:700; text-decoration:none; font-size:15px; }
+  .sm-dec .ok .sm-dec-btn { background:#05DD4D; border-color:#05DD4D; color:#01332B; }
+  @media (max-width:860px) { .sm-dec .sm-dec-grid { grid-template-columns:1fr; } }
+  @media print { .sm-dec { display:none !important; } }
+</style>
+<style>@media print { @page { size: 1280px 1810px; margin: 0; } * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; } }</style>
 </head>
 <body>
 
@@ -534,6 +556,36 @@
     </div>
   </section>
 </main>
+
+<!-- Decisión del cliente: aceptar, pedir ajustes o rechazar (correo a experienciasimone@gmail.com y proyectos@experienciasimone.com) -->
+<section class="sm-dec" id="decision">
+  <div class="sm-dec-wrap">
+    <p class="sm-dec-eb">Siguiente paso</p>
+    <h2>¿Cómo seguimos?</h2>
+    <p class="sm-dec-lead">Elija una de estas tres opciones. Cada botón abre un correo listo para enviar a experienciasimone@gmail.com y proyectos@experienciasimone.com, así su respuesta llega a los dos.</p>
+    <a class="sm-dec-pdf" href="propuesta-simone-solventum-maquina-del-tiempo-kits.pdf" download>Descargar la propuesta en PDF</a>
+    <div class="sm-dec-grid">
+      <div class="sm-dec-opt ok">
+        <span class="sm-dec-n">1</span>
+        <h3>Aceptar la propuesta</h3>
+        <p>Envíenos la orden de compra para iniciar.</p>
+        <a class="sm-dec-btn" href="mailto:experienciasimone@gmail.com,proyectos@experienciasimone.com?subject=Aprobaci%C3%B3n%20%C2%B7%20M%C3%A1quina%20del%20Tiempo%20%C2%B7%20Kits%20%C2%B7%20Solventum&amp;body=Hola%2C%20Nathalia%3A%0A%0AAprobamos%20la%20propuesta%20M%C3%A1quina%20del%20Tiempo%20%C2%B7%20Kits%20%C2%B7%20Solventum.%20Adjuntamos%20la%20orden%20de%20compra.%0A%0ANombre%3A%0ACargo%3A%0ATel%C3%A9fono%3A%0A">Aceptar y enviar orden de compra</a>
+      </div>
+      <div class="sm-dec-opt">
+        <span class="sm-dec-n">2</span>
+        <h3>Pedir ajustes</h3>
+        <p>Cuéntenos qué ajustar por temas logísticos, presupuestales o metodológicos y le enviamos una nueva versión.</p>
+        <a class="sm-dec-btn" href="mailto:experienciasimone@gmail.com,proyectos@experienciasimone.com?subject=Ajustes%20a%20la%20propuesta%20%C2%B7%20M%C3%A1quina%20del%20Tiempo%20%C2%B7%20Kits%20%C2%B7%20Solventum&amp;body=Hola%2C%20Nathalia%3A%0A%0AQueremos%20ajustar%20la%20propuesta%20M%C3%A1quina%20del%20Tiempo%20%C2%B7%20Kits%20%C2%B7%20Solventum.%0A%0ATipo%20de%20ajuste%20%28log%C3%ADstico%2C%20presupuestal%20o%20metodol%C3%B3gico%29%3A%0A%0AQu%C3%A9%20necesitamos%20cambiar%3A%0A%0ANombre%3A%0ACargo%3A%0ATel%C3%A9fono%3A%0A">Solicitar ajustes</a>
+      </div>
+      <div class="sm-dec-opt">
+        <span class="sm-dec-n">3</span>
+        <h3>Rechazar la propuesta</h3>
+        <p>Déjenos sus comentarios sobre el motivo. Nos ayudan a mejorar y a hacer seguimiento.</p>
+        <a class="sm-dec-btn" href="mailto:experienciasimone@gmail.com,proyectos@experienciasimone.com?subject=Propuesta%20no%20aprobada%20%C2%B7%20M%C3%A1quina%20del%20Tiempo%20%C2%B7%20Kits%20%C2%B7%20Solventum&amp;body=Hola%2C%20Nathalia%3A%0A%0AEn%20esta%20ocasi%C3%B3n%20no%20vamos%20a%20avanzar%20con%20la%20propuesta%20M%C3%A1quina%20del%20Tiempo%20%C2%B7%20Kits%20%C2%B7%20Solventum.%0A%0AMotivo%3A%0A%0AComentarios%3A%0A%0ANombre%3A%0ACargo%3A%0A">Rechazar y dejar comentarios</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- Datos de la oferta (fecha de emisión, NIT, teléfono, validez) -->
 <style>
