@@ -44,3 +44,4 @@
 @media (max-width:860px) { .sm-dec-grid { grid-template-columns:1fr; } }
 @media (max-width:520px) { .sm-dec-row { grid-template-columns:1fr; } }
 @media print { .sm-dec, .sm-dec-modal { display:none !important; } }
+.sm-dec-done { margin:18px 0 0; padding:14px 18px; border-radius:12px; background:var(--d-okbg); color:var(--d-okink); font-weight:700; font-size:15px; max-width:68ch; }
