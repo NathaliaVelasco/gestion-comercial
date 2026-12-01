@@ -1,0 +1,46 @@
+/* Sección final "¿Cómo seguimos?" — compartida por todas las propuestas de Simoné.
+   Cada página define los colores en .sm-dec con variables --d-* */
+.sm-dec { background:var(--d-bg); padding:clamp(56px,8vw,96px) 0; border-top:1px solid var(--d-line); }
+.sm-dec-wrap { width:min(1120px, calc(100% - 40px)); margin:0 auto; }
+.sm-dec-eb { font-size:12px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--d-outline); margin:0 0 10px; }
+.sm-dec h2 { font-family:var(--display, inherit); font-size:clamp(28px,4vw,44px); line-height:1.1; color:var(--d-ink); margin:0 0 12px; font-weight:600; }
+.sm-dec-lead { color:var(--d-body); font-size:16px; line-height:1.55; max-width:68ch; margin:0; }
+.sm-dec-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:clamp(28px,4vw,40px); }
+.sm-dec-opt { background:var(--d-card); border:1px solid var(--d-line); border-radius:18px; padding:26px; display:flex; flex-direction:column; gap:10px; }
+.sm-dec-opt.ok { background:var(--d-okbg); border-color:var(--d-okbg); }
+.sm-dec-n { width:36px; height:36px; border-radius:50%; display:grid; place-items:center; font-weight:700; background:var(--d-num); color:var(--d-numink); }
+.sm-dec-opt.ok .sm-dec-n { background:var(--d-btn); color:var(--d-btnink); }
+.sm-dec h3 { font-family:var(--display, inherit); font-size:21px; font-weight:600; color:var(--d-ink); margin:0; }
+.sm-dec-opt.ok h3 { color:var(--d-okink); }
+.sm-dec-opt p { color:var(--d-body); font-size:15px; line-height:1.5; margin:0; flex:1; }
+.sm-dec-opt.ok p { color:var(--d-okbody); }
+.sm-dec-btn { align-self:flex-start; margin-top:6px; padding:12px 22px; border-radius:999px; border:1.5px solid var(--d-outline); background:transparent; color:var(--d-outline); font:inherit; font-weight:700; font-size:15px; text-decoration:none; cursor:pointer; }
+.sm-dec-opt.ok .sm-dec-btn { background:var(--d-btn); border-color:var(--d-btn); color:var(--d-btnink); }
+.sm-dec-pdf { align-self:flex-start; color:var(--d-okink); font-size:14px; font-weight:700; text-decoration:underline; text-underline-offset:3px; }
+.sm-dec-pdf::before { content:"↓ "; }
+/* Ventana */
+.sm-dec-modal { border:0; padding:0; border-radius:20px; width:min(560px, calc(100% - 24px)); max-height:calc(100% - 24px); background:var(--d-card); color:var(--d-ink); box-shadow:0 24px 60px rgba(0,0,0,.35); }
+.sm-dec-modal::backdrop { background:rgba(10,14,12,.6); }
+.sm-dec-form { padding:28px; display:flex; flex-direction:column; gap:14px; }
+.sm-dec-form h3 { font-size:24px; margin:0; }
+.sm-dec-form .sm-dec-sub { color:var(--d-body); font-size:14px; line-height:1.5; margin:0; }
+.sm-dec-form label { display:flex; flex-direction:column; gap:6px; font-size:13px; font-weight:700; color:var(--d-ink); }
+.sm-dec-form input, .sm-dec-form textarea { box-sizing:border-box; width:100%; min-width:0; font:inherit; font-size:15px; font-weight:400; padding:11px 13px; border-radius:10px; border:1px solid var(--d-line); background:var(--d-bg); color:var(--d-ink); }
+.sm-dec-form textarea { min-height:110px; resize:vertical; }
+.sm-dec-row { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.sm-dec-checks { display:flex; flex-wrap:wrap; gap:8px; border:0; padding:0; margin:0; }
+.sm-dec-checks legend { font-size:13px; font-weight:700; margin-bottom:6px; padding:0; }
+.sm-dec-checks label input { width:auto; }
+.sm-dec-checks label { flex-direction:row; align-items:center; gap:6px; font-weight:400; font-size:14px; padding:8px 12px; border:1px solid var(--d-line); border-radius:999px; cursor:pointer; }
+.sm-dec-send { border-top:1px solid var(--d-line); padding-top:14px; display:flex; flex-direction:column; gap:10px; }
+.sm-dec-send p { margin:0; font-size:13px; font-weight:700; color:var(--d-ink); }
+.sm-dec-send .btns { display:flex; flex-wrap:wrap; gap:8px; }
+.sm-dec-send button { font:inherit; font-size:14px; font-weight:700; padding:11px 18px; border-radius:999px; border:1.5px solid var(--d-outline); background:transparent; color:var(--d-outline); cursor:pointer; }
+.sm-dec-send button.main { background:var(--d-btn); border-color:var(--d-btn); color:var(--d-btnink); }
+.sm-dec-send p.sm-dec-note { font-weight:400; font-size:12px; color:var(--d-body); margin:0; line-height:1.45; }
+.sm-dec-err { color:#C0392B; font-size:13px; font-weight:700; margin:0; display:none; }
+.sm-dec-close { position:absolute; top:14px; right:16px; width:34px; height:34px; border-radius:50%; border:1px solid var(--d-line); background:transparent; color:var(--d-ink); font-size:18px; cursor:pointer; }
+.sm-dec-toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:#1c1c1c; color:#fff; padding:12px 18px; border-radius:999px; font-size:14px; z-index:9999; display:none; }
+@media (max-width:860px) { .sm-dec-grid { grid-template-columns:1fr; } }
+@media (max-width:520px) { .sm-dec-row { grid-template-columns:1fr; } }
+@media print { .sm-dec, .sm-dec-modal { display:none !important; } }

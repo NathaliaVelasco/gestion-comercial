@@ -226,27 +226,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   .meta{text-align:left}
 }
 </style>
-<style>
-  .sm-dec { background:#F7F2E8; padding:clamp(56px,8vw,96px) 0; border-top:1px solid #DCD3BF; }
-  .sm-dec .sm-dec-wrap { width:min(1120px, calc(100% - 40px)); margin:0 auto; }
-  .sm-dec .sm-dec-eb { font-size:12px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:#8A3200; margin:0 0 10px; }
-  .sm-dec h2 { font-family:var(--display, inherit); font-size:clamp(28px,4vw,44px); line-height:1.1; color:#2E300C; margin:0 0 12px; font-weight:600; }
-  .sm-dec .sm-dec-lead { color:#4A4C2E; font-size:16px; line-height:1.55; max-width:68ch; margin:0; }
-  .sm-dec .sm-dec-pdf { display:inline-block; margin-top:20px; padding:12px 24px; border-radius:999px; border:1.5px solid #8A3200; color:#8A3200; font-weight:700; text-decoration:none; font-size:15px; }
-  .sm-dec .sm-dec-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:clamp(28px,4vw,40px); }
-  .sm-dec .sm-dec-opt { background:#FFFDF8; border:1px solid #DCD3BF; border-radius:18px; padding:26px; display:flex; flex-direction:column; gap:10px; }
-  .sm-dec .sm-dec-opt.ok { background:#373A0E; border-color:#373A0E; }
-  .sm-dec .sm-dec-n { width:36px; height:36px; border-radius:50%; display:grid; place-items:center; font-weight:700; background:#EFE6D6; color:#8A3200; }
-  .sm-dec .ok .sm-dec-n { background:#F5A33F; color:#2E300C; }
-  .sm-dec h3 { font-family:var(--display, inherit); font-size:21px; font-weight:600; color:#2E300C; margin:0; }
-  .sm-dec .ok h3 { color:#F7F2E8; }
-  .sm-dec .sm-dec-opt p { color:#4A4C2E; font-size:15px; line-height:1.5; margin:0; flex:1; }
-  .sm-dec .ok p { color:#DCD8BE; }
-  .sm-dec .sm-dec-btn { align-self:flex-start; margin-top:6px; padding:12px 22px; border-radius:999px; border:1.5px solid #8A3200; color:#8A3200; font-weight:700; text-decoration:none; font-size:15px; }
-  .sm-dec .ok .sm-dec-btn { background:#F5A33F; border-color:#F5A33F; color:#2E300C; }
-  @media (max-width:860px) { .sm-dec .sm-dec-grid { grid-template-columns:1fr; } }
-  @media print { .sm-dec { display:none !important; } }
-</style>
+<link rel="stylesheet" href="../../../assets/sm-decision.css">
+<style>.sm-dec { --d-bg:#F7F2E8; --d-card:#FFFDF8; --d-ink:#2E300C; --d-body:#4A4C2E; --d-line:#DCD3BF; --d-okbg:#373A0E; --d-okink:#F7F2E8; --d-okbody:#DCD8BE; --d-btn:#F5A33F; --d-btnink:#2E300C; --d-outline:#8A3200; --d-num:#EFE6D6; --d-numink:#8A3200; }</style>
 </head>
 <body>
 
@@ -653,35 +634,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </section>
 </main>
 
-<!-- Decisión del cliente: aceptar, pedir ajustes o rechazar (correo a experienciasimone@gmail.com y proyectos@experienciasimone.com) -->
-<section class="sm-dec" id="decision">
-  <div class="sm-dec-wrap">
-    <p class="sm-dec-eb">Siguiente paso</p>
-    <h2>¿Cómo seguimos?</h2>
-    <p class="sm-dec-lead">Elija una de estas tres opciones. Cada botón abre un correo listo para enviar a experienciasimone@gmail.com y proyectos@experienciasimone.com, así su respuesta llega a los dos.</p>
-    <a class="sm-dec-pdf" href="propuesta-simone-solventum-el-expreso-de-la-salud.pdf" download>Descargar la propuesta en PDF</a>
-    <div class="sm-dec-grid">
-      <div class="sm-dec-opt ok">
-        <span class="sm-dec-n">1</span>
-        <h3>Aceptar la propuesta</h3>
-        <p>Envíenos la orden de compra para iniciar.</p>
-        <a class="sm-dec-btn" href="mailto:experienciasimone@gmail.com,proyectos@experienciasimone.com?subject=Aprobaci%C3%B3n%20%C2%B7%20El%20Expreso%20de%20la%20Salud%20%C2%B7%20Solventum&amp;body=Hola%2C%20Nathalia%3A%0A%0AAprobamos%20la%20propuesta%20El%20Expreso%20de%20la%20Salud%20%C2%B7%20Solventum.%20Adjuntamos%20la%20orden%20de%20compra.%0A%0ANombre%3A%0ACargo%3A%0ATel%C3%A9fono%3A%0A">Aceptar y enviar orden de compra</a>
-      </div>
-      <div class="sm-dec-opt">
-        <span class="sm-dec-n">2</span>
-        <h3>Pedir ajustes</h3>
-        <p>Cuéntenos qué ajustar por temas logísticos, presupuestales o metodológicos y le enviamos una nueva versión.</p>
-        <a class="sm-dec-btn" href="mailto:experienciasimone@gmail.com,proyectos@experienciasimone.com?subject=Ajustes%20a%20la%20propuesta%20%C2%B7%20El%20Expreso%20de%20la%20Salud%20%C2%B7%20Solventum&amp;body=Hola%2C%20Nathalia%3A%0A%0AQueremos%20ajustar%20la%20propuesta%20El%20Expreso%20de%20la%20Salud%20%C2%B7%20Solventum.%0A%0ATipo%20de%20ajuste%20%28log%C3%ADstico%2C%20presupuestal%20o%20metodol%C3%B3gico%29%3A%0A%0AQu%C3%A9%20necesitamos%20cambiar%3A%0A%0ANombre%3A%0ACargo%3A%0ATel%C3%A9fono%3A%0A">Solicitar ajustes</a>
-      </div>
-      <div class="sm-dec-opt">
-        <span class="sm-dec-n">3</span>
-        <h3>Rechazar la propuesta</h3>
-        <p>Déjenos sus comentarios sobre el motivo. Nos ayudan a mejorar y a hacer seguimiento.</p>
-        <a class="sm-dec-btn" href="mailto:experienciasimone@gmail.com,proyectos@experienciasimone.com?subject=Propuesta%20no%20aprobada%20%C2%B7%20El%20Expreso%20de%20la%20Salud%20%C2%B7%20Solventum&amp;body=Hola%2C%20Nathalia%3A%0A%0AEn%20esta%20ocasi%C3%B3n%20no%20vamos%20a%20avanzar%20con%20la%20propuesta%20El%20Expreso%20de%20la%20Salud%20%C2%B7%20Solventum.%0A%0AMotivo%3A%0A%0AComentarios%3A%0A%0ANombre%3A%0ACargo%3A%0A">Rechazar y dejar comentarios</a>
-      </div>
-    </div>
-  </div>
+<!-- Decisión del cliente: aceptar (con PDF), pedir ajustes o rechazar. Lógica y estilos en ../../../assets/sm-decision.js y .css -->
+<section class="sm-dec" id="decision" data-name="El Expreso de la Salud · Solventum" data-pdf="propuesta-simone-solventum-el-expreso-de-la-salud.pdf">
+  <noscript><div class="sm-dec-wrap"><h2>¿Cómo seguimos?</h2><p class="sm-dec-lead">Escríbanos a experienciasimone@gmail.com y proyectos@experienciasimone.com para aceptar, pedir ajustes o rechazar la propuesta. <a href="propuesta-simone-solventum-el-expreso-de-la-salud.pdf" download>Descargar la propuesta en PDF</a>.</p></div></noscript>
 </section>
+<script src="../../../assets/sm-decision.js" defer></script>
 
 <!-- Datos de la oferta (fecha de emisión, NIT, teléfono, validez) -->
 <style>
