@@ -1,4 +1,4 @@
-/* "¿Cómo seguimos?" — aceptar, pedir ajustes o rechazar la propuesta.
+/* "¿Cómo seguimos?" — aceptar, pedir ajustes o marcar la propuesta como no aprobada.
    Las tres opciones se envían de inmediato a Make (escenario "Simoné · A4 Respuestas de propuestas"),
    que registra la respuesta, avisa a experienciasimone@gmail.com y proyectos@experienciasimone.com
    y le envía una copia al cliente. Si Make no responde, se usa el envío de respaldo (FormSubmit / correo). */
@@ -35,7 +35,7 @@
       done: 'Gracias. Recibimos su solicitud de ajustes y le enviamos una copia a su correo. Pronto le compartimos la nueva versión.'
     },
     rechazar: {
-      title: 'Rechazar la propuesta',
+      title: 'No aprobada',
       sub: 'Sus comentarios nos ayudan a mejorar y a hacer seguimiento. Nos llegan de inmediato y usted recibe una copia en su correo.',
       fields: '<label>Motivo y comentarios<textarea name="detalle" required></textarea></label>',
       subject: 'Propuesta no aprobada · ' + NAME,
@@ -54,8 +54,8 @@
           '<button type="button" class="sm-dec-btn" data-opt="aceptar">Aceptar y enviar orden de compra</button></div>' +
         '<div class="sm-dec-opt"><span class="sm-dec-n">2</span><h3>Pedir ajustes</h3><p>Cuéntenos qué ajustar por temas logísticos, presupuestales o metodológicos y le enviamos una nueva versión.</p>' +
           '<button type="button" class="sm-dec-btn" data-opt="ajustes">Solicitar ajustes</button></div>' +
-        '<div class="sm-dec-opt"><span class="sm-dec-n">3</span><h3>Rechazar la propuesta</h3><p>Déjenos sus comentarios sobre el motivo. Nos ayudan a mejorar y a hacer seguimiento.</p>' +
-          '<button type="button" class="sm-dec-btn" data-opt="rechazar">Rechazar y dejar comentarios</button></div>' +
+        '<div class="sm-dec-opt"><span class="sm-dec-n">3</span><h3>No aprobada</h3><p>Déjenos sus comentarios sobre el motivo. Nos ayudan a mejorar y a hacer seguimiento.</p>' +
+          '<button type="button" class="sm-dec-btn" data-opt="rechazar">Marcar como no aprobada</button></div>' +
       '</div>' +
     '</div>' +
     '<dialog class="sm-dec-modal" aria-labelledby="sm-dec-title"><form class="sm-dec-form" novalidate></form></dialog>' +
