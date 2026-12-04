@@ -45,6 +45,16 @@ a{color:var(--rust)}
 a:focus-visible{outline:2px solid var(--magenta);outline-offset:3px}
 
 .mono.photo{width:140px;height:140px;object-fit:cover;display:block;border:3px solid var(--orange);background:none}
+/* Pronto pago */
+.pronto{margin-top:16px;border:1px dashed var(--rust);border-radius:10px;padding:20px 22px;background:var(--surface)}
+.pronto .pt{font-family:var(--display);font-weight:700;font-size:1.08rem;margin-top:4px}
+.pronto .pd{color:var(--muted);font-size:.93rem;margin-top:6px;max-width:68ch}
+.pronto dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:16px 0 0}
+.pronto dt{font-family:var(--display);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.pronto dd{margin:2px 0 0;font-family:var(--display);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pronto dd.hl{color:var(--magenta)}
+@media (max-width:600px){.pronto dl{grid-template-columns:1fr 1fr}}
+
 /* Cabecera */
 header{border-bottom:1px solid var(--line);background:var(--surface)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:18px}
@@ -335,8 +345,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           </div>
           <div class="price15">
             <p class="lbl">Inversión · 12 participantes</p>
-            <span class="big">$5.210.000 <small>+ IVA</small></span>
-            <p>Incluye espacio, acompañamiento de 2 personas, sonidos en vivo, materiales, estación de café, onces, memoria visual, invitación digital y cápsula de recordación.</p>
+            <span class="big">$4.785.000 <small>+ IVA</small></span>
+            <p>Incluye espacio, acompañamiento de 2 personas, sonidos en vivo, materiales, estación de café, onces, memoria visual e invitación digital.</p>
           </div>
         </div>
       </div>
@@ -365,11 +375,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div><span class="dot" style="background:var(--olive)"></span><h3>Espacio CASADENTRO</h3><p>Alquiler del espacio de 1:30 a 5:30 p.m. en Cl. 114a #47A-81, Bogotá.</p></div>
         <div><span class="dot" style="background:var(--magenta)"></span><h3>Acompañamiento de 2 personas</h3><p>Dos personas del equipo Simoné acompañan al grupo durante toda la actividad.</p></div>
         <div><span class="dot" style="background:var(--rust)"></span><h3>Sonidos en vivo</h3><p>Música y sonidos interpretados en vivo para acompañar el movimiento y la calma.</p></div>
-        <div><span class="dot" style="background:var(--orange)"></span><h3>Estación de café y onces</h3><p>Café, aromática y galletas; a las 4:30 p.m., bebida relajante caliente, fruta y pasaboca de sal.</p></div>
+        <div><span class="dot" style="background:var(--orange)"></span><h3>Estación de café</h3><p>Café, aromática y galletas disponibles durante la tarde.</p></div>
         <div><span class="dot" style="background:var(--orange)"></span><h3>Todos los materiales</h3><p>Pinturas, papeles, lienzos, pinceles y todo lo necesario para la experiencia.</p></div>
         <div><span class="dot" style="background:var(--rust)"></span><h3>Memoria visual</h3><p>Registro fotográfico de la experiencia y de las obras creadas.</p></div>
         <div><span class="dot" style="background:var(--magenta)"></span><h3>Invitación digital</h3><p>Pieza para convocar a los participantes al evento.</p></div>
-        <div><span class="dot" style="background:var(--olive)"></span><h3>Cápsula de 3 minutos</h3><p>Video de recordación con los temas centrales de la sesión.</p></div>
+        <div><span class="dot" style="background:var(--olive)"></span><h3>Onces de cierre</h3><p>A las 4:30 p.m.: bebida relajante caliente, fruta y pasaboca de sal.</p></div>
       </div>
     </div>
   </section>
@@ -454,13 +464,24 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <table>
           <thead><tr><th>Concepto</th><th>Detalle</th><th>Valor</th></tr></thead>
           <tbody>
-            <tr><td class="n">Experiencia Arte para Soltar</td><td>12 participantes · 2:00 a 5:30 p.m.<br><small style="color:var(--muted)">Espacio de 1:30 a 5:30 p.m.</small></td><td class="p">$5.210.000</td></tr>
-            <tr><td>IVA 19%</td><td></td><td class="p" style="font-weight:600;font-size:1.05rem">$989.900</td></tr>
-            <tr><td class="n">Valor total a facturar</td><td>IVA incluido</td><td class="p" style="color:var(--magenta)">$6.199.900</td></tr>
+            <tr><td class="n">Experiencia Arte para Soltar</td><td>12 participantes · 2:00 a 5:30 p.m.<br><small style="color:var(--muted)">Espacio de 1:30 a 5:30 p.m.</small></td><td class="p">$4.785.000</td></tr>
+            <tr><td>IVA 19%</td><td></td><td class="p" style="font-weight:600;font-size:1.05rem">$909.150</td></tr>
+            <tr><td class="n">Valor total a facturar</td><td>IVA incluido</td><td class="p" style="color:var(--magenta)">$5.694.150</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="note">Valores en pesos colombianos. Incluye espacio, acompañamiento de 2 personas, sonidos en vivo, materiales, estación de café, onces, memoria visual, invitación digital y cápsula de recordación.</p>
+      <div class="pronto">
+        <p class="lbl">Descuento por pronto pago</p>
+        <p class="pt">5% adicional si el pago se realiza antes del 25 de diciembre de 2026</p>
+        <p class="pd">Aplica para pagos hechos dentro de los 15 días siguientes a la actividad del 10 de diciembre. El descuento se calcula sobre el valor antes de IVA.</p>
+        <dl>
+          <div><dt>Descuento 5%</dt><dd>−$239.250</dd></div>
+          <div><dt>Valor antes de IVA</dt><dd>$4.545.750</dd></div>
+          <div><dt>IVA 19%</dt><dd>$863.693</dd></div>
+          <div><dt>Total con pronto pago</dt><dd class="hl">$5.409.443</dd></div>
+        </dl>
+      </div>
+      <p class="note">Valores en pesos colombianos. Incluye espacio, acompañamiento de 2 personas, sonidos en vivo, materiales, estación de café, onces, memoria visual e invitación digital.</p>
     </div>
   </section>
 
