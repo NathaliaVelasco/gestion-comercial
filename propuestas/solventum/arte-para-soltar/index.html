@@ -55,6 +55,27 @@ a:focus-visible{outline:2px solid var(--magenta);outline-offset:3px}
 .pronto dd.hl{color:var(--magenta)}
 @media (max-width:600px){.pronto dl{grid-template-columns:1fr 1fr}}
 
+/* Dos opciones */
+.o1{display:inline-block;vertical-align:middle;font-family:var(--display);font-size:.62rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--rust);border:1px solid currentColor;border-radius:999px;padding:1px 8px;margin-left:6px}
+.p2{display:grid;gap:14px;margin-top:8px}
+.p2 > div + div{border-top:1px solid rgba(251,250,246,.2);padding-top:12px}
+.p2 .on,.optc .on{font-family:var(--display);font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--orange)}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.optc{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:24px;display:flex;flex-direction:column;gap:10px}
+.optc.main{border:2px solid var(--olive)}
+.optc .on{color:var(--magenta)}
+.optc h3{font-size:1.3rem;font-weight:700}
+.optc .od{color:var(--muted);font-size:.95rem}
+.rows{margin:6px 0 0;display:grid}
+.rows > div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.rows dt{color:var(--muted)}
+.rows dd{margin:0;font-family:var(--display);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rows .tot dt{color:var(--ink);font-weight:700}
+.rows .tot dd{color:var(--magenta);font-size:1.25rem}
+.pp{margin-top:auto;background:var(--tint);border-radius:8px;padding:12px 14px;font-size:.9rem;font-variant-numeric:tabular-nums}
+.pp .lbl{color:var(--rust)}
+@media (max-width:700px){.opts{grid-template-columns:1fr}}
+
 /* Cabecera */
 header{border-bottom:1px solid var(--line);background:var(--surface)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:18px}
@@ -318,25 +339,25 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       </div>
       <div class="event">
         <ol class="agenda">
-          <li class="key"><span class="h">2:00 p.m.</span><div><b>Bienvenida</b><span class="d">Llegada, café y una primera activación para dejar afuera el ritmo del día.</span></div></li>
+          <li class="key"><span class="h">2:00 p.m.</span><div><b>Bienvenida</b><span class="d">Llegada y una primera activación para dejar afuera el ritmo del día.</span></div></li>
           <li><span class="h"></span><div><b>Actividad creativa para liberar el estrés</b><span class="d">Pintura y movimiento a partir de la opción temática que elijan, con sonidos en vivo.</span></div></li>
           <li><span class="h"></span><div><b>Respiración consciente</b><span class="d">Una práctica guiada para volver a la calma después de la descarga.</span></div></li>
           <li><span class="h"></span><div><b>Escritura de gratitud colectiva</b><span class="d">El grupo escribe a muchas manos lo que agradece del año y de sus compañeros.</span></div></li>
-          <li class="key"><span class="h">4:30 p.m.</span><div><b>Onces y cierre</b><span class="d">Bebida relajante caliente, fruta y un pasaboca de sal para compartir lo vivido.</span></div></li>
+          <li class="key"><span class="h">4:30 p.m.</span><div><b>Onces y cierre <span class="o1">Opción 1</span></b><span class="d">Bebida relajante caliente, fruta y un pasaboca de sal para compartir lo vivido.</span></div></li>
         </ol>
         <div>
           <div class="cafe">
             <p class="lbl">Lugar</p>
             <h3 style="margin-top:6px">CASADENTRO</h3>
-            <p style="margin-top:6px">Cl. 114a #47A-81, Bogotá<br><span style="color:var(--muted);font-size:.93rem">Alquiler del espacio de 1:30 a 5:30 p.m.</span></p>
+            <p style="margin-top:6px">Cl. 114a #47A-81, Bogotá<br><span style="color:var(--muted);font-size:.93rem">Opción 1: alquiler de 4 horas, de 1:30 a 5:30 p.m.<br>Opción 2: alquiler de 3 horas.</span></p>
             <a href="https://www.google.com/maps/search/?api=1&query=Casadentro%2C%20Cl.%20114a%20%2347A-81%2C%20Bogot%C3%A1" target="_blank" rel="noopener" style="font-family:var(--display);font-weight:600;font-size:.9rem;display:inline-block;margin-top:8px">Ver ubicación →</a>
-            <h3 style="margin-top:22px">Estación de café</h3>
+            <h3 style="margin-top:22px">Estación de café <span class="o1">Opción 1</span></h3>
             <ul>
               <li>Café</li>
               <li>Aromática</li>
               <li>Galletas</li>
             </ul>
-            <h3 style="margin-top:22px">Onces · 4:30 p.m.</h3>
+            <h3 style="margin-top:22px">Onces · 4:30 p.m. <span class="o1">Opción 1</span></h3>
             <ul>
               <li>Bebida relajante caliente</li>
               <li>Fruta</li>
@@ -344,20 +365,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
             </ul>
           </div>
           <div class="price15">
-            <p class="lbl">Inversión · 12 participantes</p>
-            <span class="big">$4.785.000 <small>+ IVA</small></span>
-            <p>Incluye espacio, acompañamiento de 2 personas, sonidos en vivo, materiales, estación de café, onces, memoria visual e invitación digital.</p>
+            <p class="lbl">Inversión · 12 participantes · dos opciones</p>
+            <div class="p2">
+              <div><p class="on">Opción 1 · Experiencia completa</p><span class="big">$4.785.000 <small>+ IVA</small></span><p>Espacio por 4 horas, actividad de arte, estación de café y onces.</p></div>
+              <div><p class="on">Opción 2 · Solo arte</p><span class="big">$3.105.000 <small>+ IVA</small></span><p>Espacio por 3 horas y actividad de arte, sin café ni onces.</p></div>
+            </div>
           </div>
         </div>
       </div>
       <div class="refs">
         <figure>
           <img src="img/cafe.jpg" alt="Estación de café con dispensador, vasos de cartón y bandejas de galletas">
-          <figcaption><b>Estación de café</b>Café, aromática y galletas disponibles durante la tarde.</figcaption>
+          <figcaption><b>Estación de café · Opción 1</b>Café, aromática y galletas disponibles durante la tarde.</figcaption>
         </figure>
         <figure>
           <img src="img/onces.jpg" alt="Mesa con pasaboca de sal, bebida con fruta y plato de fruta picada">
-          <figcaption><b>Onces · 4:30 p.m.</b>Bebida relajante, fruta y pasaboca de sal.</figcaption>
+          <figcaption><b>Onces · 4:30 p.m. · Opción 1</b>Bebida relajante, fruta y pasaboca de sal.</figcaption>
         </figure>
       </div>
       <p class="note" style="margin-top:10px">Imágenes de referencia: muestran el estilo del montaje, no los productos exactos.</p>
@@ -369,17 +392,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="sec-head">
         <p class="eyebrow">Qué incluye</p>
         <h2>Ustedes llegan, nosotras nos encargamos del resto</h2>
-        <p>Todo lo necesario para la experiencia del 10 de diciembre.</p>
+        <p>Todo lo necesario para la experiencia del 10 de diciembre. La estación de café y las onces solo van en la opción 1.</p>
       </div>
       <div class="incl">
-        <div><span class="dot" style="background:var(--olive)"></span><h3>Espacio CASADENTRO</h3><p>Alquiler del espacio de 1:30 a 5:30 p.m. en Cl. 114a #47A-81, Bogotá.</p></div>
+        <div><span class="dot" style="background:var(--olive)"></span><h3>Espacio CASADENTRO</h3><p>Cl. 114a #47A-81, Bogotá. Opción 1: 4 horas (1:30 a 5:30 p.m.). Opción 2: 3 horas.</p></div>
         <div><span class="dot" style="background:var(--magenta)"></span><h3>Acompañamiento de 2 personas</h3><p>Dos personas del equipo Simoné acompañan al grupo durante toda la actividad.</p></div>
         <div><span class="dot" style="background:var(--rust)"></span><h3>Sonidos en vivo</h3><p>Música y sonidos interpretados en vivo para acompañar el movimiento y la calma.</p></div>
-        <div><span class="dot" style="background:var(--orange)"></span><h3>Estación de café</h3><p>Café, aromática y galletas disponibles durante la tarde.</p></div>
+        <div><span class="dot" style="background:var(--orange)"></span><h3>Estación de café <span class="o1">Opción 1</span></h3><p>Café, aromática y galletas disponibles durante la tarde.</p></div>
         <div><span class="dot" style="background:var(--orange)"></span><h3>Todos los materiales</h3><p>Pinturas, papeles, lienzos, pinceles y todo lo necesario para la experiencia.</p></div>
         <div><span class="dot" style="background:var(--rust)"></span><h3>Memoria visual</h3><p>Registro fotográfico de la experiencia y de las obras creadas.</p></div>
         <div><span class="dot" style="background:var(--magenta)"></span><h3>Invitación digital</h3><p>Pieza para convocar a los participantes al evento.</p></div>
-        <div><span class="dot" style="background:var(--olive)"></span><h3>Onces de cierre</h3><p>A las 4:30 p.m.: bebida relajante caliente, fruta y pasaboca de sal.</p></div>
+        <div><span class="dot" style="background:var(--olive)"></span><h3>Onces de cierre <span class="o1">Opción 1</span></h3><p>A las 4:30 p.m.: bebida relajante caliente, fruta y pasaboca de sal.</p></div>
       </div>
     </div>
   </section>
@@ -456,32 +479,40 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <section id="inversion">
     <div class="wrap">
       <div class="sec-head">
-        <p class="eyebrow">Inversión</p>
-        <h2>Experiencia del 10 de diciembre</h2>
-        <p>Bienvenida, actividad creativa, respiración consciente, gratitud colectiva y onces de cierre en CASADENTRO.</p>
+        <p class="eyebrow">Inversión · 12 participantes</p>
+        <h2>Dos opciones para el 10 de diciembre</h2>
+        <p>Las dos incluyen la actividad de arte completa en CASADENTRO: bienvenida, actividad creativa, respiración consciente y escritura de gratitud colectiva.</p>
       </div>
-      <div class="tablebox">
-        <table>
-          <thead><tr><th>Concepto</th><th>Detalle</th><th>Valor</th></tr></thead>
-          <tbody>
-            <tr><td class="n">Experiencia Arte para Soltar</td><td>12 participantes · 2:00 a 5:30 p.m.<br><small style="color:var(--muted)">Espacio de 1:30 a 5:30 p.m.</small></td><td class="p">$4.785.000</td></tr>
-            <tr><td>IVA 19%</td><td></td><td class="p" style="font-weight:600;font-size:1.05rem">$909.150</td></tr>
-            <tr><td class="n">Valor total a facturar</td><td>IVA incluido</td><td class="p" style="color:var(--magenta)">$5.694.150</td></tr>
-          </tbody>
-        </table>
+      <div class="opts">
+        <article class="optc main">
+          <p class="on">Opción 1</p>
+          <h3>Experiencia completa</h3>
+          <p class="od">Alquiler del espacio por 4 horas (1:30 a 5:30 p.m.), actividad de arte, estación de café y onces de cierre.</p>
+          <dl class="rows">
+            <div><dt>Valor antes de IVA</dt><dd>$4.785.000</dd></div>
+            <div><dt>IVA 19%</dt><dd>$909.150</dd></div>
+            <div class="tot"><dt>Valor total a facturar</dt><dd>$5.694.150</dd></div>
+          </dl>
+          <div class="pp"><p class="lbl">Con 5% de pronto pago</p><p>−$239.250 → $4.545.750 + IVA $863.693 = <b>$5.409.443</b></p></div>
+        </article>
+        <article class="optc">
+          <p class="on">Opción 2</p>
+          <h3>Solo la actividad de arte</h3>
+          <p class="od">Alquiler del espacio por 3 horas y actividad de arte. No incluye estación de café ni onces.</p>
+          <dl class="rows">
+            <div><dt>Valor antes de IVA</dt><dd>$3.105.000</dd></div>
+            <div><dt>IVA 19%</dt><dd>$589.950</dd></div>
+            <div class="tot"><dt>Valor total a facturar</dt><dd>$3.694.950</dd></div>
+          </dl>
+          <div class="pp"><p class="lbl">Con 5% de pronto pago</p><p>−$155.250 → $2.949.750 + IVA $560.453 = <b>$3.510.203</b></p></div>
+        </article>
       </div>
       <div class="pronto">
         <p class="lbl">Descuento por pronto pago</p>
         <p class="pt">5% adicional si el pago se realiza antes del 25 de diciembre de 2026</p>
-        <p class="pd">Aplica para pagos hechos dentro de los 15 días siguientes a la actividad del 10 de diciembre. El descuento se calcula sobre el valor antes de IVA.</p>
-        <dl>
-          <div><dt>Descuento 5%</dt><dd>−$239.250</dd></div>
-          <div><dt>Valor antes de IVA</dt><dd>$4.545.750</dd></div>
-          <div><dt>IVA 19%</dt><dd>$863.693</dd></div>
-          <div><dt>Total con pronto pago</dt><dd class="hl">$5.409.443</dd></div>
-        </dl>
+        <p class="pd">Aplica a cualquiera de las dos opciones, para pagos hechos dentro de los 15 días siguientes a la actividad del 10 de diciembre. El descuento se calcula sobre el valor antes de IVA.</p>
       </div>
-      <p class="note">Valores en pesos colombianos. Incluye espacio, acompañamiento de 2 personas, sonidos en vivo, materiales, estación de café, onces, memoria visual e invitación digital.</p>
+      <p class="note">Valores en pesos colombianos. Ambas opciones incluyen espacio, acompañamiento de 2 personas, sonidos en vivo, materiales, memoria visual e invitación digital.</p>
     </div>
   </section>
 
@@ -509,9 +540,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <p class="eyebrow">Próximos pasos</p>
         <h2 style="font-size:clamp(1.6rem,3.6vw,2.4rem);font-weight:700;line-height:1.15;margin-top:10px">Preparemos juntas el 10 de diciembre</h2>
         <ol class="steps" style="margin-top:24px">
-          <li>Eligen la opción temática para la actividad creativa del 10 de diciembre.</li>
+          <li>Eligen la opción 1 o 2 y la opción temática para la actividad creativa.</li>
           <li>Confirmamos la reserva de CASADENTRO y la lista de participantes.</li>
-          <li>Enviamos la invitación digital y preparamos materiales, sonidos, estación de café y onces.</li>
+          <li>Enviamos la invitación digital y preparamos materiales y sonidos, y en la opción 1 también la estación de café y las onces.</li>
         </ol>
       </div>
       <div class="contact">
