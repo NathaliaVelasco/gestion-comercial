@@ -63,6 +63,7 @@ a:focus-visible{outline:2px solid var(--magenta);outline-offset:3px}
 .opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .optc{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:24px;display:flex;flex-direction:column;gap:10px}
 .optc.main{border:2px solid var(--olive)}
+.optimg{width:100%;max-width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block;margin-bottom:6px}
 .optc .on{color:var(--magenta)}
 .optc h3{font-size:1.3rem;font-weight:700}
 .optc .od{color:var(--muted);font-size:.95rem}
@@ -490,6 +491,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       </div>
       <div class="opts">
         <article class="optc main">
+          <img class="optimg" src="img/onces.jpg" alt="Mesa con onces: pasaboca de sal, bebida y fruta">
           <p class="on">Opción 1</p>
           <h3>Experiencia completa</h3>
           <p class="od">Alquiler del espacio por 4 horas, de 1:30 a 5:30 p.m., con tiempo para la estación de café y las onces de cierre, además de la actividad de arte.</p>
@@ -501,6 +503,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <div class="pp"><p class="lbl">Con 5% de pronto pago</p><p>−$239.250 → $4.545.750 + IVA $863.693 = <b>$5.409.443</b></p></div>
         </article>
         <article class="optc">
+          <img class="optimg" src="img/cartografias.jpg" alt="Silueta pintada con materiales de arte alrededor">
           <p class="on">Opción 2</p>
           <h3>Solo la actividad de arte</h3>
           <p class="od">Alquiler del espacio por 3 horas, de 2:00 a 5:00 p.m., y actividad de arte. No incluye estación de café ni onces.</p>
@@ -512,9 +515,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <div class="pp"><p class="lbl">Con 5% de pronto pago</p><p>−$155.250 → $2.949.750 + IVA $560.453 = <b>$3.510.203</b></p></div>
         </article>
         <article class="optc">
+          <img class="optimg" src="img/picnic.jpg" alt="Grupo de personas en un picnic sobre mantas en un parque arbolado">
           <p class="on">Opción 3</p>
           <h3>Picnic en el Parque El Virrey</h3>
-          <p class="od">Actividad de arte al aire libre durante 3 horas, con onces de cierre. No incluye estación de café.</p>
+          <p class="od">Actividad de arte al aire libre durante 3 horas, con onces de cierre. No incluye estación de café. <span style="font-size:.82rem">Imagen de referencia.</span></p>
           <dl class="rows">
             <div><dt>Valor antes de IVA</dt><dd>$2.825.000</dd></div>
             <div><dt>IVA 19%</dt><dd>$536.750</dd></div>
