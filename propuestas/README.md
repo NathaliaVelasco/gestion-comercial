@@ -20,7 +20,7 @@ Presentaciones comerciales publicadas con GitHub Pages para compartirlas con cli
 | Solventum | Innovation Day — stand octagonal del viaje del paciente, video de 5 min y enlace digital (26 nov 2026) | [Ver propuesta](https://nathaliavelasco.github.io/gestion-comercial/propuestas/solventum/innovation-day/) |
 | Solventum | Máquina del Tiempo — Ecosistema Tecnológico-Pedagógico, 3 años de infraestructura y 2 casos clínicos 2027 | [Ver propuesta](https://nathaliavelasco.github.io/gestion-comercial/propuestas/solventum-maquina-del-tiempo-ecosistema/) |
 | Solventum | Máquina del Tiempo — kits físicos para 3 ciudades | [Ver propuesta](https://nathaliavelasco.github.io/gestion-comercial/propuestas/solventum-maquina-del-tiempo-kits/) |
-| Solventum | Arte para Soltar — experiencia del 10 de diciembre en CASADENTRO para 12 personas | [Ver propuesta](https://nathaliavelasco.github.io/gestion-comercial/propuestas/solventum/arte-para-soltar/) |
+| Solventum | Arte para Soltar — taller Jackson Pollock del 10 de diciembre en CASADENTRO (12 personas) | [Ver propuesta](https://nathaliavelasco.github.io/gestion-comercial/propuestas/solventum/arte-para-soltar/) |
 | Alfil | Expedición Curiosa — programa vacacional para niños | [Ver propuesta](https://nathaliavelasco.github.io/gestion-comercial/propuestas/alfil-expedicion-curiosa/) |
 
 ## Cómo se ve una propuesta
