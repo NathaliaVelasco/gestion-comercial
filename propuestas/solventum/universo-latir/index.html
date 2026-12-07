@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>[hidden]{display:none!important}body{margin:0}img{max-width:100%}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
+<title>Solventum · Universo L.A.T.I.R. · Etapa 1</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Universo L.A.T.I.R. · Cotización de la Etapa 1 para Solventum">
+<meta property="og:description" content="Diseño metodológico, gamificación, universo visual y demos digitales de la primera etapa del programa L.A.T.I.R. Simoné.">
+<meta property="og:image" content="https://nathaliavelasco.github.io/gestion-comercial/propuestas/solventum/universo-latir/img/hero.jpg">
+<link rel="icon" href="img/simbolo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
+<style>@media print { @page { size: 1280px 1810px; margin: 0; } * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; } }</style>
+<link rel="stylesheet" href="../../assets/sm-decision.css">
+<style>.sm-dec { --d-bg:#E9F7F2; --d-card:#FFFFFF; --d-ink:#01332B; --d-body:#3D5A54; --d-line:#CFEEE4; --d-okbg:#01332B; --d-okink:#F2FBF7; --d-okbody:#BFE9DC; --d-btn:#05DD4D; --d-btnink:#01332B; --d-outline:#138A79; --d-num:#CFEEE4; --d-numink:#01332B; }</style>
+</head>
+<body>
+<style>
+/* Universo L.A.T.I.R. · Etapa 1. Verdes del universo (oscuro #01332B, teal #19A591, acento #05DD4D) con las fuentes de Simoné */
+:root{
+  --bg:#F7FBF9; --surface:#FFFFFF; --ink:#01332B; --muted:#3D5A54; --line:#D6E6E0;
+  --deep:#01332B; --teal:#138A79; --lime:#05DD4D; --mint:#BFFDE3; --tint:#E9F7F2;
+  --on-dark:#F2FBF7; --on-dark-muted:#A9D9CB;
+  --display:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --body:"Lato",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0B1F1B; --surface:#112A25; --ink:#E6F4EF; --muted:#A9C9C0; --line:#1F3D36;
+  --deep:#06261F; --teal:#4FCBB6; --tint:#0F2621; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0B1F1B; --surface:#112A25; --ink:#E6F4EF; --muted:#A9C9C0; --line:#1F3D36;
+  --deep:#06261F; --teal:#4FCBB6; --tint:#0F2621; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;color:var(--ink)}
+p{margin:0}
+.eyebrow{font-family:var(--display);font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+a{color:var(--teal)}
+a:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+
+/* Cabecera */
+header{border-bottom:1px solid var(--line);background:var(--surface)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:18px}
+.logo{height:56px;width:auto;background:#fff;border-radius:6px;padding:4px 8px}
+.meta{font-family:var(--display);font-size:.78rem;color:var(--muted);text-align:right;line-height:1.5}
+.meta strong{color:var(--ink);font-weight:600}
+
+/* Portada oscura con la ilustración del universo */
+.hero{background:var(--deep);color:var(--on-dark)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(28px,5vw,56px);align-items:center;padding-block:clamp(48px,7vw,88px)}
+.hero .wrap > *{min-width:0}
+.hero .eyebrow{color:var(--lime)}
+.hero h1{color:var(--on-dark);font-size:clamp(2.2rem,5.4vw,3.8rem);font-weight:800;line-height:1.05;letter-spacing:-.02em;margin-top:14px}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero .lead{font-size:1.12rem;color:var(--on-dark-muted);margin-top:20px;max-width:52ch}
+.hero .lead strong{color:var(--on-dark)}
+.hero img.ill{width:100%;border-radius:12px;display:block;aspect-ratio:1800/1004;object-fit:cover}
+.hero .sv{display:flex;align-items:center;gap:12px;margin-top:26px;font-family:var(--display);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--on-dark-muted)}
+.hero .sv img{height:22px;width:auto}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:30px;border-top:1px solid rgba(191,253,227,.25)}
+.kpis > div{padding:16px 12px 0 0;min-width:0}
+.kpis b{display:block;font-family:var(--display);font-size:1.6rem;font-weight:800;color:var(--lime);font-variant-numeric:tabular-nums;line-height:1.1}
+.kpis span{font-size:.86rem;color:var(--on-dark-muted)}
+
+/* Secciones */
+section{padding-block:clamp(48px,7vw,84px)}
+.band{background:var(--tint)}
+.sec-head{max-width:64ch;margin-bottom:36px}
+.sec-head h2{font-size:clamp(1.6rem,3.6vw,2.4rem);font-weight:700;line-height:1.15;margin-top:10px}
+.sec-head p{color:var(--muted);margin-top:14px}
+
+/* Contexto: dónde está la etapa 1 */
+.stage{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.stage > div{border-radius:12px;padding:22px;min-width:0;border:1px solid var(--line);background:var(--surface)}
+.stage > div.now{background:var(--deep);color:var(--on-dark);border-color:var(--deep)}
+.stage .n{font-family:var(--display);font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.stage .now .n{color:var(--lime)}
+.stage h3{font-size:1.15rem;font-weight:700;margin-top:6px}
+.stage .now h3{color:var(--on-dark)}
+.stage p{font-size:.94rem;color:var(--muted);margin-top:8px}
+.stage .now p{color:var(--on-dark-muted)}
+
+/* Entregables por bloque */
+.block{display:grid;grid-template-columns:280px 1fr;gap:clamp(24px,4vw,48px);padding-block:36px;border-top:1px solid var(--line)}
+.block:first-child{border-top:0;padding-top:0}
+.block > *{min-width:0}
+.block .bh .k{font-family:var(--display);font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.block .bh h3{font-size:1.45rem;font-weight:700;line-height:1.2;margin-top:6px}
+.block .bh p{color:var(--muted);font-size:.95rem;margin-top:10px}
+.block .bh img{width:100%;max-width:220px;display:block;margin-top:18px;border-radius:10px;background:#fff}
+.items{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.items li{display:grid;grid-template-columns:44px 1fr;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.items .num{width:36px;height:36px;border-radius:50%;background:var(--mint);color:var(--deep);display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:.95rem;font-variant-numeric:tabular-nums}
+.items h4{font-family:var(--display);font-size:1.04rem;font-weight:700;margin:0;line-height:1.3}
+.items p{color:var(--muted);font-size:.94rem;margin-top:6px}
+.items .demo{display:inline-block;vertical-align:middle;font-family:var(--display);font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--deep);background:var(--lime);border-radius:999px;padding:2px 8px;margin-left:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding:0;list-style:none}
+.chips span{font-family:var(--display);font-size:.72rem;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--tint);border:1px solid var(--line);color:var(--ink)}
+
+/* Banda visual */
+.wide{display:block;width:100%;border-radius:12px;aspect-ratio:1800/763;object-fit:cover}
+
+/* Fuera del alcance */
+.scope{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.scope > div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px;min-width:0}
+.scope h3{font-size:1.05rem;font-weight:700}
+.scope ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.scope li{display:flex;gap:10px;align-items:baseline;font-size:.95rem}
+.scope li::before{content:"";width:8px;height:8px;border-radius:50%;flex:none;transform:translateY(-1px);background:var(--lime)}
+.scope .out li::before{background:transparent;border:2px solid var(--muted)}
+
+/* Inversión */
+.invest{display:grid;grid-template-columns:1.15fr 1fr;gap:16px;align-items:start}
+.invest > *{min-width:0}
+.tablebox{border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:13px 20px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{font-family:var(--display);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700;background:var(--tint)}
+td{font-size:.95rem}
+td.c{font-family:var(--display);font-weight:600;color:var(--teal);white-space:nowrap;font-size:.85rem}
+.total{background:var(--deep);color:var(--on-dark);border-radius:12px;padding:clamp(22px,3vw,32px);display:flex;flex-direction:column}
+.total .lbl{color:var(--lime)}
+.total h3{color:var(--on-dark);font-size:1.25rem;font-weight:700;margin-top:6px}
+.rows{margin:18px 0 0;display:grid}
+.rows > div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid rgba(191,253,227,.2)}
+.rows dt{color:var(--on-dark-muted)}
+.rows dd{margin:0;font-family:var(--display);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rows .tot{border-bottom:0}
+.rows .tot dt{color:var(--on-dark);font-weight:700}
+.rows .tot dd{color:var(--lime);font-size:1.6rem}
+.pay{margin-top:auto;padding-top:18px}
+.pay ol{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.pay li{background:rgba(191,253,227,.08);border:1px solid rgba(191,253,227,.2);border-radius:8px;padding:12px 14px;font-size:.9rem;color:var(--on-dark-muted)}
+.pay li b{color:var(--on-dark);font-family:var(--display);font-variant-numeric:tabular-nums}
+.note{font-size:.9rem;color:var(--muted);margin-top:16px;max-width:78ch}
+.lbl{font-family:var(--display);font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+/* Mediadora */
+.lead-card{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:var(--deep);color:var(--on-dark);border-radius:14px;padding:clamp(24px,4vw,44px)}
+.lead-card > *{min-width:0}
+.lead-card img{width:140px;height:140px;object-fit:cover;display:block;border:3px solid var(--lime)}
+.lead-card h3{color:var(--on-dark);font-size:1.5rem;font-weight:700}
+.lead-card .role{font-family:var(--display);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--lime);margin-top:6px;font-weight:600}
+.lead-card p.bio{margin-top:14px;color:var(--on-dark-muted);max-width:64ch}
+.lead-card a{color:var(--lime);font-family:var(--display);font-weight:600;font-size:.92rem;display:inline-block;margin-top:14px}
+
+/* Cierre */
+.next{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:start}
+.next > *{min-width:0}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);font-family:var(--display);font-weight:800;color:var(--teal);min-width:1.2em}
+.contact{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:26px}
+.contact .mail{font-family:var(--display);font-weight:600;font-size:1.02rem;user-select:all;word-break:break-word;display:block;margin-top:6px}
+.contact .mail + .lbl{margin-top:18px}
+footer{border-top:1px solid var(--line);padding-block:28px;font-size:.85rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:900px){
+  .hero .wrap,.invest,.next,.scope{grid-template-columns:1fr}
+  .block{grid-template-columns:1fr}
+  .block .bh img{max-width:160px}
+  .stage{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .meta{text-align:left}
+  .kpis b{font-size:1.3rem}
+  .items li{grid-template-columns:1fr;gap:10px}
+  th,td{padding:11px 12px}
+  td.c{white-space:normal}
+  .lead-card{grid-template-columns:1fr}
+}
+</style>
+
+<header>
+  <div class="wrap">
+    <img class="logo" src="img/logo.png" alt="Simoné · Desarrollo humano a través del arte">
+    <div class="meta">Cotización para <strong>Solventum</strong><br>Programa L.A.T.I.R. · Emitida el 7 de diciembre de 2026</div>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Cotización · Etapa 1</p>
+        <h1>Construimos los cimientos del <em>Universo L.A.T.I.R.</em></h1>
+        <p class="lead">La primera etapa convierte la arquitectura del programa en un recorrido jugable: la metodología y la gamificación, los personajes y los elementos del universo, y los primeros demos digitales que el participante verá al entrar. <strong>Con esta base, Solventum puede validar la experiencia antes de producirla completa.</strong></p>
+        <div class="kpis">
+          <div><b>9</b><span>entregables</span></div>
+          <div><b>3</b><span>bloques de trabajo</span></div>
+          <div><b>4</b><span>demos digitales</span></div>
+        </div>
+        <p class="sv"><img src="img/solventum-blanco.png" alt="Solventum"> Programa L.A.T.I.R. · Líderes Activos en Terapia Intravascular Referente</p>
+      </div>
+      <img class="ill" src="img/hero.jpg" alt="Ilustración del Universo L.A.T.I.R.: la brújula en forma de corazón al centro, rodeada de órbitas, la bitácora de vuelo, satélites y profesionales de la salud">
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Dónde estamos</p>
+        <h2>Del documento de arquitectura al universo que se puede recorrer</h2>
+        <p>La arquitectura narrativa del programa ya está definida y se puede consultar en <a href="https://www.experienciasimone.com/universo-latir/" target="_blank" rel="noopener">experienciasimone.com/universo-latir</a>. Esta etapa toma esa arquitectura y la vuelve diseño concreto.</p>
+      </div>
+      <div class="stage">
+        <div><p class="n">Ya realizado</p><h3>Arquitectura narrativa</h3><p>Propósito, audiencias, indicadores, lineamientos, lenguaje del universo y estructura del programa.</p></div>
+        <div class="now"><p class="n">Esta cotización · Etapa 1</p><h3>Diseño y demos</h3><p>Metodología, gamificación, universo visual, arquetipos y los demos de entrada al universo.</p></div>
+        <div><p class="n">Etapas siguientes</p><h3>Producción e implementación</h3><p>Desarrollo completo de la experiencia digital, contenidos de las misiones y piezas físicas.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="entregables">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Qué incluye la Etapa 1</p>
+        <h2>Nueve entregables en tres bloques de trabajo</h2>
+        <p>Cada bloque responde a una pregunta: cómo se aprende, cómo se ve el universo y qué vive el participante al entrar.</p>
+      </div>
+
+      <div class="block">
+        <div class="bh">
+          <p class="k">Bloque 1</p>
+          <h3>Diseño pedagógico</h3>
+          <p>Cómo se aprende dentro del universo: la ruta, el juego y la forma de hacer visible el pensamiento.</p>
+        </div>
+        <ol class="items">
+          <li><span class="num">1</span><div><h4>Diseño metodológico y gamificación del recorrido</h4><p>Las mecánicas de juego, las evidencias que exige cada insignia y la lógica de avance del participante y de su servicio.</p></div></li>
+          <li><span class="num">2</span><div><h4>Estructuración del recorrido en cinco fases</h4><p>El desarrollo de cada fase, con sus momentos, actividades y transiciones.</p><div class="chips"><span>0 · Escáner</span><span>1 · Consejo de Líderes</span><span>2 · Ruta formativa</span><span>3 · Sello de la Excelencia</span><span>4 · Órbita continua</span></div></div></li>
+          <li><span class="num">3</span><div><h4>Diseño de preguntas para las rutinas de pensamiento</h4><p>Las preguntas de las rutinas de pensamiento visible para cada momento del recorrido: antes, durante y después de cada misión.</p></div></li>
+          <li><span class="num">4</span><div><h4>Contexto y lugar para el pretest diferenciado por nivel</h4><p>La ambientación narrativa y el lugar dentro del universo donde se presenta el pretest, que define desde dónde entra cada participante.</p></div></li>
+        </ol>
+      </div>
+
+      <div class="block">
+        <div class="bh">
+          <p class="k">Bloque 2</p>
+          <h3>Universo visual</h3>
+          <p>Cómo se ve el universo: los personajes con los que el participante se identifica y los elementos que dan forma al mapa.</p>
+          <img src="img/brujula.jpg" alt="Brújula en forma de corazón del Universo L.A.T.I.R.">
+        </div>
+        <ol class="items" start="5">
+          <li><span class="num">5</span><div><h4>Diseño de avatares de los arquetipos de participantes</h4><p>Un avatar para cada arquetipo, que acompaña al participante según su nivel.</p><div class="chips"><span>Explorador</span><span>Guardián</span><span>Referente</span></div></div></li>
+          <li><span class="num">6</span><div><h4>Desarrollo conceptual y gráfico de los elementos del universo</h4><p>El concepto y la ilustración de cada elemento, en el estilo doodle de línea gruesa con la paleta de verdes de Solventum.</p><div class="chips"><span>Universo</span><span>Galaxias</span><span>Planetas</span><span>Asteroides</span><span>Agujeros negros</span><span>Astronauta</span></div></div></li>
+        </ol>
+      </div>
+
+      <div class="block">
+        <div class="bh">
+          <p class="k">Bloque 3</p>
+          <h3>Demos digitales</h3>
+          <p>Qué vive el participante al entrar: versiones navegables para validar la experiencia con Solventum.</p>
+          <img src="img/bitacora.jpg" alt="Bitácora de vuelo del Universo L.A.T.I.R.">
+        </div>
+        <ol class="items" start="7">
+          <li><span class="num">7</span><div><h4>Demo de la bitácora de vuelo y la brújula digital <span class="demo">Demo</span></h4><p>La bitácora, donde el participante registra las misiones superadas y su evidencia, y la brújula en forma de corazón con los estándares de seguridad.</p></div></li>
+          <li><span class="num">8</span><div><h4>Demo de la base de ingreso: registro y bienvenida <span class="demo">Demo</span></h4><p>La puerta de entrada al universo: el registro del participante y la bienvenida al programa.</p></div></li>
+          <li><span class="num">9</span><div><h4>Demo de la Estación Espacial <span class="demo">Demo</span></h4><p>El espacio central del universo desde donde el participante inicia su recorrido.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <img class="wide" src="img/pensamiento-visible.jpg" alt="Ilustración de cartas, dados, fichas, rompecabezas y un tablero de recorrido, junto a una cabeza con el texto Pensamiento visible">
+      <div class="scope" style="margin-top:28px">
+        <div>
+          <h3>Esta etapa entrega</h3>
+          <ul>
+            <li>Documentos de diseño metodológico y de gamificación.</li>
+            <li>Ilustraciones de los avatares y de los elementos del universo.</li>
+            <li>Demos digitales navegables para revisión y validación.</li>
+            <li>Rondas de revisión con el equipo de Solventum.</li>
+          </ul>
+        </div>
+        <div class="out">
+          <h3>Se cotiza en etapas siguientes</h3>
+          <ul>
+            <li>Desarrollo completo de la plataforma digital.</li>
+            <li>Producción de los contenidos de todas las misiones.</li>
+            <li>Diseño y producción de juegos y piezas físicas.</li>
+            <li>Implementación con las instituciones.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Empresas que han confiado en Simoné -->
+<style>
+.sm-clientes{padding:clamp(48px,7vw,80px) 0;font-family:"Lato","Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;color:#01332B;background:#E9F7F2}
+.sm-clientes .sm-in{max-width:1080px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left,0px))}
+.sm-clientes .sm-eb{font-family:"Montserrat",system-ui,sans-serif;font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#138A79;margin:0}
+.sm-clientes h2{font-family:"Montserrat",system-ui,sans-serif;font-size:clamp(1.6rem,3.6vw,2.3rem);font-weight:700;line-height:1.15;margin:10px 0 0;color:inherit;text-wrap:balance}
+.sm-clientes .sm-lead{color:#3D5A54;margin:14px 0 32px;max-width:62ch;line-height:1.6}
+.sm-clientes ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.sm-clientes li{background:#fff;border:1px solid #D6E6E0;border-radius:10px;height:120px;display:flex;align-items:center;justify-content:center;padding:18px 22px;min-width:0}
+.sm-clientes img{max-width:100%;max-height:70px;width:auto;height:auto;object-fit:contain;display:block}
+@media (max-width:860px){.sm-clientes ul{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.sm-clientes li{height:96px;padding:14px}.sm-clientes img{max-height:54px}}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .sm-clientes{color:#E6F4EF;background:#0F2621}:root:not([data-theme="light"]) .sm-clientes .sm-lead{color:#A9C9C0}:root:not([data-theme="light"]) .sm-clientes .sm-eb{color:#4FCBB6}:root:not([data-theme="light"]) .sm-clientes li{background:#112A25;border-color:#1F3D36}:root:not([data-theme="light"]) .sm-clientes img{filter:brightness(2.2)}}
+:root[data-theme="dark"] .sm-clientes{color:#E6F4EF;background:#0F2621}:root[data-theme="dark"] .sm-clientes .sm-lead{color:#A9C9C0}:root[data-theme="dark"] .sm-clientes .sm-eb{color:#4FCBB6}:root[data-theme="dark"] .sm-clientes li{background:#112A25;border-color:#1F3D36}:root[data-theme="dark"] .sm-clientes img{filter:brightness(2.2)}
+</style>
+<section class="sm-clientes" id="clientes" aria-label="Empresas que han confiado en Simoné">
+  <div class="sm-in">
+    <p class="sm-eb">Experiencia con empresas</p>
+    <h2>Empresas que han confiado en Simoné</h2>
+    <p class="sm-lead">Organizaciones del sector salud, financiero, público y tecnológico han vivido con sus equipos nuestras experiencias de aprendizaje.</p>
+    <ul>
+      <li><img src="../../clientes-simone/fundacion-santa-fe.png" alt="Fundación Santa Fe de Bogotá"></li>
+      <li><img src="../../clientes-simone/nueva-eps.png" alt="Nueva EPS"></li>
+      <li><img src="../../clientes-simone/roche.png" alt="Laboratorios Roche"></li>
+      <li><img src="../../clientes-simone/bancoldex.png" alt="Bancóldex"></li>
+      <li><img src="../../clientes-simone/imprenta-nacional.png" alt="Imprenta Nacional de Colombia"></li>
+      <li><img src="../../clientes-simone/camara-comercio-cartagena.png" alt="Cámara de Comercio de Cartagena · Tejiendo Progreso en Bolívar"></li>
+      <li><img src="../../clientes-simone/cavipetrol.png" alt="Cavipetrol"></li>
+      <li><img src="../../clientes-simone/linktic.png" alt="Linktic"></li>
+      <li><img src="../../clientes-simone/naska-digital.png" alt="Naska Digital"></li>
+      <li><img src="../../clientes-simone/tecna.png" alt="Tecna"></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Testimonios -->
+<style>
+.sm-testi{padding:0 0 clamp(48px,7vw,80px);font-family:"Lato","Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;color:#01332B;background:#E9F7F2}
+.sm-testi .sm-in{max-width:1080px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left,0px))}
+.sm-testi .sm-eb{font-family:"Montserrat",system-ui,sans-serif;font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#138A79;margin:0}
+.sm-testi h2{font-family:"Montserrat",system-ui,sans-serif;font-size:clamp(1.5rem,3.2vw,2.1rem);font-weight:700;line-height:1.15;margin:10px 0 28px;color:inherit;text-wrap:balance}
+.sm-testi ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.sm-testi li{background:#fff;border:1px solid #D6E6E0;border-radius:12px;padding:24px;min-width:0;display:flex;flex-direction:column;gap:16px}
+.sm-testi blockquote{margin:0;font-size:1rem;line-height:1.6;position:relative;padding-top:26px}
+.sm-testi blockquote::before{content:"\201C";position:absolute;top:-10px;left:-2px;font-family:Georgia,serif;font-size:3.2rem;line-height:1;color:#19A591}
+.sm-testi .who{margin-top:auto;font-family:"Montserrat",system-ui,sans-serif;font-size:.86rem;line-height:1.4}
+.sm-testi .who b{display:block;font-weight:700}
+.sm-testi .who span{color:#3D5A54}
+@media (max-width:860px){.sm-testi ul{grid-template-columns:1fr}}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .sm-testi{color:#E6F4EF;background:#0F2621}:root:not([data-theme="light"]) .sm-testi .sm-eb{color:#4FCBB6}:root:not([data-theme="light"]) .sm-testi li{background:#112A25;border-color:#1F3D36}:root:not([data-theme="light"]) .sm-testi .who span{color:#A9C9C0}}
+:root[data-theme="dark"] .sm-testi{color:#E6F4EF;background:#0F2621}:root[data-theme="dark"] .sm-testi .sm-eb{color:#4FCBB6}:root[data-theme="dark"] .sm-testi li{background:#112A25;border-color:#1F3D36}:root[data-theme="dark"] .sm-testi .who span{color:#A9C9C0}
+</style>
+<section class="sm-testi" id="testimonios" aria-label="Testimonios">
+  <div class="sm-in">
+    <p class="sm-eb">Testimonios</p>
+    <h2>Lo que dicen quienes han vivido la experiencia</h2>
+    <ul>
+      <li><blockquote>Aprendí a cuidar mi cuerpo; me enseñaron de manera didáctica y creativa.</blockquote><p class="who"><b>Visitante · Expreso de la Salud</b><span>Fundación Santa Fe de Bogotá</span></p></li>
+      <li><blockquote>Es muy importante conocer nuestras emociones e identificar en dónde las sentimos para aprender a autorregularnos.</blockquote><p class="who"><b>Óscar Andrés Rivera</b><span>Nueva EPS</span></p></li>
+      <li><blockquote>Me gustó mucho el espacio de introspección guiado. Siento que normalmente no generamos ese tiempo.</blockquote><p class="who"><b>Claudia Contreras</b><span>Macecofar Cía. Ltda. BIC</span></p></li>
+    </ul>
+  </div>
+</section>
+
+  <section id="inversion">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Inversión · Etapa 1</p>
+        <h2>Un solo valor para los nueve entregables</h2>
+        <p>La inversión cubre el diseño pedagógico, el universo visual y los cuatro demos digitales descritos en esta cotización.</p>
+      </div>
+      <div class="invest">
+        <div class="tablebox">
+          <table>
+            <thead><tr><th>Bloque</th><th>Entregables</th></tr></thead>
+            <tbody>
+              <tr><td class="c">Diseño pedagógico</td><td>Metodología y gamificación · Recorrido en cinco fases · Preguntas de las rutinas de pensamiento · Contexto y lugar del pretest por nivel</td></tr>
+              <tr><td class="c">Universo visual</td><td>Avatares de los tres arquetipos · Concepto e ilustración de los elementos del universo</td></tr>
+              <tr><td class="c">Demos digitales</td><td>Bitácora de vuelo y brújula · Base de ingreso: registro y bienvenida · Estación Espacial</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="total">
+          <p class="lbl">Valor de la Etapa 1</p>
+          <h3>Universo L.A.T.I.R. · Diseño y demos</h3>
+          <dl class="rows">
+            <div><dt>Valor antes de IVA</dt><dd>$9.663.866</dd></div>
+            <div><dt>IVA 19%</dt><dd>$1.836.134</dd></div>
+            <div class="tot"><dt>Valor total a facturar</dt><dd>$11.500.000</dd></div>
+          </dl>
+          <div class="pay">
+            <p class="lbl">Forma de pago</p>
+            <ol>
+              <li><b>Anticipo del 30 % · $2.899.160</b> (calculado antes de IVA) al aprobar la cotización, para iniciar el diseño.</li>
+              <li><b>Saldo · $6.764.706 + IVA $1.836.134</b> en la factura final, a la entrega de los nueve entregables, con pago a 30 días.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+      <p class="note">Valores en pesos colombianos. El anticipo se calcula sobre el valor antes de IVA, y el 100 % del IVA se factura con el saldo.</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Quién lidera</p>
+        <h2>Diseño de experiencias de aprendizaje con arte, juego y pensamiento visible</h2>
+      </div>
+      <div class="lead-card">
+        <img src="img/nathalia.jpg" alt="Nathalia Velasco, mediadora líder de Simoné">
+        <div>
+          <h3>Nathalia Velasco</h3>
+          <p class="role">Directora de Simoné · Mediadora líder</p>
+          <p class="bio">Diseñadora gráfica con estudios en artes plásticas, profesional en estudios sociohumanísticos y gestión cultural, aspirante a la maestría en educación y mentora de procesos de innovación, con 15 años de experiencia en educación experiencial. Lidera el diseño metodológico y visual del Universo L.A.T.I.R. junto al equipo de mediadores del conocimiento de Simoné.</p>
+          <a href="https://www.linkedin.com/in/nathalia-andrea-velasco-duarte/" target="_blank" rel="noopener">Ver perfil en LinkedIn →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap next">
+      <div>
+        <p class="eyebrow">Próximos pasos</p>
+        <h2 style="font-size:clamp(1.6rem,3.6vw,2.4rem);font-weight:700;line-height:1.15;margin-top:10px">Pongamos en órbita la Etapa 1</h2>
+        <ol class="steps" style="margin-top:24px">
+          <li>Solventum aprueba la cotización y envía la orden de compra.</li>
+          <li>Hacemos una sesión de arranque para acordar el cronograma, los referentes de cada misión y los lineamientos de marca.</li>
+          <li>Presentamos los avances por bloque y los ajustamos con el equipo de Solventum hasta la entrega de los demos.</li>
+        </ol>
+      </div>
+      <div class="contact">
+        <p class="lbl">Escríbenos</p>
+        <span class="mail">nathalia@experienciasimone.com</span>
+        <p class="lbl">También</p>
+        <span class="mail">experienciasimone@gmail.com</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Decisión del cliente: aceptar (con PDF), pedir ajustes o rechazar. Lógica y estilos en ../../assets/sm-decision.js y .css -->
+<section class="sm-dec" id="decision" data-name="Universo L.A.T.I.R. Etapa 1 · Solventum" data-pdf="cotizacion-simone-solventum-universo-latir-etapa-1.pdf">
+  <noscript><div class="sm-dec-wrap"><h2>¿Cómo seguimos?</h2><p class="sm-dec-lead">Escríbanos a experienciasimone@gmail.com y proyectos@experienciasimone.com para aceptar, pedir ajustes o indicar que la propuesta no fue aprobada. <a href="cotizacion-simone-solventum-universo-latir-etapa-1.pdf" download>Descargar la cotización en PDF</a>.</p></div></noscript>
+</section>
+<script src="../../assets/sm-decision.js" defer></script>
+
+<!-- Datos de la oferta (fecha de emisión, NIT, teléfono, validez) -->
+<style>
+.sm-ficha{border-top:1px solid #D6E6E0;background:#E9F7F2;color:#01332B;font-family:"Lato","Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif}
+.sm-ficha .sm-in{max-width:1080px;margin:0 auto;padding:28px max(20px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;align-items:center;gap:18px 36px}
+.sm-ficha img{height:52px;width:auto;background:#fff;border-radius:8px;padding:6px 10px;display:block}
+.sm-ficha dl{display:flex;flex-wrap:wrap;gap:12px 32px;margin:0}
+.sm-ficha dl > div{min-width:0}
+.sm-ficha dt{font-family:"Montserrat",system-ui,sans-serif;font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#3D5A54;margin:0}
+.sm-ficha dd{margin:2px 0 0;font-family:"Montserrat",system-ui,sans-serif;font-weight:600;font-size:.95rem;font-variant-numeric:tabular-nums}
+.sm-ficha dd small{font-weight:500;color:#3D5A54;font-size:.8rem}
+.sm-ficha a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .sm-ficha{background:#0F2621;color:#E6F4EF;border-top-color:#1F3D36}:root:not([data-theme="light"]) .sm-ficha dt,:root:not([data-theme="light"]) .sm-ficha dd small{color:#A9C9C0}}
+:root[data-theme="dark"] .sm-ficha{background:#0F2621;color:#E6F4EF;border-top-color:#1F3D36}
+:root[data-theme="dark"] .sm-ficha dt,:root[data-theme="dark"] .sm-ficha dd small{color:#A9C9C0}
+.sm-ficha .sm-notas{flex-basis:100%;border-top:1px solid #D6E6E0;padding-top:16px}
+.sm-ficha .sm-notas p.t{font-family:"Montserrat",system-ui,sans-serif;font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#3D5A54;margin:0 0 8px}
+.sm-ficha .sm-notas ul{margin:0;padding-left:1.1em;display:grid;gap:4px;font-size:.88rem;line-height:1.5;max-width:80ch}
+</style>
+<aside class="sm-ficha" aria-label="Datos de la oferta">
+  <div class="sm-in">
+    <img src="img/logo.png" alt="Simoné · Desarrollo humano a través del arte">
+    <dl>
+      <div><dt>Fecha de emisión</dt><dd>7 de diciembre de 2026</dd></div>
+      <div><dt>NIT</dt><dd>901.838.283-3</dd></div>
+      <div><dt>Teléfono</dt><dd><a href="tel:+573217738039">321 773 8039</a></dd></div>
+      <div><dt>Validez de la oferta</dt><dd>30 días <small>· hasta el 6 de enero de 2027</small></dd></div>
+    </dl>
+    <div class="sm-notas">
+      <p class="t">Notas finales</p>
+      <ul>
+        <li>Somos facturadores electrónicos y responsables de IVA.</li>
+        <li>Nos acogemos a la norma de pagos a 30 días para pymes. De ser necesario, enviamos la carta de certificación Mipyme.</li>
+        <li>Pertenecemos al Régimen Simple de Tributación, por lo que la única retención que deben practicarnos es un reteIVA del 15%.</li>
+      </ul>
+    </div>
+  </div>
+</aside>
+<footer>
+  <div class="wrap"><span>Simoné · Desarrollo humano a través del arte</span><span>Cotización para Solventum · Diciembre 2026</span></div>
+</footer>
+
+</body>
+</html>
