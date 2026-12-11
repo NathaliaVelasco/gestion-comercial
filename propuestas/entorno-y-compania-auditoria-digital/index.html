@@ -92,7 +92,7 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
    <img class="logo" src="img/logo-entorno.png" alt="Entorno y Compañía, la IPS de las Buenas Empresas">
    <h1>Su reputación es fuerte; su comunicación digital aún no la refleja</h1>
    <p class="lead">Google le da 4,4 estrellas con 309 reseñas. Pero en la web y las redes la marca aparece con tres logos y siete nombres, los mensajes cuestan entenderse y el contacto se pierde antes de agendar.</p>
-   <p class="meta">Auditoría de activos digitales · Preparada por Simoné para la Dra. Leyla Rossi, directora · Revisión del 2 de diciembre de 2026 · Documento vivo: se actualiza en cada sesión semanal</p>
+   <p class="meta">Auditoría de activos digitales · Preparada por Simoné para la Dra. Leyla Rossi, directora · Redes revisadas el 2 de diciembre · Página web verificada de nuevo el 11 de diciembre de 2026 · Documento vivo: se actualiza en cada sesión semanal</p>
   </div>
   <div class="board" aria-label="Calificación por canal">
    <h3>Estado de cada canal</h3>
@@ -103,7 +103,7 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
 </header>
 
 <nav class="scroll" aria-label="Secciones">
- <a href="#hallazgos">Hallazgos</a><a href="#lenguaje">Mensajes más simples</a><a href="#canales">Canal por canal</a><a href="#acciones">Plan de acciones</a><a href="#accesos">Accesos</a><a href="#fuentes">Fuentes</a>
+ <a href="#hallazgos">Hallazgos</a><a href="#web-11-dic">Web: qué cambió</a><a href="#lenguaje">Mensajes más simples</a><a href="#canales">Canal por canal</a><a href="#acciones">Plan de acciones</a><a href="#accesos">Accesos</a><a href="#fuentes">Fuentes</a>
 </nav>
 
 <section class="band" id="hallazgos">
@@ -114,7 +114,18 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
  </div>
 </section>
 
-<section class="band soft" id="lenguaje">
+<section class="band soft" id="web-11-dic">
+ <div class="wrap">
+  <h2>Página web: qué cambió al 11 de diciembre</h2>
+  <p>Volvimos a revisar entornoycia.co en vivo. Varias observaciones ya están resueltas; las que siguen abiertas quedan en el plan de acciones.</p>
+  <table class="stack">
+   <thead><tr><th>Observación</th><th>Estado</th><th>Detalle</th></tr></thead>
+   <tbody id="webchk"></tbody>
+  </table>
+ </div>
+</section>
+
+<section class="band" id="lenguaje">
  <div class="wrap">
   <h2>Mensajes confusos y cómo decirlo más simple</h2>
   <p>Varios textos hablan desde la norma o desde el proceso interno, no desde lo que recibe la persona. El resultado: un gerente o un paciente lee y no sabe qué hacer. Estas son las frases que más conviene cambiar, con una propuesta para validar con la gerencia.</p>
@@ -135,7 +146,7 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
  </div>
 </section>
 
-<section class="band" id="canales">
+<section class="band soft" id="canales">
  <div class="wrap">
   <h2>Canal por canal</h2>
   <p>Lo que está bien, lo que falla y la primera acción en cada canal, en el orden de la revisión.</p>
@@ -143,7 +154,7 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
  </div>
 </section>
 
-<section class="band soft" id="acciones">
+<section class="band" id="acciones">
  <div class="wrap">
   <h2>Plan de acciones concretas</h2>
   <p>Primero lo legal y de seguridad; luego lo que detiene fugas con poco esfuerzo; al final lo que construye posicionamiento. Encaja en los seis meses de la consultoría (enero a junio de 2027). Responsables y fechas se confirman en la sesión semanal.</p>
@@ -156,7 +167,7 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
  </div>
 </section>
 
-<section class="band" id="accesos">
+<section class="band soft" id="accesos">
  <div class="wrap">
   <h2>Matriz de activos y accesos</h2>
   <p>Desde afuera no se ve quién es dueño de cada cuenta. Se completa con la gerencia. La regla: cada activo a nombre de la empresa, con dos administradores internos y verificación en dos pasos.</p>
@@ -168,7 +179,7 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
  </div>
 </section>
 
-<footer class="band soft" id="fuentes">
+<footer class="band" id="fuentes">
  <div class="wrap">
   <h2>Fuentes</h2>
   <p>Sitio <a href="https://entornoycia.co/">entornoycia.co</a> y capturas de LinkedIn, Instagram, Facebook, Google Maps y WhatsApp, revisados el 2 de diciembre de 2026. <a href="https://normograma.supersalud.gov.co/compilacion/docs/resolucion_mtra_1843_2025.htm">Resolución 1843 de 2025, Ministerio del Trabajo</a>. <a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=68760">Ley 23 de 1981, ética médica</a>. Política interna POL.DIE.006 de tratamiento de datos personales, V4.</p>
@@ -182,7 +193,7 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const board=[
  ['Google','4,4 ★ · 309 reseñas',4.0],
- ['Página web','entornoycia.co',2.5],
+ ['Página web','entornoycia.co · verificada 11 dic',3.0],
  ['LinkedIn directora','Más de 500 contactos',2.5],
  ['LinkedIn empresa','208 seguidores',2.0],
  ['Facebook','90 seguidores',2.0],
@@ -192,21 +203,39 @@ document.getElementById('board').innerHTML=board.map(([n,s,v])=>`<div class="row
 
 const finds=[
  ['Una marca, muchas caras','Conviven el logo antiguo del globo y el nuevo «ec». El nombre aparece de siete formas: Entorno & Compañía, Entorno y Cía IPS, Entorno & Cía. IPS, Entornoyciaips, Entorno IPS, Entorno_Comercial y Sociedad Entorno y Compañía Ltda. La decisión ya tomada es ENTORNO Y COMPAÑÍA; falta aplicarla.'],
- ['No queda claro qué vende','La web habla de SST y estilo de vida; LinkedIn de salud ocupacional; Facebook se presenta como laboratorio médico. Huoli, el servicio premium, casi no aparece y se mezcla con exámenes de ingreso.'],
- ['Datos personales expuestos','El banner principal pide nombre, cédula y teléfono por correo, sin aviso de privacidad. La política de datos existe pero no se ve en el inicio ni en WhatsApp. Los portafolios circulan como PDF públicos de Google Drive.'],
- ['El contacto se pierde','Botones sin destino, indicadores en «0», un teléfono con prefijo «+31» (Países Bajos), siete teléfonos y siete correos, y un WhatsApp que responde «no podemos responder» sin decir cuándo.'],
+ ['No queda claro qué vende','La web habla de SST y estilo de vida; LinkedIn de salud ocupacional; Facebook se presenta como laboratorio médico. Huoli, el servicio premium, ya tiene páginas propias en la web, pero su botón de demo no funciona y en redes se mezcla con exámenes de ingreso.'],
+ ['Datos personales expuestos','Uno de los banners del inicio sigue pidiendo nombre, cédula y teléfono por correo, sin aviso de privacidad. La política de datos está publicada en Políticas, pero no aparece junto a ese banner, en el pie de página ni en WhatsApp. Los portafolios circulan como PDF públicos de Google Drive.'],
+ ['El contacto se pierde','Los botones «Agenda tu demo» de Asesoría y de Huoli no llevan a ninguna parte, el pie de página muestra un teléfono con prefijo «+31» (Países Bajos), hay demasiados teléfonos y correos, y el WhatsApp responde «no podemos responder» sin decir cuándo.'],
  ['Las esperas pesan en la reputación','Las reseñas negativas repiten lo mismo: esperas de dos a cinco horas y llamados desordenados. Algunas respuestas culpan al usuario y otras quedaron sin responder. Es un tema operativo antes que de marketing.']];
 document.getElementById('finds').innerHTML=finds.map(([t,d])=>`<div class="find"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('');
+
+const webchk=[
+ ['Indicadores 2025','ok','Ya muestran cifras: 49.500 servicios, 12.500 usuarios, 68 ciudades, 97 % de clientes satisfechos, 98 % recomiendan, 11.100 horas de asesoría. Falta decir de dónde salen.'],
+ ['Política de datos personales','ok','Publicada en Políticas junto a otras 8 políticas y los estados financieros 2024.'],
+ ['Huoli en la web','ok','Aparece en el carrusel y en una sección del inicio; Wellbeing, Care y Family tienen página con preguntas frecuentes.'],
+ ['Blog','ok','Tiene un artículo sobre bienestar corporativo (agosto de 2025). Falta frecuencia.'],
+ ['Pilares de «¿Cómo lo hacemos?»','ok','Ahora son cuatro, con títulos. El texto sigue siendo abstracto (ver Mensajes más simples).'],
+ ['Banner que pide cédula por correo','pend','Sigue en el carrusel del inicio, sin aviso de privacidad.'],
+ ['Botones «Agenda tu demo»','pend','Los de Asesoría y Huoli no tienen enlace.'],
+ ['Teléfono con prefijo «+31»','pend','Sigue en el pie de todas las páginas; el bloque de Cotizaciones ya usa +601.'],
+ ['Promesas absolutas','pend','Siguen «garantizan su satisfacción» y «cero desviaciones y total conformidad».'],
+ ['Testimonio interno','pend','Uno de los cinco testimonios es de una persona con cargo comercial de la IPS.'],
+ ['Nombre de marca','pend','«Entorno y Cia» en el titular, «Entorno & Compañía IPS» en la pestaña, «Entorno y Compañía» en el pie.'],
+ ['Código REPS y política en el pie','pend','No aparecen en el pie de página.'],
+ ['Correos en Contacto','pend','Un canal de soporte usa el correo personal de una colaboradora; conviene un buzón por función.']];
+document.getElementById('webchk').innerHTML=webchk.map(([o,e,d])=>`<tr><td><b>${esc(o)}</b></td><td>${e==='ok'?'<span class="tag" style="color:var(--green)">Resuelto</span>':'<span class="tag medio">Pendiente</span>'}</td><td>${esc(d)}</td></tr>`).join('');
 
 const msgs=[
  ['Web · ¿Cómo lo hacemos?','«Énfasis en la Estandarización y el Beneficio: con procesos estandarizados de cumplimiento legal que garantizan su satisfacción y la mejora continua.»','Palabras abstractas y una promesa absoluta («garantizan»). No dice qué recibe la empresa.','Hacemos los exámenes y la asesoría que su empresa necesita para cumplir la ley, con resultados a tiempo.'],
  ['Web · pilares','«Cumplimiento y Calidad · Equilibrio y Verificación · Impacto y Propósito»','Son valores internos, no beneficios. Ninguno responde «¿y yo qué gano?».','Cumple la norma · Resultados confiables y a tiempo · Equipos más sanos y productivos.'],
- ['Web · pilar sin título','«Ejecutamos con acompañamiento técnico, centrándonos en el estilo de vida de su gente.»','«Ejecutamos» y «acompañamiento técnico» suenan a proceso interno.','Le acompañamos paso a paso y además cuidamos los hábitos de salud de su equipo.'],
+ ['Web · pilar «Soporte y Estilo de Vida»','«Ejecutamos con acompañamiento técnico, centrándonos en el estilo de vida de su gente.»','«Ejecutamos» y «acompañamiento técnico» suenan a proceso interno.','Le acompañamos paso a paso y además cuidamos los hábitos de salud de su equipo.'],
  ['Web · banner principal','«Dando cumplimiento al DECRETO 1757 DE 1994 y la CIRCULAR EXTERNA 02 DE 2022, la IPS Entorno & Compañía LTDA invita a todos los usuarios a participar en convocatoria para construir la Asociación de Usuarios…»','Abre con la norma y en mayúsculas; la invitación queda al final. Además dice «ices» en lugar de IPS.','¿Se ha atendido con nosotros en los últimos dos años? Únase a la Asociación de Usuarios y ayúdenos a mejorar. (La norma va en letra pequeña al pie.)'],
  ['Web · Laboratorio clínico','«Evaluaciones clínicas confiables que apoyan el diagnóstico oportuno y la toma de decisiones en salud y SST.»','Sigla sin explicar y frase larga que no dice dónde ni en cuánto tiempo.','Exámenes de laboratorio en nuestra sede, con resultados rápidos para usted y su empresa.'],
  ['Web · Exámenes ocupacionales','«Evaluaciones integrales del estado de salud del trabajador, orientada a la prevención y a la aptitud según el perfil del cargo.»','«Aptitud según el perfil del cargo» es lenguaje técnico; falta nombrar los tipos de examen.','Exámenes de ingreso, periódicos y de retiro para saber si cada persona está apta para su cargo.'],
  ['Web · menú','«Extramurales»','Término técnico del sector que el cliente no usa.','Atención en su empresa.'],
- ['Web · menú','«Huoli Wellbeing · Huoli Care · Huoli Family»','Tres nombres en inglés sin explicar qué es Huoli ni para quién es cada uno.','Huoli: medicina de estilo de vida para líderes, personas y familias, con una línea por versión validada por la directora.'],
+ ['Web · menú','«Huoli Wellbeing · Huoli Care · Huoli Family»','Tres nombres en inglés; para saber para quién es cada uno hay que entrar a cada página.','Huoli, medicina de estilo de vida: Wellbeing para empresas · Care, consulta para personas · Family para familias.'],
+ ['Web · ¿Por qué elegirnos?','«¿Por qué elegir Entorno y Cia?»','Usa un nombre informal distinto al del logo y al del pie de página.','¿Por qué elegir ENTORNO Y COMPAÑÍA?'],
+ ['Web · Lo que hemos logrado','«Un hito alcanzado gracias al diseño de un MVP de alto impacto, implementado con cero desviaciones y total conformidad bajo los más altos estándares de auditoría.»','Siglas en inglés (MVP) y promesas absolutas que nadie puede comprobar.','Proyecto cofinanciado por MinCiencias y segundo puesto en Bogotá en la convocatoria de innovación.'],
  ['Web · trato','«Garantizan su satisfacción» junto a «Agenda tu cita»','Mezcla usted y tú en la misma página.','Usted en toda la web; tú solo en Instagram y Facebook.'],
  ['Instagram · pieza','«Top 5 de énfasis más solicitados en exámenes periódicos»','«Énfasis» es jerga interna.','Los 5 exámenes que más piden las empresas.'],
  ['Instagram · Huoli','«Un nuevo modelo de alto desempeño y sostenible llega a Bogotá para alta dirección.»','No dice qué es ni qué cambia para el líder.','Huoli: un programa médico para que los líderes cuiden su energía, su sueño y su manejo del estrés.'],
@@ -217,7 +246,7 @@ const msgs=[
 document.getElementById('msgs').innerHTML=msgs.map(([w,n,p,s])=>`<tr><td><b>${esc(w)}</b></td><td class="now">${esc(n)}</td><td>${esc(p)}</td><td class="new">${esc(s)}</td></tr>`).join('');
 
 const chan=[
- ['1. Página web','2,5',['Sello Vigilado Supersalud, PQRS, medios de pago y portal de certificados.','Fotos reales de la sede en los servicios.'],['Pide cédula por correo sin aviso de privacidad.','«Agenda tu demo» y «Escríbenos» sin destino; indicadores en «0».','Huoli sin tarjeta en el inicio; blog sin contenido visible.','No se ve el código de habilitación (REPS).'],'Dos rutas desde el inicio: Empresas (cotizar) y Personas (agendar).'],
+ ['1. Página web','3,0',['Indicadores 2025 visibles: 49.500 servicios, 12.500 usuarios, 68 ciudades, 97 % de clientes satisfechos.','Políticas publicadas en PDF, incluida la de datos personales (V4, octubre 2026).','Páginas de servicio y de Huoli con preguntas frecuentes.','Sello Vigilado Supersalud, PQRS, medios de pago y portal de certificados.'],['Un banner pide cédula por correo sin aviso de privacidad.','«Agenda tu demo» de Asesoría y Huoli sin enlace.','Prefijo «+31» en el pie de todas las páginas.','No se ve el código de habilitación (REPS); 8 de 21 imágenes sin texto alternativo.'],'Dos rutas desde el inicio: Empresas (cotizar) y Personas (agendar).'],
  ['2. LinkedIn empresa','2,0',['Página activa, con anuncios y búsqueda de talento comercial.'],['Logo antiguo y nombre «Entorno & Cía. IPS – Salud Ocupacional».','Servicios: una sola etiqueta y «En remoto».','Pocas publicaciones e imágenes de banco.'],'Actualizar logo, nombre y la lista completa de servicios.'],
  ['2. LinkedIn directora','2,5',['Más de 500 contactos; es el rostro creíble de la marca.'],['Titular solo de siglas SG-SST.','Portada con logo antiguo y un error («especialzada»).','Destacados como PDF de Drive.'],'Nuevo titular y una publicación semanal sobre estilo de vida y trabajo.'],
  ['3. Instagram','2,0',['Piezas Huoli de muy buena calidad visual.','Reels, carruseles y trivias.'],['48 seguidores y 200 seguidos.','Contenido para empresas en un canal de personas.','Tres estilos visuales y restos de texto («periódicosything», «INSPIRATIONS»).'],'Definir Instagram para personas y Huoli; cinco historias destacadas.'],
@@ -230,7 +259,7 @@ const acts=[
  ['Retirar la solicitud de cédula por correo del banner y reemplazarla por formulario con autorización de datos.','Web','Urgente','Entorno'],
  ['Publicar la política de tratamiento de datos en el pie de la web, WhatsApp y Messenger.','Web y mensajería','Urgente','Entorno'],
  ['Completar la matriz de accesos, activar verificación en dos pasos y retirar administradores externos.','Todos','Urgente','Entorno'],
- ['Corregir botones sin destino, prefijo «+31», indicadores en «0» y errores de redacción.','Web','Urgente','Entorno'],
+ ['Enlazar los botones «Agenda tu demo», corregir el prefijo «+31» del pie y la palabra «Sabados».','Web','Urgente','Entorno'],
  ['Aprobar los textos simples de la sección «Mensajes más simples».','Todos','Mes 1','Conjunto'],
  ['Aplicar nombre ENTORNO Y COMPAÑÍA, logo «ec» y portadas nuevas en LinkedIn, Facebook, WhatsApp y perfil de la directora.','Todos','Mes 1','Simoné'],
  ['Configurar WhatsApp: menú, mensaje fuera de horario y catálogo por servicio sin carrito.','WhatsApp','Mes 1','Simoné'],
@@ -243,7 +272,8 @@ const acts=[
  ['Instalar medición: Analytics, Tag Manager y enlaces medidos; contar como conversión la cita confirmada.','Web y redes','Mes 3','Entorno'],
  ['Línea editorial por canal: LinkedIn para empresas, Instagram para personas y Huoli, Facebook para familias.','Redes','Mes 3 a 6','Simoné'],
  ['Seguimiento después de la atención: pedir reseña, recordar exámenes periódicos y proponer referidos.','WhatsApp y correo','Mes 4 a 6','Conjunto'],
- ['Revisar tiempos de espera y orden de llamados en la sede.','Sede','En paralelo','Entorno']];
+ ['Revisar tiempos de espera y orden de llamados en la sede.','Sede','En paralelo','Entorno'],
+ ['Indicar debajo de los indicadores 2025 de dónde salen (encuesta, periodo y número de respuestas).','Web','Mes 1','Entorno']];
 const phases=['Todas','Urgente','Mes 1','Mes 2','Mes 3 y más','En paralelo'];
 const match=(p,f)=>f==='Todas'||p===f||(f==='Mes 2'&&p.startsWith('Mes 2'))||(f==='Mes 3 y más'&&/^Mes [3-6]|^Mes 4/.test(p));
 const chips=document.getElementById('chips');
