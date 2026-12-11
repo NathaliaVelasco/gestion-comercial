@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Auditoría digital Entorno y Compañía</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: informe de consultoría para la gerencia de una IPS; claro, sereno, sin adornos.
+   IDEA: un tablero de diagnóstico clínico: signos vitales de la marca por canal, luego la receta.
+   PICTURE: el tablero de calificación por canal (barras de 1 a 5) en la primera pantalla.
+   COLOUR and TYPE: azul y verde de la marca ENTORNO Y COMPAÑÍA sobre blanco; Montserrat (como el logo) + Source Sans 3.
+   LAYOUT: banda de título con logo, tablero, enlaces de sección, luego secciones de lectura y tablas de trabajo. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d1b26);--soft:light-dark(#eef5f9,#132634);--line:light-dark(#d5e2ea,#24394a);
+--ink:light-dark(#14232e,#e6eef3);--mute:light-dark(#506370,#9fb3c1);
+--navy:light-dark(#164e7a,#7fb6e0);--green:light-dark(#2b8f3f,#6fd07f);
+--high:light-dark(#b42318,#ff8a7a);--mid:light-dark(#9a5b00,#f2b84b);--low:light-dark(#506370,#9fb3c1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.1;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(30px,4.4vw,48px);color:var(--navy)}
+h2{font-size:clamp(24px,3vw,34px);color:var(--navy);margin-top:0}
+h3{font-size:19px}
+p{max-width:70ch;margin:0 0 1em}
+a{color:var(--navy)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.soft{background:var(--soft)}
+header.band{border-bottom:4px solid var(--green);padding-bottom:32px}
+.logo{display:block;width:min(340px,80%);height:auto;margin-bottom:28px;border-radius:8px}
+:root[data-theme=dark] .logo{background:#fff;padding:10px}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .logo{background:#fff;padding:10px}}
+.meta{color:var(--mute);font-size:15px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr)}}
+.lead{font-size:clamp(18px,1.8vw,21px)}
+.board{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px}
+.board h3{margin-bottom:4px}.board .meta{margin-bottom:14px}
+.row{display:grid;grid-template-columns:10.5em minmax(0,1fr) 2.6em;gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+.row b{font-weight:600;font-size:15px;line-height:1.25}
+.row small{display:block;color:var(--mute);font-size:13px;font-weight:400}
+.track{height:14px;background:var(--soft);border-radius:7px;overflow:hidden}
+.bar{height:100%;border-radius:7px;background:var(--navy);transform-origin:left;animation:grow .8s ease-out both}
+.bar.ok{background:var(--green)}
+.row span{font-family:Montserrat,sans-serif;font-weight:700;text-align:right;white-space:nowrap}
+@keyframes grow{from{transform:scaleX(0)}}
+@media(prefers-reduced-motion:reduce){.bar{animation:none}}
+nav.scroll{display:flex;gap:8px;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);white-space:nowrap}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+nav a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:10px 14px;border-radius:22px;background:var(--soft);min-height:44px;display:inline-flex;align-items:center}
+nav a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.finds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:20px}
+.find{border-top:3px solid var(--navy);padding-top:14px}
+.find h3{color:var(--navy)}
+table{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:15.5px}
+th{text-align:left;font-family:Montserrat,sans-serif;font-size:13.5px;color:var(--mute);font-weight:600;padding:10px 12px;border-bottom:2px solid var(--line);vertical-align:bottom}
+td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+td.now{color:var(--mute);font-style:italic}
+td.new{font-weight:600;color:var(--green)}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:12px;white-space:nowrap;border:1px solid currentColor}
+.alto{color:var(--high)}.medio{color:var(--mid)}.bajo{color:var(--low)}
+.pend{color:var(--mute)}
+.rules{counter-reset:r;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px 28px}
+.rules li{counter-increment:r;padding-left:2.4em;position:relative}
+.rules li::before{content:counter(r);position:absolute;left:0;top:0;width:1.8em;height:1.8em;border-radius:50%;background:var(--green);color:#fff;font:700 14px/1.8em Montserrat,sans-serif;text-align:center}
+:root[data-theme=dark] .rules li::before{color:#0d1b26}
+.chan{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.card{border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--bg)}
+.card h3{color:var(--navy);display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.card h3 em{font-style:normal;font-size:15px;color:var(--mute);white-space:nowrap}
+.card ul{padding-left:1.1em;margin:.3em 0 0}.card li{margin-bottom:.35em}
+.card .k{font-weight:600;font-size:14px;color:var(--green);margin-top:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.chips button{font:600 15px "Source Sans 3",sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--navy);color:var(--bg);border-color:var(--navy)}
+.note{font-size:15px;color:var(--mute)}
+footer{font-size:15px;color:var(--mute)}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-weight:600;font-style:normal;font-size:13px}.stack td:empty{display:none}.row{grid-template-columns:8em minmax(0,1fr) 2.4em}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band">
+ <div class="wrap top">
+  <div>
+   <img class="logo" src="img/logo-entorno.png" alt="Entorno y Compañía, la IPS de las Buenas Empresas">
+   <h1>Su reputación es fuerte; su comunicación digital aún no la refleja</h1>
+   <p class="lead">Google le da 4,4 estrellas con 309 reseñas. Pero en la web y las redes la marca aparece con tres logos y siete nombres, los mensajes cuestan entenderse y el contacto se pierde antes de agendar.</p>
+   <p class="meta">Auditoría de activos digitales · Preparada por Simoné para la Dra. Leyla Rossi, directora · Revisión del 2 de diciembre de 2026 · Documento vivo: se actualiza en cada sesión semanal</p>
+  </div>
+  <div class="board" aria-label="Calificación por canal">
+   <h3>Estado de cada canal</h3>
+   <div class="meta">Nota de 1 a 5 según identidad, claridad del mensaje y facilidad para contactar</div>
+   <div id="board"></div>
+  </div>
+ </div>
+</header>
+
+<nav class="scroll" aria-label="Secciones">
+ <a href="#hallazgos">Hallazgos</a><a href="#lenguaje">Mensajes más simples</a><a href="#canales">Canal por canal</a><a href="#acciones">Plan de acciones</a><a href="#accesos">Accesos</a><a href="#fuentes">Fuentes</a>
+</nav>
+
+<section class="band" id="hallazgos">
+ <div class="wrap">
+  <h2>Cinco hallazgos que afectan el negocio</h2>
+  <p>Ordenados por su efecto en la captación de empresas y pacientes. Los dos primeros se corrigen en semanas y con poco costo.</p>
+  <div class="finds" id="finds"></div>
+ </div>
+</section>
+
+<section class="band soft" id="lenguaje">
+ <div class="wrap">
+  <h2>Mensajes confusos y cómo decirlo más simple</h2>
+  <p>Varios textos hablan desde la norma o desde el proceso interno, no desde lo que recibe la persona. El resultado: un gerente o un paciente lee y no sabe qué hacer. Estas son las frases que más conviene cambiar, con una propuesta para validar con la gerencia.</p>
+  <table class="stack">
+   <thead><tr><th>Dónde</th><th>Hoy dice</th><th>Por qué confunde</th><th>Propuesta más simple</th></tr></thead>
+   <tbody id="msgs"></tbody>
+  </table>
+  <h3 style="margin-top:36px">Siete reglas para escribir en ENTORNO Y COMPAÑÍA</h3>
+  <ol class="rules">
+   <li><b>Primero el beneficio, después el cómo.</b> «Resultados el mismo día» antes que «procesos estandarizados».</li>
+   <li><b>Una idea por frase.</b> Máximo 20 palabras. Si necesita una coma más, probablemente son dos frases.</li>
+   <li><b>Toda sigla se explica la primera vez:</b> «Seguridad y Salud en el Trabajo (SST)». Escribir siempre SG-SST, no SGSST.</li>
+   <li><b>Un trato por canal.</b> Usted en la web, LinkedIn y documentos para empresas; tú en Instagram y Facebook para personas. Nunca los dos en la misma pieza.</li>
+   <li><b>Hechos en lugar de promesas.</b> Cambiar «garantizamos», «cero desviaciones» o «total conformidad» por datos que se puedan comprobar.</li>
+   <li><b>La norma respalda, no titula.</b> La Resolución 1843 de 2025 va como argumento, no como primera línea.</li>
+   <li><b>Mismos nombres en todas partes.</b> ENTORNO Y COMPAÑÍA y la misma lista de servicios en web, redes, WhatsApp y propuestas.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="band" id="canales">
+ <div class="wrap">
+  <h2>Canal por canal</h2>
+  <p>Lo que está bien, lo que falla y la primera acción en cada canal, en el orden de la revisión.</p>
+  <div class="chan" id="chan"></div>
+ </div>
+</section>
+
+<section class="band soft" id="acciones">
+ <div class="wrap">
+  <h2>Plan de acciones concretas</h2>
+  <p>Primero lo legal y de seguridad; luego lo que detiene fugas con poco esfuerzo; al final lo que construye posicionamiento. Encaja en los seis meses de la consultoría (enero a junio de 2027). Responsables y fechas se confirman en la sesión semanal.</p>
+  <div class="chips" role="group" aria-label="Filtrar por fase" id="chips"></div>
+  <table class="stack">
+   <thead><tr><th>N.º</th><th>Acción</th><th>Canal</th><th>Fase</th><th>Lidera</th><th>Estado</th></tr></thead>
+   <tbody id="acts"></tbody>
+  </table>
+  <p class="note">Lidera: «Entorno» ejecuta o aprueba internamente; «Simoné» propone el contenido o la herramienta y Entorno aprueba; «Conjunto» se trabaja en sesión.</p>
+ </div>
+</section>
+
+<section class="band" id="accesos">
+ <div class="wrap">
+  <h2>Matriz de activos y accesos</h2>
+  <p>Desde afuera no se ve quién es dueño de cada cuenta. Se completa con la gerencia. La regla: cada activo a nombre de la empresa, con dos administradores internos y verificación en dos pasos.</p>
+  <table class="stack">
+   <thead><tr><th>Activo</th><th>A nombre de</th><th>Riesgo</th><th>Qué verificar</th></tr></thead>
+   <tbody id="assets"></tbody>
+  </table>
+  <p class="note">Las recomendaciones sobre datos personales (Ley 1581 de 2012) y publicidad en salud (Ley 23 de 1981) deben validarse con el asesor jurídico de la IPS antes de publicar cambios.</p>
+ </div>
+</section>
+
+<footer class="band soft" id="fuentes">
+ <div class="wrap">
+  <h2>Fuentes</h2>
+  <p>Sitio <a href="https://entornoycia.co/">entornoycia.co</a> y capturas de LinkedIn, Instagram, Facebook, Google Maps y WhatsApp, revisados el 2 de diciembre de 2026. <a href="https://normograma.supersalud.gov.co/compilacion/docs/resolucion_mtra_1843_2025.htm">Resolución 1843 de 2025, Ministerio del Trabajo</a>. <a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=68760">Ley 23 de 1981, ética médica</a>. Política interna POL.DIE.006 de tratamiento de datos personales, V4.</p>
+  <p>Por confidencialidad, las reseñas se resumen por patrones, sin nombres de usuarios ni información de salud.</p>
+  <p>Simoné · Consultoría estratégica y táctica de comunicaciones externas</p>
+ </div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const board=[
+ ['Google','4,4 ★ · 309 reseñas',4.0],
+ ['Página web','entornoycia.co',2.5],
+ ['LinkedIn directora','Más de 500 contactos',2.5],
+ ['LinkedIn empresa','208 seguidores',2.0],
+ ['Facebook','90 seguidores',2.0],
+ ['Instagram','48 seguidores',2.0],
+ ['WhatsApp','Línea comercial',2.0]];
+document.getElementById('board').innerHTML=board.map(([n,s,v])=>`<div class="row"><b>${esc(n)}<small>${esc(s)}</small></b><div class="track"><div class="bar${v>=3.5?' ok':''}" style="width:${v/5*100}%"></div></div><span>${v.toFixed(1).replace('.',',')}</span></div>`).join('');
+
+const finds=[
+ ['Una marca, muchas caras','Conviven el logo antiguo del globo y el nuevo «ec». El nombre aparece de siete formas: Entorno & Compañía, Entorno y Cía IPS, Entorno & Cía. IPS, Entornoyciaips, Entorno IPS, Entorno_Comercial y Sociedad Entorno y Compañía Ltda. La decisión ya tomada es ENTORNO Y COMPAÑÍA; falta aplicarla.'],
+ ['No queda claro qué vende','La web habla de SST y estilo de vida; LinkedIn de salud ocupacional; Facebook se presenta como laboratorio médico. Huoli, el servicio premium, casi no aparece y se mezcla con exámenes de ingreso.'],
+ ['Datos personales expuestos','El banner principal pide nombre, cédula y teléfono por correo, sin aviso de privacidad. La política de datos existe pero no se ve en el inicio ni en WhatsApp. Los portafolios circulan como PDF públicos de Google Drive.'],
+ ['El contacto se pierde','Botones sin destino, indicadores en «0», un teléfono con prefijo «+31» (Países Bajos), siete teléfonos y siete correos, y un WhatsApp que responde «no podemos responder» sin decir cuándo.'],
+ ['Las esperas pesan en la reputación','Las reseñas negativas repiten lo mismo: esperas de dos a cinco horas y llamados desordenados. Algunas respuestas culpan al usuario y otras quedaron sin responder. Es un tema operativo antes que de marketing.']];
+document.getElementById('finds').innerHTML=finds.map(([t,d])=>`<div class="find"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('');
+
+const msgs=[
+ ['Web · ¿Cómo lo hacemos?','«Énfasis en la Estandarización y el Beneficio: con procesos estandarizados de cumplimiento legal que garantizan su satisfacción y la mejora continua.»','Palabras abstractas y una promesa absoluta («garantizan»). No dice qué recibe la empresa.','Hacemos los exámenes y la asesoría que su empresa necesita para cumplir la ley, con resultados a tiempo.'],
+ ['Web · pilares','«Cumplimiento y Calidad · Equilibrio y Verificación · Impacto y Propósito»','Son valores internos, no beneficios. Ninguno responde «¿y yo qué gano?».','Cumple la norma · Resultados confiables y a tiempo · Equipos más sanos y productivos.'],
+ ['Web · pilar sin título','«Ejecutamos con acompañamiento técnico, centrándonos en el estilo de vida de su gente.»','«Ejecutamos» y «acompañamiento técnico» suenan a proceso interno.','Le acompañamos paso a paso y además cuidamos los hábitos de salud de su equipo.'],
+ ['Web · banner principal','«Dando cumplimiento al DECRETO 1757 DE 1994 y la CIRCULAR EXTERNA 02 DE 2022, la IPS Entorno & Compañía LTDA invita a todos los usuarios a participar en convocatoria para construir la Asociación de Usuarios…»','Abre con la norma y en mayúsculas; la invitación queda al final. Además dice «ices» en lugar de IPS.','¿Se ha atendido con nosotros en los últimos dos años? Únase a la Asociación de Usuarios y ayúdenos a mejorar. (La norma va en letra pequeña al pie.)'],
+ ['Web · Laboratorio clínico','«Evaluaciones clínicas confiables que apoyan el diagnóstico oportuno y la toma de decisiones en salud y SST.»','Sigla sin explicar y frase larga que no dice dónde ni en cuánto tiempo.','Exámenes de laboratorio en nuestra sede, con resultados rápidos para usted y su empresa.'],
+ ['Web · Exámenes ocupacionales','«Evaluaciones integrales del estado de salud del trabajador, orientada a la prevención y a la aptitud según el perfil del cargo.»','«Aptitud según el perfil del cargo» es lenguaje técnico; falta nombrar los tipos de examen.','Exámenes de ingreso, periódicos y de retiro para saber si cada persona está apta para su cargo.'],
+ ['Web · menú','«Extramurales»','Término técnico del sector que el cliente no usa.','Atención en su empresa.'],
+ ['Web · menú','«Huoli Wellbeing · Huoli Care · Huoli Family»','Tres nombres en inglés sin explicar qué es Huoli ni para quién es cada uno.','Huoli: medicina de estilo de vida para líderes, personas y familias, con una línea por versión validada por la directora.'],
+ ['Web · trato','«Garantizan su satisfacción» junto a «Agenda tu cita»','Mezcla usted y tú en la misma página.','Usted en toda la web; tú solo en Instagram y Facebook.'],
+ ['Instagram · pieza','«Top 5 de énfasis más solicitados en exámenes periódicos»','«Énfasis» es jerga interna.','Los 5 exámenes que más piden las empresas.'],
+ ['Instagram · Huoli','«Un nuevo modelo de alto desempeño y sostenible llega a Bogotá para alta dirección.»','No dice qué es ni qué cambia para el líder.','Huoli: un programa médico para que los líderes cuiden su energía, su sueño y su manejo del estrés.'],
+ ['Instagram · historia destacada','«S. Ocupacional»','Abreviatura que obliga a adivinar.','Exámenes para empresas.'],
+ ['LinkedIn · titular de la directora','«Brindo soluciones en servicios, asesoría y capacitación relacionados con el SGSST, para clientes corporativos | Consultoría SGSST | Capacitación SST | Consulta Externa de Salud Ocupacional»','Lista de siglas repetidas; no menciona la Medicina de Estilo de Vida ni Huoli.','Directora de Entorno y Compañía IPS | Salud ocupacional y Medicina de Estilo de Vida para empresas | Creadora de Huoli.'],
+ ['WhatsApp · fuera de horario','«En este momento no podemos responder, pero lo haremos lo antes posible.»','No dice cuándo ni ofrece otra salida; suena a rechazo.','Gracias por escribir a Entorno y Compañía. Atendemos de lunes a viernes de 6:40 a. m. a 3:00 p. m. y sábados hasta las 11:40 a. m. Le respondemos al abrir. Escriba 1 si es empresa o 2 para agendar una cita.'],
+ ['Eslogan','«La IPS de las Buenas Empresas»','Funciona y es recordable, pero nunca se explica qué es una «buena empresa».','Mantenerlo y acompañarlo siempre de una línea: «Cuidamos la salud de su gente para que su empresa cumpla y crezca».']];
+document.getElementById('msgs').innerHTML=msgs.map(([w,n,p,s])=>`<tr><td><b>${esc(w)}</b></td><td class="now">${esc(n)}</td><td>${esc(p)}</td><td class="new">${esc(s)}</td></tr>`).join('');
+
+const chan=[
+ ['1. Página web','2,5',['Sello Vigilado Supersalud, PQRS, medios de pago y portal de certificados.','Fotos reales de la sede en los servicios.'],['Pide cédula por correo sin aviso de privacidad.','«Agenda tu demo» y «Escríbenos» sin destino; indicadores en «0».','Huoli sin tarjeta en el inicio; blog sin contenido visible.','No se ve el código de habilitación (REPS).'],'Dos rutas desde el inicio: Empresas (cotizar) y Personas (agendar).'],
+ ['2. LinkedIn empresa','2,0',['Página activa, con anuncios y búsqueda de talento comercial.'],['Logo antiguo y nombre «Entorno & Cía. IPS – Salud Ocupacional».','Servicios: una sola etiqueta y «En remoto».','Pocas publicaciones e imágenes de banco.'],'Actualizar logo, nombre y la lista completa de servicios.'],
+ ['2. LinkedIn directora','2,5',['Más de 500 contactos; es el rostro creíble de la marca.'],['Titular solo de siglas SG-SST.','Portada con logo antiguo y un error («especialzada»).','Destacados como PDF de Drive.'],'Nuevo titular y una publicación semanal sobre estilo de vida y trabajo.'],
+ ['3. Instagram','2,0',['Piezas Huoli de muy buena calidad visual.','Reels, carruseles y trivias.'],['48 seguidores y 200 seguidos.','Contenido para empresas en un canal de personas.','Tres estilos visuales y restos de texto («periódicosything», «INSPIRATIONS»).'],'Definir Instagram para personas y Huoli; cinco historias destacadas.'],
+ ['4. Facebook','2,0',['Botones de WhatsApp y Messenger.','Contenido para familias (regreso a clases).'],['Nombre «Entornoyciaips» y categoría «Laboratorio médico».','0 opiniones; destacado de 2021.','Messenger sin bienvenida ni aviso de privacidad.'],'Cambiar nombre y categoría; activar recomendaciones.'],
+ ['5. Google','4,0',['4,4 estrellas con 309 reseñas; se valora la calidez y la limpieza.','Buena respuesta privada ante un tema de salud.'],['Esperas largas en reseñas negativas.','Respuestas que culpan al usuario y otras sin responder.','Una sola categoría, sin servicios ni publicaciones.'],'Protocolo de respuesta en 48 horas y ficha completa.'],
+ ['Anexo · WhatsApp','2,0',['Cuenta de empresa con horario, portada y descripción.'],['Respuesta automática que no orienta.','Catálogo con logo antiguo y botón «Añadir al carrito».','Misma línea para empresas y pacientes.'],'Menú de bienvenida y mensaje fuera de horario con hora de respuesta.']];
+document.getElementById('chan').innerHTML=chan.map(([t,n,g,b,a])=>`<div class="card"><h3>${esc(t)}<em>${esc(n)} / 5</em></h3><div class="k">Funciona</div><ul>${g.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="k">Falla</div><ul>${b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="k">Primera acción</div><p>${esc(a)}</p></div>`).join('');
+
+const acts=[
+ ['Retirar la solicitud de cédula por correo del banner y reemplazarla por formulario con autorización de datos.','Web','Urgente','Entorno'],
+ ['Publicar la política de tratamiento de datos en el pie de la web, WhatsApp y Messenger.','Web y mensajería','Urgente','Entorno'],
+ ['Completar la matriz de accesos, activar verificación en dos pasos y retirar administradores externos.','Todos','Urgente','Entorno'],
+ ['Corregir botones sin destino, prefijo «+31», indicadores en «0» y errores de redacción.','Web','Urgente','Entorno'],
+ ['Aprobar los textos simples de la sección «Mensajes más simples».','Todos','Mes 1','Conjunto'],
+ ['Aplicar nombre ENTORNO Y COMPAÑÍA, logo «ec» y portadas nuevas en LinkedIn, Facebook, WhatsApp y perfil de la directora.','Todos','Mes 1','Simoné'],
+ ['Configurar WhatsApp: menú, mensaje fuera de horario y catálogo por servicio sin carrito.','WhatsApp','Mes 1','Simoné'],
+ ['Definir qué número atiende empresas y cuál atiende personas, y publicarlos igual en todos los canales.','Todos','Mes 1','Entorno'],
+ ['Protocolo de respuesta a reseñas y respuesta a las pendientes.','Google','Mes 1','Conjunto'],
+ ['Completar Google: categorías, servicios, preguntas frecuentes, publicaciones y enlace de cita.','Google','Mes 2','Simoné'],
+ ['Arquitectura de marca IPS + Huoli y regla de co-marca con aliados.','Marca','Mes 2','Conjunto'],
+ ['Nuevo titular, portada y destacados del perfil de la directora.','LinkedIn','Mes 2','Conjunto'],
+ ['Reestructurar la web en dos rutas (Empresas y Personas) y página de Huoli.','Web','Mes 2 y 3','Conjunto'],
+ ['Instalar medición: Analytics, Tag Manager y enlaces medidos; contar como conversión la cita confirmada.','Web y redes','Mes 3','Entorno'],
+ ['Línea editorial por canal: LinkedIn para empresas, Instagram para personas y Huoli, Facebook para familias.','Redes','Mes 3 a 6','Simoné'],
+ ['Seguimiento después de la atención: pedir reseña, recordar exámenes periódicos y proponer referidos.','WhatsApp y correo','Mes 4 a 6','Conjunto'],
+ ['Revisar tiempos de espera y orden de llamados en la sede.','Sede','En paralelo','Entorno']];
+const phases=['Todas','Urgente','Mes 1','Mes 2','Mes 3 y más','En paralelo'];
+const match=(p,f)=>f==='Todas'||p===f||(f==='Mes 2'&&p.startsWith('Mes 2'))||(f==='Mes 3 y más'&&/^Mes [3-6]|^Mes 4/.test(p));
+const chips=document.getElementById('chips');
+const draw=f=>{document.getElementById('acts').innerHTML=acts.map((a,i)=>[a,i]).filter(([a])=>match(a[2],f)).map(([[t,c,p,l],i])=>`<tr><td>A${String(i+1).padStart(2,'0')}</td><td>${esc(t)}</td><td>${esc(c)}</td><td>${p==='Urgente'?'<span class="tag alto">Urgente</span>':esc(p)}</td><td>${esc(l)}</td><td><span class="tag pend">Pendiente</span></td></tr>`).join('');
+ for(const b of chips.querySelectorAll('button'))b.setAttribute('aria-pressed',b.dataset.f===f)};
+chips.innerHTML=phases.map(p=>`<button type="button" data-f="${esc(p)}" aria-pressed="false">${esc(p)}</button>`).join('');
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b)draw(b.dataset.f)});
+draw('Todas');
+
+const assets=[
+ ['Dominio entornoycia.co y hosting','Por confirmar','alto','Titular, renovación y certificado de seguridad.'],
+ ['Sitio web (WordPress + Elementor)','Por confirmar','alto','Usuarios administradores; retirar excolaboradores y agencias.'],
+ ['Google Business Profile','Por confirmar','alto','Propietario principal y gestores.'],
+ ['Meta: Facebook e Instagram','Por confirmar','alto','Un solo portafolio comercial a nombre de la empresa.'],
+ ['WhatsApp 313 413 0279','Por confirmar','alto','A nombre de quién está la línea.'],
+ ['Portal Certificados y Citas (proveedor)','Proveedor','alto','Contrato de encargo de tratamiento de datos.'],
+ ['LinkedIn página de empresa','Empresa','medio','Agregar un segundo administrador.'],
+ ['Correos corporativos','Empresa','medio','Buzones por función en lugar de por persona.'],
+ ['Portafolios en Google Drive','Por confirmar','medio','Pasar a un enlace corporativo controlado y actualizado.'],
+ ['Analytics, Tag Manager, píxel de Meta','Por confirmar','medio','Si existen y quién los administra.'],
+ ['YouTube','Por confirmar','bajo','Si está activo; si no, retirarlo de la web.']];
+document.getElementById('assets').innerHTML=assets.map(([a,o,r,v])=>`<tr><td><b>${esc(a)}</b></td><td>${esc(o)}</td><td><span class="tag ${r}">${r[0].toUpperCase()+r.slice(1)}</span></td><td>${esc(v)}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>
