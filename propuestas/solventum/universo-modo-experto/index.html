@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Universo Modo Experto · Solventum</title>
+<meta name="description" content="Propuesta económica de Simoné para Solventum: Universo Modo Experto con La Máquina del Tiempo, Solventum Racing League 2027, El Expreso de la Salud y 3 años de infraestructura.">
+<meta property="og:title" content="Universo Modo Experto · Solventum">
+<meta property="og:description" content="Tres experiencias de aprendizaje gamificadas en una sola plataforma, con 3 años de acompañamiento. Preparado por Simoné para Solventum.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+<style>
+  /* Universo Modo Experto: identidad Solventum en su versión clara (fondos menta y blancos, Deep Teal para el texto, Malachite como acento)
+     para distinguirla de las cotizaciones oscuras de cada juego. Una sola apariencia clara por decisión. */
+  :root {
+    --bg: #F3FAF5;
+    --card: #FFFFFF;
+    --mint: #E2F7EA;
+    --mint-2: #CDF1DA;
+    --teal: #01332B;
+    --teal-2: #0B4A3F;
+    --body: #35524B;
+    --muted: #5F7A73;
+    --green: #05DD4D;
+    --green-ink: #047A2E;
+    --line: #CFE6D8;
+    --text: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+    --wrap: 1120px;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--bg); color: var(--teal); font-family: var(--text); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  img { max-width: 100%; display: block; }
+  h1, h2, h3, p, ul, ol { margin: 0; }
+  h1, h2, h3 { text-wrap: balance; }
+  ul, ol { padding: 0; list-style: none; }
+  sup { font-size: .55em; vertical-align: super; line-height: 0; }
+  a { color: var(--green-ink); }
+
+  .wrap { max-width: var(--wrap); margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  main section { padding-block: clamp(56px, 8vw, 100px); scroll-margin-top: 56px; border-top: 1px solid var(--line); }
+  .label { font-size: 12px; font-weight: 700; letter-spacing: .24em; text-transform: uppercase; color: var(--green-ink); }
+  .h2 { font-weight: 800; font-size: clamp(27px, 3.8vw, 42px); line-height: 1.12; letter-spacing: -.01em; }
+  .lead { font-size: clamp(17px, 1.8vw, 20px); color: var(--body); max-width: 64ch; }
+  .head { display: flex; flex-direction: column; gap: 14px; margin-bottom: clamp(28px, 4vw, 44px); }
+  .num { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 50%; background: var(--green); color: var(--teal); font-weight: 800; font-size: 15px; }
+
+  /* Marca */
+  .brandbar { background: #fff; border-bottom: 1px solid var(--line); }
+  .brandbar .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding-block: 16px; }
+  .logo { width: clamp(160px, 19vw, 220px); height: auto; }
+  .for { font-size: 14px; color: var(--muted); }
+  .for b { color: var(--teal); font-weight: 600; }
+
+  /* Hero */
+  .hero { background: linear-gradient(160deg, var(--mint) 0%, var(--bg) 55%, #fff 100%); padding-block: clamp(44px, 7vw, 90px); }
+  .hero .wrap { display: flex; flex-direction: column; gap: clamp(28px, 4vw, 48px); }
+  .hero h1 { font-weight: 800; font-size: clamp(42px, 8vw, 92px); line-height: .98; letter-spacing: -.02em; }
+  .hero h1 span { color: var(--green-ink); }
+  .hero .lead { font-size: clamp(18px, 2.1vw, 23px); color: var(--teal-2); max-width: 48ch; }
+  .facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  .fact { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 4px; }
+  .fact strong { font-weight: 800; font-size: clamp(24px, 3vw, 36px); color: var(--teal); line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .fact span { font-size: 13px; color: var(--muted); line-height: 1.35; }
+
+  /* Nav */
+  nav.toc { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line); backdrop-filter: blur(6px); }
+  nav.toc .wrap { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+  nav.toc .wrap::-webkit-scrollbar { display: none; }
+  nav.toc a { flex: none; color: var(--muted); text-decoration: none; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 15px 12px; border-bottom: 3px solid transparent; }
+  nav.toc a:hover, nav.toc a.on { color: var(--teal); border-bottom-color: var(--green); }
+
+  /* Mapa del universo */
+  .uni { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .uni li { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+  .uni li.home { background: var(--teal); color: #fff; border-color: var(--teal); }
+  .uni li.home .dom { color: var(--green); }
+  .uni li.home p { color: #CFE6DE; }
+  .uni .dom { font-weight: 700; font-size: 14px; color: var(--green-ink); overflow-wrap: anywhere; }
+  .uni h3 { font-size: 19px; font-weight: 800; line-height: 1.25; }
+  .uni p { font-size: 15px; color: var(--body); }
+  .uni .tag { margin-top: auto; align-self: flex-start; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; background: var(--mint); color: var(--teal-2); padding: 5px 10px; border-radius: 999px; }
+  .uni li.home .tag { background: rgba(255,255,255,.12); color: #fff; }
+
+  /* Bloques de sección */
+  .sec-title { display: flex; align-items: center; gap: 14px; }
+  .split { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 48px); align-items: start; }
+  .text { display: flex; flex-direction: column; gap: 16px; color: var(--body); }
+  .text b { color: var(--teal); }
+  .pic { border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: #fff; }
+  .pic img { width: 100%; height: auto; }
+  .pics { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 24px; }
+  .pics img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 14px; border: 1px solid var(--line); }
+  .pics.full img { aspect-ratio: auto; height: auto; }
+
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: clamp(22px, 3vw, 30px); display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+  .card .k { font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--green-ink); }
+  .card h3 { font-size: 20px; font-weight: 800; line-height: 1.25; }
+  .card p { font-size: 15px; color: var(--body); }
+  .amount { font-weight: 800; font-size: clamp(28px, 3.6vw, 40px); line-height: 1.05; font-variant-numeric: tabular-nums; }
+  .amount small { font-size: 14px; font-weight: 600; color: var(--muted); }
+  .cards-2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; margin-top: 28px; }
+
+  .incl li { position: relative; padding: 9px 0 9px 26px; border-bottom: 1px solid var(--line); font-size: 15px; color: var(--body); }
+  .incl li:last-child { border-bottom: 0; }
+  .incl li::before { content: ""; position: absolute; left: 2px; top: 16px; width: 10px; height: 10px; border-radius: 3px; background: var(--green); transform: rotate(45deg); }
+  .incl b { color: var(--teal); }
+  .breakdown { display: grid; gap: 0; }
+  .breakdown div { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+  .breakdown dt { color: var(--body); }
+  .breakdown dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .strike { text-decoration: line-through; color: var(--muted); font-weight: 600; }
+  .note { font-size: 14px; color: var(--body); background: var(--mint); border-radius: 12px; padding: 14px 16px; }
+  .note b { color: var(--teal); }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chips span { font-size: 14px; font-weight: 600; color: var(--teal); background: #fff; border: 1px solid var(--line); padding: 7px 13px; border-radius: 999px; }
+  .chips span b { color: var(--green-ink); }
+
+  .racing-banner { border-radius: 18px; overflow: hidden; border: 1px solid var(--line); margin-bottom: 28px; }
+  .doc-link { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; font-weight: 700; font-size: 15px; color: var(--teal); background: var(--green); padding: 11px 18px; border-radius: 999px; text-decoration: none; }
+  .doc-link:hover { background: #2BE86A; }
+
+  /* Datos */
+  .data { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .data li { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; display: flex; flex-direction: column; gap: 8px; }
+  .data h3 { font-size: 17px; font-weight: 800; }
+  .data p { font-size: 15px; color: var(--body); }
+
+  /* Inversión */
+  .total { background: var(--teal); color: #fff; border-radius: 20px; padding: clamp(26px, 4vw, 40px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(20px, 4vw, 48px); align-items: center; }
+  .total .big { font-weight: 800; font-size: clamp(36px, 5vw, 58px); line-height: 1; color: var(--green); font-variant-numeric: tabular-nums; }
+  .total .cur { display: block; margin-top: 10px; font-size: 15px; color: #CFE6DE; }
+  .total table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .total td { padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,.16); vertical-align: top; }
+  .total td:last-child { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; padding-left: 12px; }
+  .total td small { display: block; color: #A9C9BF; font-size: 13px; }
+  .total tr:last-child td { border-bottom: 0; }
+
+  .pay { margin-top: 28px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  .pay li { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 4px; }
+  .pay .pct { font-weight: 800; font-size: 30px; color: var(--green-ink); line-height: 1; }
+  .pay .when { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  .pay .val { font-weight: 800; font-size: 19px; font-variant-numeric: tabular-nums; }
+  .pay small { font-size: 13px; color: var(--muted); }
+  .phase { margin-top: 24px; font-size: 14px; color: var(--muted); max-width: 90ch; }
+
+  footer { border-top: 1px solid var(--line); padding-block: 28px; font-size: 13px; color: var(--muted); background: #fff; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+  @media (max-width: 960px) {
+    .uni, .pay { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .data { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 760px) {
+    .split, .cards-2, .total { grid-template-columns: 1fr; }
+    .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 520px) {
+    .uni, .pay, .pics { grid-template-columns: 1fr; }
+  }
+</style>
+<link rel="stylesheet" href="../../assets/sm-decision.css">
+<style>.sm-dec { --d-bg:#F3FAF5; --d-card:#FFFFFF; --d-ink:#01332B; --d-body:#35524B; --d-line:#CFE6D8; --d-okbg:#01332B; --d-okink:#FFFFFF; --d-okbody:#CFE6DE; --d-btn:#05DD4D; --d-btnink:#01332B; --d-outline:#047A2E; --d-num:#E2F7EA; --d-numink:#047A2E; }</style>
+</head>
+<body>
+
+<div class="brandbar">
+  <div class="wrap">
+    <img class="logo" src="img/logo-simone.png" alt="Simoné · Desarrollo humano a través del arte">
+    <p class="for">Propuesta económica para <b>María Paula Ramos · Solventum</b> · Diciembre 2026</p>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div style="display:flex;flex-direction:column;gap:18px">
+      <p class="label">Propuesta económica · 2027 a 2029</p>
+      <h1>Universo <span>Modo Experto</span></h1>
+      <p class="lead">Un solo lugar para las experiencias de aprendizaje gamificadas de Solventum: tres juegos, una plataforma propia y tres años de acompañamiento.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><strong>3</strong><span>experiencias gamificadas en un mismo universo</span></div>
+      <div class="fact"><strong>4</strong><span>direcciones bajo modoexperto.com</span></div>
+      <div class="fact"><strong>3 años</strong><span>de infraestructura y mantenimiento</span></div>
+      <div class="fact"><strong>$70,1 M</strong><span>inversión total + IVA, en 4 pagos</span></div>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Secciones">
+  <div class="wrap">
+    <a href="#universo">Universo</a>
+    <a href="#maquina">Máquina del Tiempo</a>
+    <a href="#racing">Racing League</a>
+    <a href="#expreso">Expreso de la Salud</a>
+    <a href="#infraestructura">Infraestructura</a>
+    <a href="#datos">Datos</a>
+    <a href="#inversion">Inversión</a>
+  </div>
+</nav>
+
+<main>
+  <section id="universo">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">El universo</p>
+        <h2 class="h2">Una casa para todas las experiencias de la marca</h2>
+        <p class="lead">El programa gustó tanto que Solventum quiere más juegos y más experiencias. Modo Experto los reúne bajo un mismo dominio, con la identidad de Solventum, para que cada nuevo juego llegue a una plataforma que ya existe y crece.</p>
+      </div>
+      <ul class="uni">
+        <li class="home"><span class="dom">www.modoexperto.com</span><h3>Página de bienvenida</h3><p>La marca y el acceso a los juegos activos.</p><span class="tag">La entrada</span></li>
+        <li><span class="dom">maquinadeltiempo.modoexperto.com</span><h3>La Máquina del Tiempo</h3><p>Escape room híbrido para cirujanos sobre AbThera<sup>™</sup>, Prevena<sup>™</sup> y el portafolio de Solventum.</p><span class="tag">Sección 1</span></li>
+        <li><span class="dom">racing.modoexperto.com</span><h3>Solventum Racing League</h3><p>Temporada 2027 para distribuidores y equipo Solventum, con dos campeonatos y ocho pistas.</p><span class="tag">Sección 2</span></li>
+        <li><span class="dom">expresodelasalud.modoexperto.com</span><h3>El Expreso de la Salud</h3><p>Seis vagones clínicos sobre cuidado de heridas, jugado en LET'S HEAL Ecuador.</p><span class="tag">Ya desarrollado</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="maquina">
+    <div class="wrap">
+      <div class="head">
+        <div class="sec-title"><span class="num">1</span><p class="label">Sección 1 · La Máquina del Tiempo</p></div>
+        <h2 class="h2">El escape room que se renueva con cada caso clínico</h2>
+        <p class="lead">Las maletas físicas ya recorren el país. El ecosistema tecnológico-pedagógico las acompaña: guía la ruta, controla el tiempo, valida las claves, muestra los resultados en vivo y mide lo aprendido, mientras las manos trabajan con los dispositivos reales.</p>
+      </div>
+      <div class="pics">
+        <img src="img/abthera-manos.jpg" alt="Participantes colocando la espuma de AbThera sobre un modelo anatómico" loading="lazy">
+        <img src="img/tablero-evento.jpg" alt="Tablet con la pantalla Misión completada junto a bitácoras del juego" loading="lazy">
+      </div>
+      <div class="cards-2">
+        <div class="card">
+          <span class="k">Desarrollo del ecosistema</span>
+          <h3>6 módulos + caso clínico 1</h3>
+          <span class="amount">$22.500.000 <small>+ IVA</small></span>
+          <p>Un desarrollo integral: los módulos funcionan conectados entre sí. Incluye:</p>
+          <ul class="incl">
+            <li>Bitácora digital</li>
+            <li>Pórtico de Entrada</li>
+            <li>Sala de Escape · 5 estaciones con cierre de puntaje</li>
+            <li>El Gran Tablero</li>
+            <li>Memoria de la Ruta</li>
+            <li>Evaluación del conocimiento</li>
+            <li>Identidad Solventum, Modo Guía y kit de autonomía</li>
+            <li>Caso clínico 1 (hombre de 38 años, accidente automovilístico)</li>
+          </ul>
+          <p class="note"><b>Descuento Universo Modo Experto:</b> el valor de este desarrollo era de <span class="strike">$24.500.000</span>. Por el tamaño del proyecto queda en $22.500.000 + IVA.</p>
+        </div>
+        <div class="card">
+          <span class="k">Versiones clínicas · 2027</span>
+          <h3>Casos clínicos 2 y 3</h3>
+          <span class="amount">$19.000.000 <small>+ IVA</small></span>
+          <dl class="breakdown">
+            <div><dt>Caso 2</dt><dd>$9.500.000</dd></div>
+            <div><dt>Caso 3</dt><dd>$9.500.000</dd></div>
+          </dl>
+          <p><b style="color:var(--teal)">Valor por caso: $9.500.000 + IVA.</b> Si Solventum requiere más casos clínicos, cada uno tiene este mismo valor. Cada caso puede abordar otra área clínica y otro dispositivo del portafolio de Solventum.</p>
+          <ul class="incl">
+            <li>15 pruebas nuevas y claves nuevas para los candados</li>
+            <li>Pistas, cierres de estación, Bitácora y Memoria de la Ruta adaptadas al paciente</li>
+            <li>Ronda de validación con los cirujanos de Solventum</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="racing">
+    <div class="wrap">
+      <div class="head">
+        <div class="sec-title"><span class="num">2</span><p class="label">Sección 2 · Solventum Racing League 2027</p></div>
+        <h2 class="h2">Una temporada para actuar distinto frente al cliente</h2>
+        <p class="lead">Programa gamificado de desarrollo para distribuidores y equipo Solventum en Cuidado Avanzado de Heridas (AWC), en Perú, Ecuador y Colombia.</p>
+      </div>
+      <div class="racing-banner"><img src="img/racing-portada.jpg" alt="Portada de Solventum Racing League 2027 con los ocho autos de las escuderías" loading="lazy"></div>
+      <div class="split">
+        <div class="text">
+          <p><b>El reto.</b> El portafolio AWC llega al hospital a través de muchas manos. Todos reciben información, pero no siempre la convierten en acciones concretas frente al cliente. El reto no es saber más; es actuar distinto en sala, con el cliente y frente a las metas.</p>
+          <p><b>La propuesta.</b> El año se convierte en una temporada de Fórmula 1. Durante cuatro trimestres corren en paralelo dos campeonatos, cada uno en sus propias pistas: el <b>Campeonato Distribuidores</b>, con 5 escuderías, y el <b>Campeonato Equipo Solventum</b>, con 3 escuderías regionales.</p>
+          <p><b>Un enfoque por trimestre:</b> Yo (me preparo y me formo) · Ellos (entiendo y clasifico a mis clientes) · Estrategia (comercial y de producto) · Metas (valido resultados e indicadores).</p>
+          <p><b>Cómo funciona.</b> Cada trimestre es un Gran Premio de tres meses: Prácticas Libres con juego físico presencial, Clasificación con evaluación de conocimiento y Carrera con una Misión en Pista frente a clientes reales. Los pilotos trabajan con el material que la marca ya tiene (Showpad, Litmos y Power BI) y hacen visible su aprendizaje con rutinas de pensamiento del Project Zero de Harvard.</p>
+          <p>El programa se construye sobre <b>El Borde Visible™</b>, la metodología de Simoné: aprendizaje experiencial (Dewey) y pensamiento visible (Harvard). No es un curso: es una temporada en la que el conocimiento se vive, se juega y se lleva a la cuenta.</p>
+          <a class="doc-link" href="solventum-racing-league-2027-propuesta-detallada.pdf" download>Descargar la propuesta detallada de Racing League (PDF)</a>
+        </div>
+        <div class="card">
+          <span class="k">Desarrollo del programa</span>
+          <h3>Solventum Racing League 2027</h3>
+          <span class="amount">$19.780.000 <small>+ IVA</small></span>
+          <ul class="incl">
+            <li><b>Diseño del programa completo:</b> 8 pistas, misiones, rutinas de pensamiento visible y reglas de juego</li>
+            <li><b>8 juegos físicos</b>, uno por trimestre en cada campeonato: naipes, rompecabezas, dominó, cubos y tarjetas</li>
+            <li><b>Ecosistema digital en racing.modoexperto.com:</b> inscripción en la parrilla, garaje con auto personalizable y constructor de logo</li>
+            <li><b>Cinco paneles:</b> piloto, líder de escudería, administrador, gestor y público</li>
+            <li><b>Bitácora digital</b> por escudería, a cargo del Ingeniero de Pista</li>
+            <li><b>Puntuación con tres tablas:</b> por país, por región e individual</li>
+            <li><b>Reconocimientos:</b> copa grupal y medallas por trimestre, insignia Bandera a Cuadros, estrellas de escudería y Gala de Campeones</li>
+            <li><b>Ruta de evaluación:</b> tamizaje inicial, evaluación por trimestre, evaluación de la experiencia y medición final</li>
+            <li><b>Gestión y operación de la temporada</b> por parte de Simoné, con aprobación de Solventum</li>
+          </ul>
+          <p class="note"><b>Un solo juego de cada uno.</b> El valor incluye un ejemplar de cada uno de los 8 juegos físicos. Si se necesitan más copias, se cotizan aparte. Racing League no funciona por casos: trabaja con el conocimiento y el banco de información que ya tiene la marca.</p>
+        </div>
+      </div>
+      <div class="pics full">
+        <img src="img/racing-juegos.jpg" alt="Los ocho juegos físicos de la temporada, uno por trimestre en cada campeonato" loading="lazy">
+        <img src="img/racing-copas.jpg" alt="Copas y medallas de cada trimestre en los colores verde, azul, naranja y dorado" loading="lazy">
+        <img src="img/racing-paneles.jpg" alt="Los cinco paneles del ecosistema: piloto, líder, administrador, gestor y público" loading="lazy">
+        <img src="img/racing-recorrido.jpg" alt="Recorrido de la experiencia digital: entrada, ciclo trimestral y salida de temporada" loading="lazy">
+      </div>
+      <div class="cards-2">
+        <div class="card"><span class="k">Resultados esperados</span>
+          <ul class="incl">
+            <li>Planes de trabajo por cuenta como estándar compartido entre distribuidores y equipo Solventum</li>
+            <li>Modelo de acompañamiento integral visible en cada visita hospitalaria</li>
+            <li>Distribuidores como aliados estratégicos, que dejan de ser proveedores transaccionales</li>
+            <li>Avance medible en conocimiento y en conducta, comparado con la línea base del inicio</li>
+          </ul>
+        </div>
+        <div class="card"><span class="k">La temporada en cifras</span>
+          <div class="chips"><span><b>2</b> campeonatos</span><span><b>8</b> escuderías</span><span><b>8</b> pistas</span><span><b>4</b> trimestres</span><span><b>8</b> juegos físicos</span><span><b>5</b> paneles</span><span><b>3</b> tablas de puntaje</span><span><b>3</b> países</span></div>
+          <p>Temporada de enero a diciembre de 2027 en Perú, Ecuador y Colombia, con hasta 16 pilotos por escudería.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="expreso">
+    <div class="wrap">
+      <div class="head">
+        <div class="sec-title"><span class="num">3</span><p class="label">El Expreso de la Salud</p></div>
+        <h2 class="h2">Un juego ya jugado que entra al universo</h2>
+        <p class="lead">El Expreso de la Salud llevó a 47 profesionales de enfermería por seis vagones clínicos en LET'S HEAL Ecuador. Su diseño y desarrollo ya se facturaron: aquí se integra a Modo Experto, en su propia dirección, para que quede disponible como parte del universo.</p>
+      </div>
+      <div class="pics">
+        <img src="img/anden.jpg" alt="Andén de bienvenida del Expreso de la Salud" loading="lazy">
+        <img src="img/vagon.jpg" alt="Un vagón clínico del Expreso de la Salud" loading="lazy">
+      </div>
+      <p class="note" style="margin-top:20px"><b>Sin costo de desarrollo en esta propuesta.</b> Su alojamiento queda cubierto por la infraestructura de la sección siguiente. Una nueva edición con otros contenidos se cotiza aparte.</p>
+    </div>
+  </section>
+
+  <section id="infraestructura">
+    <div class="wrap">
+      <div class="head">
+        <div class="sec-title"><span class="num">4</span><p class="label">Infraestructura y mantenimiento</p></div>
+        <h2 class="h2">Tres años de plataforma propia, sin carga para Solventum</h2>
+      </div>
+      <div class="split">
+        <div class="card">
+          <span class="k">Por 3 años</span>
+          <h3>Infraestructura y mantenimiento</h3>
+          <span class="amount">$8.850.000 <small>+ IVA</small></span>
+          <p>Base de datos en la nube, dominio y hosting durante 3 años consecutivos. Simoné asume los pagos (incluida la variación del dólar), las copias de seguridad, el monitoreo, el soporte técnico a los Guías y el mantenimiento del ecosistema.</p>
+          <ul class="incl">
+            <li><b>www.modoexperto.com</b> · página de bienvenida con la marca y acceso a los juegos activos</li>
+            <li><b>maquinadeltiempo.modoexperto.com</b> · La Máquina del Tiempo</li>
+            <li><b>racing.modoexperto.com</b> · Racing League</li>
+            <li><b>expresodelasalud.modoexperto.com</b> · El Expreso de la Salud</li>
+          </ul>
+          <p class="note">El hosting se suma a la plataforma con la que hoy se publican los juegos. La base de datos en la nube queda como respaldo cuando se necesite.</p>
+        </div>
+        <div class="card">
+          <span class="k">Características del hosting</span>
+          <div class="chips">
+            <span><b>50 GB</b> espacio NVMe</span>
+            <span><b>700 GB</b> de tráfico al mes</span>
+            <span><b>3 CPU</b> garantizadas</span>
+            <span><b>6 GB</b> de memoria RAM</span>
+            <span>IPv4 + IPv6 activado</span>
+            <span><b>50</b> cuentas de correo</span>
+            <span><b>10</b> bases de datos</span>
+            <span><b>3</b> dominios permitidos</span>
+            <span>WordPress + 400 apps</span>
+            <span>LiteSpeed + LSCache</span>
+            <span>Seguridad Imunify360</span>
+            <span>Constructor de sitios Pro</span>
+            <span>Copias de seguridad</span>
+            <span>SSL gratis (https://)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="datos">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">Tratamiento de datos</p>
+        <h2 class="h2">Inteligencia artificial para crear, no para tratar datos</h2>
+      </div>
+      <ul class="data">
+        <li><h3>Qué hace la IA</h3><p>Se usa para desarrollar elementos de las experiencias. La IA no trata los datos de los participantes.</p></li>
+        <li><h3>Dónde viven los datos</h3><p>En la base de datos y en el hosting del universo. Allí aplica la Ley 1581 de protección de datos personales.</p></li>
+        <li><h3>Qué datos se piden</h3><p>Solo el nombre de cada participante. En ningún momento se piden número de cédula, teléfono, dirección ni correo electrónico.</p></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<!-- Empresas que han confiado en Simoné -->
+<style>
+.sm-clientes{padding:clamp(48px,7vw,80px) 0;font-family:"Lato","Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;color:#01332B;background:#fff;border-top:1px solid #CFE6D8}
+.sm-clientes .sm-in{max-width:1080px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left,0px))}
+.sm-clientes .sm-eb{font-family:"Montserrat",system-ui,sans-serif;font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#047A2E;margin:0}
+.sm-clientes h2{font-family:"Montserrat",system-ui,sans-serif;font-size:clamp(1.6rem,3.6vw,2.3rem);font-weight:800;line-height:1.15;margin:10px 0 0;color:inherit;text-wrap:balance}
+.sm-clientes .sm-lead{color:#35524B;margin:14px 0 32px;max-width:62ch;line-height:1.6}
+.sm-clientes ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.sm-clientes li{background:#fff;border:1px solid #CFE6D8;border-radius:10px;height:120px;display:flex;align-items:center;justify-content:center;padding:18px 22px;min-width:0}
+.sm-clientes img{max-width:100%;max-height:70px;width:auto;height:auto;object-fit:contain;display:block}
+@media (max-width:860px){.sm-clientes ul{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){.sm-clientes ul{grid-template-columns:1fr 1fr}.sm-clientes li{height:96px;padding:14px}.sm-clientes img{max-height:54px}}
+</style>
+<section class="sm-clientes" id="clientes" aria-label="Empresas que han confiado en Simoné">
+  <div class="sm-in">
+    <p class="sm-eb">Experiencia con empresas</p>
+    <h2>Empresas que han confiado en Simoné</h2>
+    <p class="sm-lead">Organizaciones de distintos sectores han vivido con sus equipos nuestras experiencias de desarrollo humano a través del arte.</p>
+    <ul>
+      <li><img src="../../clientes-simone/bancoldex.png" alt="Bancóldex"></li>
+      <li><img src="../../clientes-simone/nueva-eps.png" alt="Nueva EPS"></li>
+      <li><img src="../../clientes-simone/fundacion-santa-fe.png" alt="Fundación Santa Fe de Bogotá"></li>
+      <li><img src="../../clientes-simone/imprenta-nacional.png" alt="Imprenta Nacional de Colombia"></li>
+      <li><img src="../../clientes-simone/camara-comercio-cartagena.png" alt="Cámara de Comercio de Cartagena · Tejiendo Progreso en Bolívar"></li>
+      <li><img src="../../clientes-simone/centro-mayor.png" alt="Centro Mayor Centro Comercial"></li>
+      <li><img src="../../clientes-simone/cavipetrol.png" alt="Cavipetrol"></li>
+      <li><img src="../../clientes-simone/ajover.png" alt="Ajover"></li>
+      <li><img src="../../clientes-simone/tecna.png" alt="Tecna"></li>
+      <li><img src="../../clientes-simone/roche.png" alt="Roche"></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Testimonios -->
+<style>
+.sm-testi{padding:0 0 clamp(48px,7vw,80px);font-family:"Lato","Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;color:#01332B;background:#fff}
+.sm-testi .sm-in{max-width:1080px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left,0px))}
+.sm-testi .sm-eb{font-family:"Montserrat",system-ui,sans-serif;font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#047A2E;margin:0}
+.sm-testi h2{font-family:"Montserrat",system-ui,sans-serif;font-size:clamp(1.5rem,3.2vw,2.1rem);font-weight:800;line-height:1.15;margin:10px 0 28px;color:inherit;text-wrap:balance}
+.sm-testi ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sm-testi li{background:#F3FAF5;border:1px solid #CFE6D8;border-radius:12px;padding:24px;min-width:0;display:flex;flex-direction:column;gap:16px}
+.sm-testi blockquote{margin:0;font-size:1rem;line-height:1.6;position:relative;padding-top:26px;color:#35524B}
+.sm-testi blockquote::before{content:"\201C";position:absolute;top:-10px;left:-2px;font-family:Georgia,serif;font-size:3.2rem;line-height:1;color:#047A2E}
+.sm-testi .who{margin-top:auto;font-family:"Montserrat",system-ui,sans-serif;font-size:.86rem;line-height:1.4}
+.sm-testi .who b{display:block;font-weight:700}
+.sm-testi .who span{color:#5F7A73}
+@media (max-width:560px){.sm-testi ul{grid-template-columns:1fr}}
+</style>
+<section class="sm-testi" id="testimonios" aria-label="Testimonios">
+  <div class="sm-in">
+    <p class="sm-eb">Testimonios</p>
+    <h2>Lo que dicen quienes han vivido la experiencia</h2>
+    <ul>
+      <li><blockquote>Con Simoné pude comunicar de manera objetiva a la comunidad en general las mejores prácticas para prevenir un ACV. Fueron creativos, innovadores y muy fáciles de entender.</blockquote><p class="who"><b>Diana María Castelblanco</b><span>Coordinadora Asistencial Centros de Cuidado Clínico · Fundación Santa Fe de Bogotá</span></p></li>
+      <li><blockquote>Aprendí a cuidar mi cuerpo; me enseñaron de manera didáctica y creativa.</blockquote><p class="who"><b>Visitante · Expreso de la Salud</b><span>Fundación Santa Fe de Bogotá</span></p></li>
+      <li><blockquote>Superaron nuestras expectativas: encontraron el equilibrio entre las necesidades comerciales y las necesidades humanas que tenía nuestro equipo del call center.</blockquote><p class="who"><b>Katherine Arenas</b><span>Líder Centro de Servicio · Ajover - Darnell</span></p></li>
+      <li><blockquote>Una experiencia de reflexión, empoderamiento y llamado a sentir de una forma diferente. Nos ayuda a reconocernos, valorar lo que nos rodea y motivarnos para el trabajo en equipo.</blockquote><p class="who"><b>Diana María Álvarez</b><span>Productos Alimenticios Doria</span></p></li>
+    </ul>
+  </div>
+</section>
+
+<main>
+  <section id="inversion">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">Inversión</p>
+        <h2 class="h2">Inversión total del Universo Modo Experto</h2>
+      </div>
+      <div class="total">
+        <div>
+          <span class="big">$70.130.000</span>
+          <span class="cur">Pesos colombianos (COP) + IVA · tres experiencias y 3 años de infraestructura y mantenimiento</span>
+        </div>
+        <table>
+          <tr><td>La Máquina del Tiempo · desarrollo del ecosistema<small>6 módulos + caso clínico 1, con descuento por volumen</small></td><td>$22.500.000</td></tr>
+          <tr><td>La Máquina del Tiempo · casos clínicos 2 y 3 (2027)<small>$9.500.000 por caso</small></td><td>$19.000.000</td></tr>
+          <tr><td>Solventum Racing League 2027<small>Programa, 8 juegos físicos y ecosistema digital</small></td><td>$19.780.000</td></tr>
+          <tr><td>El Expreso de la Salud<small>Ya desarrollado y facturado</small></td><td>Incluido</td></tr>
+          <tr><td>Infraestructura y mantenimiento por 3 años<small>Dominio, hosting, base de datos, soporte y mantenimiento</small></td><td>$8.850.000</td></tr>
+        </table>
+      </div>
+
+      <div class="head" style="margin:clamp(36px,5vw,52px) 0 0">
+        <p class="label">Forma de pago por etapas</p>
+        <p class="lead">Sin anticipos. Como es un acompañamiento de 3 años, la inversión se factura en cuatro etapas, cada una con pago a 30 días.</p>
+      </div>
+      <ul class="pay">
+        <li><span class="pct">30 %</span><span class="when">Mes 1</span><span class="val">$21.039.000</span><small>+ IVA</small></li>
+        <li><span class="pct">30 %</span><span class="when">Mes 3</span><span class="val">$21.039.000</span><small>+ IVA</small></li>
+        <li><span class="pct">20 %</span><span class="when">Mes 10</span><span class="val">$14.026.000</span><small>+ IVA</small></li>
+        <li><span class="pct">20 %</span><span class="when">Mes 12</span><span class="val">$14.026.000</span><small>+ IVA</small></li>
+      </ul>
+
+      <div class="cards-2">
+        <div class="card">
+          <span class="k">Se cotiza aparte</span>
+          <ul class="incl">
+            <li>Copias adicionales de los juegos físicos de Racing League</li>
+            <li>Casos clínicos adicionales de la Máquina del Tiempo ($9.500.000 + IVA cada uno)</li>
+            <li>Impresión de fichas de juego de cada caso nuevo, según su tamaño y forma</li>
+            <li>Nuevas ediciones del Expreso de la Salud con otros contenidos</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="k">A cargo de Solventum</span>
+          <ul class="incl">
+            <li>Dispositivos y modelos anatómicos para la práctica de cada caso</li>
+            <li>Televisores o tablets para los tableros y celulares de los participantes</li>
+            <li>Validación clínica de los casos con sus cirujanos</li>
+            <li>Aprobación de puntajes y reconocimientos de cada trimestre en Racing League</li>
+          </ul>
+        </div>
+      </div>
+      <p class="phase">La metodología, los juegos y el ecosistema son propiedad de Simoné; Solventum recibe la licencia de uso durante la vigencia de la infraestructura.</p>
+    </div>
+  </section>
+</main>
+
+<!-- Decisión del cliente: aceptar (con PDF), pedir ajustes o rechazar. Lógica y estilos en ../../assets/sm-decision.js y .css -->
+<section class="sm-dec" id="decision" data-name="Universo Modo Experto · Solventum" data-pdf="propuesta-simone-solventum-universo-modo-experto.pdf">
+  <noscript><div class="sm-dec-wrap"><h2>¿Cómo seguimos?</h2><p class="sm-dec-lead">Escríbanos a experienciasimone@gmail.com y proyectos@experienciasimone.com para aceptar, pedir ajustes o indicar que la propuesta no fue aprobada. <a href="propuesta-simone-solventum-universo-modo-experto.pdf" download>Descargar la propuesta en PDF</a>.</p></div></noscript>
+</section>
+<script src="../../assets/sm-decision.js" defer></script>
+
+<!-- Datos de la oferta -->
+<style>
+.sm-ficha{border-top:1px solid #CFE6D8;background:#E2F7EA;color:#01332B;font-family:"Lato","Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif}
+.sm-ficha .sm-in{max-width:1080px;margin:0 auto;padding:28px max(20px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;align-items:center;gap:18px 36px}
+.sm-ficha img{height:52px;width:auto;background:#fff;border-radius:8px;padding:6px 10px;display:block}
+.sm-ficha dl{display:flex;flex-wrap:wrap;gap:12px 32px;margin:0}
+.sm-ficha dl > div{min-width:0}
+.sm-ficha dt{font-family:"Montserrat",system-ui,sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#5F7A73;margin:0}
+.sm-ficha dd{margin:2px 0 0;font-family:"Montserrat",system-ui,sans-serif;font-weight:700;font-size:.95rem;font-variant-numeric:tabular-nums}
+.sm-ficha dd small{font-weight:500;color:#5F7A73;font-size:.8rem}
+.sm-ficha a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor}
+.sm-ficha .sm-notas{flex-basis:100%;border-top:1px solid #CFE6D8;padding-top:16px}
+.sm-ficha .sm-notas p.t{font-family:"Montserrat",system-ui,sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#5F7A73;margin:0 0 8px}
+.sm-ficha .sm-notas ul{margin:0;padding-left:1.1em;display:grid;gap:4px;font-size:.88rem;line-height:1.5;max-width:80ch;list-style:disc}
+</style>
+<aside class="sm-ficha" aria-label="Datos de la oferta">
+  <div class="sm-in">
+    <img src="img/logo-simone.png" alt="Simoné · Desarrollo humano a través del arte">
+    <dl>
+      <div><dt>Fecha de emisión</dt><dd>15 de diciembre de 2026</dd></div>
+      <div><dt>NIT</dt><dd>901.838.283-3</dd></div>
+      <div><dt>Teléfono</dt><dd><a href="tel:+573217738039">321 773 8039</a></dd></div>
+      <div><dt>Validez de la oferta</dt><dd>30 días <small>· hasta el 14 de enero de 2027</small></dd></div>
+    </dl>
+    <div class="sm-notas">
+      <p class="t">Notas finales</p>
+      <ul>
+        <li>Somos facturadores electrónicos y responsables de IVA.</li>
+        <li>Nos acogemos a la norma de pagos a 30 días para pymes. De ser necesario, enviamos la carta de certificación Mipyme.</li>
+        <li>Pertenecemos al Régimen Simple de Tributación, por lo que la única retención que deben practicarnos es un reteIVA del 15%.</li>
+      </ul>
+    </div>
+  </div>
+</aside>
+<footer>
+  <div class="wrap">
+    <span>Simoné · Nathalia Velasco</span>
+    <span>nathalia@experienciasimone.com · experienciasimone@gmail.com</span>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var links = document.querySelectorAll('nav.toc a');
+    if (!('IntersectionObserver' in window)) return;
+    var map = {};
+    links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          links.forEach(function (a) { a.classList.remove('on'); });
+          var a = map[e.target.id];
+          if (a) a.classList.add('on');
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    document.querySelectorAll('main section[id]').forEach(function (s) { obs.observe(s); });
+  })();
+</script>
+</body>
+</html>
