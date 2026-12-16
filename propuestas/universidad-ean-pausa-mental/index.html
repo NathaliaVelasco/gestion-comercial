@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>[hidden]{display:none!important}body{margin:0}img{max-width:100%}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
+<title>Universidad EAN · Pausa mental</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Pausa mental · Cotización para la Universidad EAN">
+<meta property="og:description" content="Pintando al ritmo de Jackson Pollock: 2 sesiones de 60 minutos para 80 colaboradores. Simoné.">
+<meta property="og:image" content="https://nathaliavelasco.github.io/gestion-comercial/propuestas/universidad-ean-pausa-mental/img/pollock.jpg">
+<link rel="icon" href="img/simbolo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
+<style>@media print { @page { size: 1280px 1810px; margin: 0; } * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; } }</style>
+<link rel="stylesheet" href="../assets/sm-decision.css">
+<style>.sm-dec { --d-bg:#F7F2E8; --d-card:#FFFDF8; --d-ink:#2E300C; --d-body:#4A4C2E; --d-line:#DCD3BF; --d-okbg:#373A0E; --d-okink:#F7F2E8; --d-okbody:#DCD8BE; --d-btn:#F5A33F; --d-btnink:#2E300C; --d-outline:#8A3200; --d-num:#EFE6D6; --d-numink:#8A3200; }</style>
+</head>
+<body>
+<style>
+/* Layout: una columna editorial que se recorre bajando; los proyectos alternan imagen/texto y la galería de personas cierra con prueba social */
+:root{
+  --bg:#FBFAF6; --surface:#FFFFFF; --ink:#2B2F0C; --muted:#5D5F4A; --line:#E4E1D4;
+  --olive:#353A0E; --rust:#8B3A12; --magenta:#B0247F; --orange:#F2A03D; --tint:#F4EFE3;
+  --on-dark:#FBFAF6;
+  --display:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --body:"Lato",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#17180F; --surface:#202214; --ink:#EEEBDD; --muted:#B5B29C; --line:#34361F;
+  --olive:#C9CF8A; --rust:#E58A5A; --magenta:#E36BB8; --orange:#F5B25E; --tint:#232515; --on-dark:#17180F; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#17180F; --surface:#202214; --ink:#EEEBDD; --muted:#B5B29C; --line:#34361F;
+  --olive:#C9CF8A; --rust:#E58A5A; --magenta:#E36BB8; --orange:#F5B25E; --tint:#232515; --on-dark:#17180F; color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;color:var(--ink)}
+p{margin:0}
+.eyebrow{font-family:var(--display);font-size:.74rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--rust)}
+a{color:var(--rust)}
+a:focus-visible{outline:2px solid var(--magenta);outline-offset:3px}
+
+/* Cabecera */
+header{border-bottom:1px solid var(--line);background:var(--surface)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:18px}
+.logo{height:56px;width:auto;background:#fff;border-radius:6px;padding:4px 8px}
+.meta{font-family:var(--display);font-size:.78rem;color:var(--muted);text-align:right;line-height:1.5}
+.meta strong{color:var(--ink);font-weight:600}
+nav.menu{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.menu .wrap{display:flex;gap:22px;overflow-x:auto;padding-block:12px;scrollbar-width:none}
+nav.menu .wrap::-webkit-scrollbar{display:none}
+nav.menu a{font-family:var(--display);font-size:.8rem;font-weight:600;color:var(--muted);text-decoration:none;white-space:nowrap}
+nav.menu a:hover{color:var(--magenta)}
+section[id]{scroll-margin-top:52px}
+
+/* Portada */
+.hero{padding-block:clamp(48px,8vw,96px) clamp(40px,6vw,72px)}
+.hero h1{font-size:clamp(2.3rem,6vw,4.2rem);font-weight:800;line-height:1.05;letter-spacing:-.02em;max-width:15ch;margin-top:14px}
+.hero h1 em{font-style:normal;color:var(--magenta)}
+.hero .lead{font-size:1.18rem;color:var(--muted);max-width:60ch;margin-top:22px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:28px;padding:0;list-style:none}
+.facts li{font-family:var(--display);font-size:.92rem;color:var(--muted)}
+.facts b{display:block;font-size:1.6rem;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.2}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:44px;border-radius:10px;overflow:hidden}
+.strip img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+
+/* Secciones */
+section{padding-block:clamp(48px,7vw,84px)}
+.band{background:var(--tint)}
+.sec-head{max-width:62ch;margin-bottom:36px}
+.sec-head h2{font-size:clamp(1.6rem,3.6vw,2.4rem);font-weight:700;line-height:1.15;margin-top:10px}
+.sec-head p{color:var(--muted);margin-top:14px}
+
+.why{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,64px);align-items:start}
+.why > *{min-width:0}
+.why p + p{margin-top:16px}
+.signs{list-style:none;padding:0;margin:0;display:grid;gap:4px}
+.signs li{display:flex;gap:14px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.signs b{font-family:var(--display);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--rust);min-width:9.5em}
+
+/* Días */
+.days{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.day{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:clamp(22px,3vw,32px);min-width:0}
+.day .num{font-family:var(--display);font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--magenta)}
+.day .people{font-family:var(--display);font-size:clamp(2rem,5vw,2.8rem);font-weight:800;line-height:1.1;margin-top:6px;font-variant-numeric:tabular-nums}
+.day .people small{font-size:1rem;font-weight:600;color:var(--muted)}
+.day .time{font-family:var(--display);font-weight:600;color:var(--rust);margin-top:4px}
+.day p.combo{margin-top:16px;color:var(--muted);font-size:.95rem}
+.day ul{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px}
+.day ul li{display:flex;gap:10px;align-items:baseline;font-size:.97rem}
+.day ul li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--orange);flex:none;transform:translateY(-1px)}
+
+/* Recorrido de la tarde */
+.agenda{list-style:none;margin:0;padding:0;border-left:3px solid var(--olive);max-width:760px}
+.agenda li{display:grid;grid-template-columns:6.5em 1fr;gap:14px;padding:16px 0 16px 18px;border-bottom:1px solid var(--line)}
+.agenda li:last-child{border-bottom:0}
+.agenda .h{font-family:var(--display);font-variant-numeric:tabular-nums;font-weight:700;font-size:.85rem;color:var(--rust);padding-top:2px}
+.agenda b{font-family:var(--display);font-size:1.02rem;display:block}
+.agenda span.d{color:var(--muted);font-size:.95rem}
+.agenda .th{display:inline-block;font-family:var(--display);font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--magenta);margin-top:6px}
+
+/* Proyectos */
+.exp{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;padding-block:40px;border-top:1px solid var(--line)}
+.exp:first-of-type{border-top:0;padding-top:0}
+.exp > *{min-width:0}
+.exp:nth-child(even) .exp-img{order:2}
+.exp-img{margin:0}
+.exp-img img{width:100%;border-radius:10px;display:block;aspect-ratio:4/3;object-fit:cover}
+.opt{font-family:var(--display);font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--magenta)}
+.exp h3{font-size:clamp(1.5rem,3vw,2rem);font-weight:700;line-height:1.15;margin-top:8px}
+.ref{font-family:var(--display);font-size:.88rem;color:var(--rust);font-weight:600;margin-top:6px}
+.exp p.desc{margin-top:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
+.tags li{font-family:var(--display);font-size:.74rem;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--tint);color:var(--ink);border:1px solid var(--line)}
+
+/* Galería de personas */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(150px,18vw,220px);gap:8px}
+.gallery figure{margin:0;border-radius:10px;overflow:hidden;min-width:0}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block}
+.gallery .w2{grid-column:span 2}
+.gallery .h2{grid-row:span 2}
+.quote{font-family:var(--display);font-size:clamp(1.3rem,3vw,1.9rem);font-weight:700;line-height:1.25;max-width:24ch;margin-top:10px}
+.quote em{font-style:normal;color:var(--magenta)}
+
+/* Incluye */
+.incl{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.incl > div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px;min-width:0}
+.incl h3{font-size:1rem;font-weight:700}
+.incl p{font-size:.93rem;color:var(--muted);margin-top:8px}
+.dot{width:12px;height:12px;border-radius:50%;margin-bottom:14px}
+.bonus{margin-top:16px;display:flex;gap:14px;align-items:center;background:var(--surface);border:1px dashed var(--orange);border-radius:10px;padding:18px 22px}
+.bonus b{font-family:var(--display)}
+.bonus .tagfree{font-family:var(--display);font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--orange);color:#353A0E;border-radius:999px;padding:5px 12px;white-space:nowrap}
+
+/* Inversión */
+.onotes{margin:12px 0 0;padding-left:1.1em;display:grid;gap:6px;font-size:.9rem;color:var(--muted);max-width:75ch}
+.onotes b{color:var(--ink);font-weight:700}
+.opts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.optcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:26px 24px;min-width:0;display:flex;flex-direction:column}
+.optcard.rec{background:var(--olive);color:var(--on-dark);border-color:var(--olive)}
+.otag{font-family:var(--display);font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--magenta)}
+.optcard.rec .otag{color:var(--orange)}
+.odur{font-family:var(--display);font-weight:700;margin-top:10px}
+.odur small{display:block;font-weight:500;opacity:.75;font-size:.85rem}
+.oprice{font-family:var(--display);font-weight:800;font-size:clamp(1.6rem,2.4vw,1.9rem);white-space:nowrap;font-variant-numeric:tabular-nums;display:block;line-height:1.1;margin-top:8px}
+.oprice small{display:block;font-size:.9rem;font-weight:500;opacity:.8;margin-top:2px}
+.optcard ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px;font-size:.94rem;border-top:1px solid color-mix(in srgb,currentColor 18%,transparent);padding-top:16px}
+.optcard li{display:flex;gap:10px;align-items:baseline}
+.optcard li::before{content:"✓";font-weight:700;color:var(--orange)}
+.optcard li.no{opacity:.7}
+.optcard li.no::before{content:"–";color:inherit}
+@media (max-width:1000px){.opts{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.opts{grid-template-columns:1fr}}
+.invest{display:grid;grid-template-columns:1.3fr 1fr;gap:18px;align-items:stretch}
+.invest > *{min-width:0}
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:18px 22px;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+th{font-family:var(--display);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;background:var(--tint)}
+td{font-variant-numeric:tabular-nums}
+td.n{font-family:var(--display);font-weight:700;font-size:1.05rem}
+tr.tot td{background:var(--tint);font-family:var(--display);font-weight:800}
+.price{background:var(--olive);color:var(--on-dark);border-radius:10px;padding:26px 28px;display:flex;flex-direction:column;justify-content:center}
+.price .lbl{color:var(--orange)}
+.price .big{font-family:var(--display);font-weight:800;font-size:clamp(2rem,5vw,2.7rem);font-variant-numeric:tabular-nums;margin-top:6px;display:block;line-height:1.1}
+.price .big small{font-size:1rem;font-weight:500;opacity:.85}
+.price p{font-size:.92rem;opacity:.92;margin-top:10px}
+.note{font-size:.9rem;color:var(--muted);margin-top:16px;max-width:70ch}
+
+/* Mediadora líder */
+.pros{list-style:none;padding:0;margin:0 0 24px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pros li{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px;min-width:0;display:flex;flex-direction:column;gap:4px}
+.pros b{font-family:var(--display);font-size:1.02rem}
+.pros li > span:last-child{font-size:.9rem;color:var(--muted)}
+.lead-card .creds{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:8px 24px;font-size:.93rem}
+.lead-card .creds li{display:flex;gap:10px;align-items:baseline;opacity:.95}
+.lead-card .creds li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--orange);flex:none;transform:translateY(-1px)}
+.lead-card .ph{align-self:start}
+@media (max-width:860px){.pros{grid-template-columns:1fr 1fr}.lead-card .creds{grid-template-columns:1fr}}
+.clients{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.clients li{background:var(--surface);border:1px solid var(--line);border-radius:10px;height:120px;display:flex;align-items:center;justify-content:center;padding:18px 22px;min-width:0}
+.clients img{max-width:100%;max-height:70px;width:auto;height:auto;object-fit:contain;display:block}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .clients img{filter:brightness(2.2)}}
+:root[data-theme="dark"] .clients img{filter:brightness(2.2)}
+@media (max-width:860px){.clients{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){.clients{grid-template-columns:1fr 1fr}.clients li{height:96px;padding:14px}.clients img{max-height:54px}}
+.lead-card{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:var(--olive);color:var(--on-dark);border-radius:14px;padding:clamp(24px,4vw,44px)}
+.lead-card > *{min-width:0}
+.lead-card .ph{width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid var(--orange)}
+.lead-card h3{color:var(--on-dark);font-size:1.5rem;font-weight:700}
+.lead-card .role{font-family:var(--display);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-top:6px;font-weight:600}
+.lead-card p.bio{margin-top:14px;opacity:.92;max-width:62ch}
+.lead-card a{color:var(--orange);font-family:var(--display);font-weight:600;font-size:.92rem;display:inline-block;margin-top:14px}
+
+/* Cierre */
+.next{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px)}
+.next > *{min-width:0}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);font-family:var(--display);font-weight:800;color:var(--magenta);min-width:1.2em}
+.contact{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:26px;align-self:start}
+.contact .mail{font-family:var(--display);font-weight:600;font-size:1.02rem;user-select:all;word-break:break-word;display:block;margin-top:6px}
+.contact .mail + .lbl{margin-top:18px}
+.lbl{font-family:var(--display);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding-block:28px;font-size:.85rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:860px){
+  .why,.exp,.next,.invest{grid-template-columns:1fr}
+  .exp:nth-child(even) .exp-img{order:0}
+  .incl{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:clamp(150px,34vw,240px)}
+}
+@media (max-width:560px){
+  .days{grid-template-columns:1fr}
+  th,td{padding:12px 12px}
+  td{font-size:.92rem}
+  .agenda li{grid-template-columns:1fr;gap:2px}
+  .strip{grid-template-columns:1fr 1fr}
+  .incl{grid-template-columns:1fr}
+  .lead-card{grid-template-columns:1fr}
+  .meta{text-align:left}
+  .signs li{flex-direction:column;gap:2px}
+  .bonus{flex-direction:column;align-items:flex-start}
+}
+.banner{display:block;width:100%;height:clamp(70px,9vw,120px);object-fit:cover;border-radius:10px;margin-top:40px}
+.datos{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0 0}
+.datos > div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 20px;min-width:0}
+.datos dt{font-family:var(--display);font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--rust)}
+.datos dd{margin:6px 0 0;font-size:.95rem}
+.strip2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:40px;border-radius:10px;overflow:hidden}
+.strip2 img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+@media (max-width:860px){.datos{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.datos{grid-template-columns:1fr}.strip2{grid-template-columns:1fr}}
+</style>
+<header>
+  <div class="wrap">
+    <img class="logo" src="img/logo.png" alt="Simoné · Desarrollo humano a través del arte">
+    <div class="meta">Cotización para <strong>Universidad EAN</strong><br>Pausa mental · Emitida el 16 de diciembre de 2026<br>Orden de compra N.° 4000025180</div>
+  </div>
+</header>
+<nav class="menu" aria-label="Secciones">
+  <div class="wrap">
+    <a href="#encuentro">El encuentro</a>
+    <a href="#sesion">La sesión</a>
+    <a href="#incluye">Qué incluye</a>
+    <a href="#clientes">Clientes</a>
+    <a href="#inversion">Inversión</a>
+    <a href="#equipo">Equipo</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+</nav>
+
+<main>
+  <div class="hero wrap">
+    <p class="eyebrow">Programa RESPIRA · Bienestar integral y desconexión consciente</p>
+    <h1>Pintando al ritmo de <em>Jackson Pollock</em></h1>
+    <p class="lead">Una pausa mental de 60 minutos para los colaboradores de la Universidad EAN: respiración, movimiento y pintura expresiva para soltar el cansancio mental y recuperar el foco. Nadie necesita saber pintar: el arte es el canal.</p>
+    <ul class="facts">
+      <li><b>80</b>colaboradores</li>
+      <li><b>2 grupos</b>de 40 personas</li>
+      <li><b>60 min</b>por sesión</li>
+      <li><b>2 horas</b>en total</li>
+    </ul>
+    <img class="banner" src="img/banner.jpg" alt="" aria-hidden="true">
+  </div>
+
+  <section class="band">
+    <div class="wrap why">
+      <div>
+        <p class="eyebrow">Por qué una pausa mental</p>
+        <h2 style="font-size:clamp(1.6rem,3.6vw,2.4rem);font-weight:700;line-height:1.15;margin-top:10px">La mente también necesita descansar para volver a enfocarse.</h2>
+        <p style="margin-top:18px">La hiperconexión, las pantallas y la carga de tareas se acumulan en la mente y en el cuerpo. Sin pausas reales, aparecen el agotamiento, la dispersión y la sensación de no desconectarse nunca.</p>
+        <p>El programa RESPIRA ofrece a la comunidad de colaboradores EANistas herramientas concretas de regulación emocional, prevención del agotamiento mental (<em>burnout</em>) y restauración del foco de atención, usando el arte, la somática y el juego como canales de transformación.</p>
+      </div>
+      <ul class="signs">
+        <li><b>Regulación emocional</b><span>Reconocer el cansancio y darle una salida sana.</span></li>
+        <li><b>Prevención del burnout</b><span>Una pausa consciente frente a la carga cognitiva del día a día.</span></li>
+        <li><b>Foco de atención</b><span>Volver al trabajo con la mente más clara y descansada.</span></li>
+        <li><b>Conexión</b><span>Una experiencia compartida que acerca al equipo.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="encuentro">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">El encuentro grupal</p>
+        <h2>Formas para liberar el cansancio mental</h2>
+        <p>Realizamos el mismo encuentro dos veces, una por grupo, para que cada persona viva la experiencia completa en un grupo de tamaño adecuado.</p>
+      </div>
+      <div class="days">
+        <article class="day">
+          <p class="num">Sesión 1</p>
+          <p class="people">40 <small>personas</small></p>
+          <p class="time">60 minutos</p>
+        </article>
+        <article class="day">
+          <p class="num">Sesión 2</p>
+          <p class="people">40 <small>personas</small></p>
+          <p class="time">60 minutos</p>
+        </article>
+      </div>
+      <dl class="datos">
+        <div><dt>Aforo</dt><dd>80 personas en 2 grupos de 40</dd></div>
+        <div><dt>Duración</dt><dd>60 minutos por sesión · 2 horas en total</dd></div>
+        <div><dt>Espacio</dt><dd>Auditorio, salón o plazoleta de la Universidad EAN</dd></div>
+        <div><dt>Horario</dt><dd>El que defina la Universidad para cada grupo</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band" id="sesion">
+    <div class="wrap">
+      <div class="exp" style="padding-top:0;border-top:0">
+        <figure class="exp-img"><img src="img/pollock.jpg" alt="Pintura de chorreado con capas de azul, negro, gris y amarillo"></figure>
+        <div>
+          <p class="opt">Acción pictórica rítmica</p>
+          <h3>Al estilo <em style="font-style:italic">action painting</em></h3>
+          <p class="ref">Inspirado en Jackson Pollock</p>
+          <p class="desc">Sobre un lienzo, los participantes intervienen la superficie con pintura usando técnicas expresivas al estilo del <em>action painting</em> de Jackson Pollock. La pintura se hace al ritmo de una selección musical con ondas de frecuencia relajante y ritmos que evolucionan, para pasar de la descarga a la calma.</p>
+          <ul class="tags"><li>Cansancio mental</li><li>Respiración consciente</li><li>Movimiento</li><li>Creatividad</li></ul>
+        </div>
+      </div>
+      <div class="sec-head" style="margin-top:56px">
+        <p class="eyebrow">Así transcurren los 60 minutos</p>
+        <h2>De la reflexión a la acción, y de la acción al descanso</h2>
+      </div>
+      <ol class="agenda">
+        <li><span class="h">Inicio</span><div><b>Reflexión guiada</b><span class="d">Una conversación sobre la carga cognitiva, el cansancio mental y el impacto de la hiperconexión en la vida profesional.</span></div></li>
+        <li><span class="h">Activación</span><div><b>Respiración consciente y movimiento</b><span class="d">Un ejercicio práctico y creativo para bajar el ritmo y preparar el cuerpo.</span></div></li>
+        <li><span class="h">Acción</span><div><b>Acción pictórica rítmica</b><span class="d">Pintura expresiva sobre lienzo al estilo de Jackson Pollock, al ritmo de la selección musical.</span></div></li>
+        <li><span class="h">Cierre</span><div><b>Círculo de palabra</b><span class="d">Un momento breve para compartir aprendizajes sobre la importancia del descanso mental.</span></div></li>
+      </ol>
+      <div class="strip2" aria-hidden="true">
+        <img src="img/pintura-piso.jpg" alt="">
+        <img src="img/grupo-obras.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <section id="incluye">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Qué incluye</p>
+        <h2>Ustedes convocan, nosotras nos encargamos del resto</h2>
+      </div>
+      <div class="incl">
+        <div><span class="dot" style="background:var(--magenta)"></span><h3>2 sesiones de 60 minutos</h3><p>Un encuentro grupal para cada grupo de 40 personas.</p></div>
+        <div><span class="dot" style="background:var(--orange)"></span><h3>Mediadores del conocimiento</h3><p>Equipo Simoné que diseña, guía y acompaña cada sesión.</p></div>
+        <div><span class="dot" style="background:var(--rust)"></span><h3>Todos los materiales</h3><p>Lienzos, pinturas y protección para el espacio.</p></div>
+        <div><span class="dot" style="background:var(--olive)"></span><h3>Selección musical</h3><p>Ondas de frecuencia relajante y ritmos evolutivos para la acción pictórica.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="clientes">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Experiencia con empresas</p>
+        <h2>Empresas que han confiado en Simoné</h2>
+        <p>Organizaciones de distintos sectores han vivido con sus equipos nuestras experiencias de desarrollo humano a través del arte.</p>
+      </div>
+      <ul class="clients">
+        <li><img src="img/clientes/fundacion-santa-fe.png" alt="Fundación Santa Fe de Bogotá"></li>
+        <li><img src="img/clientes/bancoldex.png" alt="Bancóldex"></li>
+        <li><img src="img/clientes/roche.png" alt="Laboratorios Roche"></li>
+        <li><img src="img/clientes/nueva-eps.png" alt="Nueva EPS"></li>
+        <li><img src="img/clientes/liceo-de-cervantes.png" alt="Colegio Liceo de Cervantes"></li>
+        <li><img src="img/clientes/imprenta-nacional.png" alt="Imprenta Nacional de Colombia"></li>
+        <li><img src="img/clientes/camara-comercio-cartagena.png" alt="Cámara de Comercio de Cartagena"></li>
+        <li><img src="img/clientes/linktic.png" alt="Linktic"></li>
+        <li><img src="img/clientes/centro-mayor.png" alt="Centro Mayor Centro Comercial"></li>
+        <li><img src="img/clientes/ajover.png" alt="Ajover"></li>
+      </ul>
+    </div>
+  </section>
+
+<!-- Testimonios -->
+<style>
+.sm-testi{padding:0 0 clamp(48px,7vw,80px);font-family:"Lato","Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;color:#2B2F0C}
+.sm-testi .sm-in{max-width:1080px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left,0px))}
+.sm-testi .sm-eb{font-family:"Montserrat",system-ui,sans-serif;font-size:.74rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#8B3A12;margin:0}
+.sm-testi h2{font-family:"Montserrat",system-ui,sans-serif;font-size:clamp(1.5rem,3.2vw,2.1rem);font-weight:700;line-height:1.15;margin:10px 0 28px;color:inherit;text-wrap:balance}
+.sm-testi ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.sm-testi li{background:#fff;border:1px solid #E4E1D4;border-radius:12px;padding:24px;min-width:0;display:flex;flex-direction:column;gap:16px}
+.sm-testi blockquote{margin:0;font-size:1rem;line-height:1.6;position:relative;padding-top:26px}
+.sm-testi blockquote::before{content:"\201C";position:absolute;top:-10px;left:-2px;font-family:Georgia,serif;font-size:3.2rem;line-height:1;color:#B0247F}
+.sm-testi .who{margin-top:auto;font-family:"Montserrat",system-ui,sans-serif;font-size:.86rem;line-height:1.4}
+.sm-testi .who b{display:block;font-weight:700}
+.sm-testi .who span{color:#6A6C55}
+@media (max-width:860px){.sm-testi ul{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.sm-testi ul{grid-template-columns:1fr}}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .sm-testi{color:#EEEBDD}:root:not([data-theme="light"]) .sm-testi .sm-eb{color:#E58A5A}:root:not([data-theme="light"]) .sm-testi li{background:#202214;border-color:#34361F}:root:not([data-theme="light"]) .sm-testi .who span{color:#B5B29C}}
+:root[data-theme="dark"] .sm-testi{color:#EEEBDD}:root[data-theme="dark"] .sm-testi .sm-eb{color:#E58A5A}:root[data-theme="dark"] .sm-testi li{background:#202214;border-color:#34361F}:root[data-theme="dark"] .sm-testi .who span{color:#B5B29C}
+.sm-testi.sm-dark{color:#F2EEE3}.sm-testi.sm-dark .sm-eb{color:#F2A03D}.sm-testi.sm-dark li{background:#14170F;border-color:#2C3020}.sm-testi.sm-dark .who span{color:#B9B6A8}
+</style>
+<section class="sm-testi" id="testimonios" aria-label="Testimonios">
+  <div class="sm-in">
+    <p class="sm-eb">Testimonios</p>
+    <h2>Lo que dicen quienes han vivido la experiencia</h2>
+    <ul>
+      <li><blockquote>En lo personal, aprendí a escucharme con mayor compasión y claridad; y en lo profesional, a liderar desde un lugar más consciente y empático.</blockquote><p class="who"><b>Joaquín Berrocal</b><span>Cámara de Comercio de Cartagena</span></p></li>
+      <li><blockquote>Una experiencia de reflexión, empoderamiento y llamado a sentir de una forma diferente. Nos ayuda a reconocernos, valorar lo que nos rodea y motivarnos para el trabajo en equipo.</blockquote><p class="who"><b>Diana María Álvarez</b><span>Productos Alimenticios Doria</span></p></li>
+      <li><blockquote>Este espacio es un regalo para nuestra vida. Hay que hacer altos en el camino, dejar la prisa y vivir a plenitud.</blockquote><p class="who"><b>Adriana Páez Lizarazo</b><span>Nueva EPS</span></p></li>
+    </ul>
+  </div>
+</section>
+
+  
+
+  <section class="band" id="inversion">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Inversión</p>
+        <h2>Valor de la pausa mental</h2>
+        <p>Dos sesiones de 60 minutos para 80 colaboradores (2 grupos de 40 personas). Corresponde a la orden de compra N.° 4000025180.</p>
+      </div>
+      <div class="invest">
+        <div class="tablebox">
+          <table>
+            <thead><tr><th>Concepto</th><th>Valor</th></tr></thead>
+            <tbody>
+              <tr><td>Pausa mental · Pintando al ritmo de Jackson Pollock<br><small style="color:var(--muted)">2 sesiones de 60 min · 80 personas</small></td><td class="n">$1.550.000</td></tr>
+              <tr><td>Valor antes de IVA</td><td class="n">$1.550.000</td></tr>
+              <tr><td>IVA 19%</td><td class="n">$294.500</td></tr>
+              <tr class="tot"><td>Valor total a facturar</td><td class="n">$1.844.500</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="price">
+          <p class="lbl eyebrow">Valor total a facturar</p>
+          <span class="big">$1.844.500 <small>IVA incluido</small></span>
+          <p>$1.550.000 + IVA 19% ($294.500). Forma de pago: crédito a 30 días, según la orden de compra.</p>
+        </div>
+      </div>
+      <p class="note">Valores en pesos colombianos.</p>
+    </div>
+  </section>
+
+  <section id="equipo">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Quiénes acompañan</p>
+        <h2>Profesionales de las artes, no recreadores</h2>
+        <p>En Simoné no hablamos de talleristas ni de capacitadores: somos mediadores del conocimiento, porque trabajamos bajo el modelo de educación experiencial. Cada experiencia la diseña y la guía un equipo de profesionales formados en las artes y el diseño.</p>
+      </div>
+      <ul class="pros">
+        <li><span class="dot" style="background:var(--magenta)"></span><b>Teatro</b><span>Profesionales en artes escénicas</span></li>
+        <li><span class="dot" style="background:var(--orange)"></span><b>Danza contemporánea</b><span>Cuerpo, movimiento y expresión</span></li>
+        <li><span class="dot" style="background:var(--rust)"></span><b>Diseño industrial</b><span>Pensamiento creativo y construcción</span></li>
+        <li><span class="dot" style="background:var(--olive)"></span><b>Artes plásticas</b><span>Técnica, color y lenguaje visual</span></li>
+      </ul>
+      <div class="lead-card">
+        <img class="ph" src="img/nathalia.jpg" alt="Nathalia Andrea Velasco">
+        <div>
+          <p class="role">Mediadora líder · Directora de Simoné</p>
+          <h3 style="margin-top:6px">Nathalia Andrea Velasco</h3>
+          <p class="bio"><b>15 años de experiencia en educación experiencial.</b> Diseña y guía cada experiencia de Simoné.</p>
+          <ul class="creds">
+            <li>Diseñadora gráfica con estudios en artes plásticas</li>
+            <li>Profesional en estudios sociohumanísticos y gestión cultural</li>
+            <li>Aspirante a la maestría en educación</li>
+            <li>Arteterapeuta en formación</li>
+            <li>Estudios en salud emocional en el trabajo</li>
+            <li>Mentora de procesos de innovación</li>
+          </ul>
+          <a href="https://www.linkedin.com/in/nathalia-andrea-velasco-duarte/" target="_blank" rel="noopener">Ver perfil en LinkedIn →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="wrap next">
+      <div>
+        <p class="eyebrow">Próximos pasos</p>
+        <h2 style="font-size:clamp(1.6rem,3.6vw,2.4rem);font-weight:700;line-height:1.15;margin-top:10px">Preparemos juntos la pausa</h2>
+        <ol class="steps" style="margin-top:24px">
+          <li>Confirmamos la fecha, el horario de cada grupo y el espacio.</li>
+          <li>Preparamos materiales, montaje y selección musical.</li>
+          <li>Realizamos las dos sesiones con el equipo de mediadores.</li>
+        </ol>
+      </div>
+      <div class="contact">
+        <p class="lbl">Escríbenos</p>
+        <span class="mail">nathalia@experienciasimone.com</span>
+        <p class="lbl">También</p>
+        <span class="mail">experienciasimone@gmail.com</span>
+        <p class="lbl">Teléfono</p>
+        <span class="mail">321 773 8039</span>
+      </div>
+    </div>
+  </section>
+</main>
+<!-- Decisión del cliente: aceptar (con PDF), pedir ajustes o rechazar. Lógica y estilos en ../assets/sm-decision.js y .css -->
+<section class="sm-dec" id="decision" data-name="Pausa mental · Universidad EAN" data-pdf="propuesta-simone-universidad-ean-pausa-mental.pdf">
+  <noscript><div class="sm-dec-wrap"><h2>¿Cómo seguimos?</h2><p class="sm-dec-lead">Escríbanos a experienciasimone@gmail.com y proyectos@experienciasimone.com para aceptar, pedir ajustes o indicar que la propuesta no fue aprobada. <a href="propuesta-simone-universidad-ean-pausa-mental.pdf" download>Descargar la propuesta en PDF</a>.</p></div></noscript>
+</section>
+<script src="../assets/sm-decision.js" defer></script>
+
+<!-- Datos de la oferta (fecha de emisión, NIT, teléfono, validez) -->
+<style>
+.sm-ficha{border-top:1px solid rgba(53,58,14,.16);background:#F4EFE3;color:#2B2F0C;font-family:"Lato","Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif}
+.sm-ficha .sm-in{max-width:1080px;margin:0 auto;padding:28px max(20px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;align-items:center;gap:18px 36px}
+.sm-ficha img{height:52px;width:auto;background:#fff;border-radius:8px;padding:6px 10px;display:block}
+.sm-ficha dl{display:flex;flex-wrap:wrap;gap:12px 32px;margin:0}
+.sm-ficha dl > div{min-width:0}
+.sm-ficha dt{font-family:"Montserrat",system-ui,sans-serif;font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#6A6C55;margin:0}
+.sm-ficha dd{margin:2px 0 0;font-family:"Montserrat",system-ui,sans-serif;font-weight:600;font-size:.95rem;font-variant-numeric:tabular-nums}
+.sm-ficha dd small{font-weight:500;color:#6A6C55;font-size:.8rem}
+.sm-ficha a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .sm-ficha{background:#232515;color:#EEEBDD;border-top-color:#34361F}:root:not([data-theme="light"]) .sm-ficha dt,:root:not([data-theme="light"]) .sm-ficha dd small{color:#B5B29C}}
+:root[data-theme="dark"] .sm-ficha{background:#232515;color:#EEEBDD;border-top-color:#34361F}
+:root[data-theme="dark"] .sm-ficha dt,:root[data-theme="dark"] .sm-ficha dd small{color:#B5B29C}
+.sm-ficha .sm-notas{flex-basis:100%;border-top:1px solid rgba(53,58,14,.16);padding-top:16px}
+.sm-ficha .sm-notas p.t{font-family:"Montserrat",system-ui,sans-serif;font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#6A6C55;margin:0 0 8px}
+.sm-ficha .sm-notas ul{margin:0;padding-left:1.1em;display:grid;gap:4px;font-size:.88rem;line-height:1.5;max-width:80ch}
+</style>
+<aside class="sm-ficha" aria-label="Datos de la oferta">
+  <div class="sm-in">
+    <img src="img/logo.png" alt="Simoné · Desarrollo humano a través del arte">
+    <dl>
+      <div><dt>Fecha de emisión</dt><dd>16 de diciembre de 2026</dd></div>
+      <div><dt>NIT</dt><dd>901.838.283-3</dd></div>
+      <div><dt>Teléfono</dt><dd><a href="tel:+573217738039">321 773 8039</a></dd></div>
+      <div><dt>Validez de la oferta</dt><dd>30 días <small>· hasta el 15 de enero de 2027</small></dd></div>
+    </dl>
+    <div class="sm-notas">
+      <p class="t">Notas finales</p>
+      <ul>
+        <li>Somos facturadores electrónicos y responsables de IVA.</li>
+        <li>Nos acogemos a la norma de pagos a 30 días para pymes. De ser necesario, enviamos la carta de certificación Mipyme.</li>
+        <li>Pertenecemos al Régimen Simple de Tributación, por lo que la única retención que deben practicarnos es un reteIVA del 15%.</li>
+      </ul>
+    </div>
+  </div>
+</aside>
+<footer>
+  <div class="wrap"><span>Simoné · Desarrollo humano a través del arte</span><span>Cotización para la Universidad EAN · Diciembre 2026</span></div>
+</footer>
+
+</body>
+</html>
