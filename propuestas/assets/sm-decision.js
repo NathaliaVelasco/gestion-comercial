@@ -1,12 +1,16 @@
 /* "¿Cómo seguimos?" — aceptar, pedir ajustes o marcar la propuesta como no aprobada.
    Las tres opciones se envían de inmediato a Make (escenario "Simoné · A4 Respuestas de propuestas"),
    que registra la respuesta, avisa a experienciasimone@gmail.com y proyectos@experienciasimone.com
-   y le envía una copia al cliente. Si Make no responde, se usa el envío de respaldo (FormSubmit / correo). */
+   y le envía una copia al cliente. Si Make no responde, se usa el envío de respaldo (FormSubmit / correo).
+   Además, todo se registra en el Panel comercial (PANEL): visitas, descargas del PDF y respuestas,
+   y la propuesta muestra su código de cotización. Para abrir una propuesta sin contarla como visita,
+   añada ?yo=1 al enlace una vez en cada navegador (el panel tiene un botón para eso). */
 (function () {
   var TO = ['experienciasimone@gmail.com', 'proyectos@experienciasimone.com'];
   var MAKE = 'https://hook.us2.make.com/6iddtgjt3ujv20ibn3buf8g12x80vwr8';
   var BACKUP = 'https://formsubmit.co/' + TO[0];
   var MAX_MB = 4;
+  var PANEL = 'https://propuestas.experienciasimone.com';   // dirección del panel en el hosting
   var sec = document.getElementById('decision');
   if (!sec) return;
   var NAME = sec.getAttribute('data-name') || 'la propuesta';
@@ -37,7 +41,9 @@
     rechazar: {
       title: 'No aprobada',
       sub: 'Sus comentarios nos ayudan a mejorar y a hacer seguimiento. Nos llegan de inmediato y usted recibe una copia en su correo.',
-      fields: '<label>Motivo y comentarios<textarea name="detalle" required></textarea></label>',
+      fields: '<label>Motivo principal<select name="motivo" required><option value="">Elija una opción</option>' +
+        ['Precio', 'Presupuesto del cliente', 'Tiempos', 'Eligieron otro proveedor', 'Alcance o metodología', 'Proyecto aplazado', 'Otro'].map(function (m) { return '<option>' + m + '</option>'; }).join('') +
+        '</select></label><label>Comentarios<textarea name="detalle" required></textarea></label>',
       subject: 'Propuesta no aprobada · ' + NAME,
       done: 'Gracias. Recibimos sus comentarios y le enviamos una copia a su correo.'
     }
@@ -102,7 +108,7 @@
 
   function collect() {
     var d = { accion: key, propuesta: NAME, url: URL_PROP };
-    ['nombre', 'cargo', 'empresa', 'telefono', 'email', 'detalle', 'oc_numero'].forEach(function (n) {
+    ['nombre', 'cargo', 'empresa', 'telefono', 'email', 'detalle', 'oc_numero', 'motivo'].forEach(function (n) {
       var el = form.querySelector('[name="' + n + '"]'); d[n] = el ? el.value.trim() : '';
     });
     d.tipo_ajuste = [].map.call(form.querySelectorAll('[data-tipo]:checked'), function (c) { return c.value; }).join(', ');
@@ -122,7 +128,91 @@
     });
   }
 
+  /* ---------- Panel comercial ---------- */
+  var YO = false;
+  try {
+    if (/[?&]yo=1\b/.test(location.search)) localStorage.setItem('sm_yo', '1');
+    YO = localStorage.getItem('sm_yo') === '1';
+  } catch (e) {}
+  function toPanel(tipo, d) {
+    if (!PANEL) return;
+    var body = new URLSearchParams();
+    body.append('a', 'evento'); body.append('tipo', tipo); body.append('url', URL_PROP); body.append('propuesta', NAME);
+    Object.keys(d || {}).forEach(function (k) { if (k !== 'oc_base64' && d[k] != null) body.append(k, d[k]); });
+    try { fetch(PANEL + '/api.php', { method: 'POST', mode: 'no-cors', body: body, keepalive: true }).catch(function () {}); } catch (e) {}
+  }
+  if (!YO) {
+    try { if (!sessionStorage.getItem('sm_v:' + URL_PROP)) { sessionStorage.setItem('sm_v:' + URL_PROP, '1'); toPanel('visto'); } } catch (e) { toPanel('visto'); }
+  }
+  // Código de la cotización y pregunta «¿Simoné ya es proveedor registrado?»
+  if (PANEL && window.fetch) fetch(PANEL + '/api.php?a=info&url=' + encodeURIComponent(URL_PROP)).then(function (r) { return r.json(); }).then(function (i) {
+    if (!i || !i.ok) return;
+    var lead = sec.querySelector('.sm-dec-lead');
+    var p = document.createElement('p');
+    p.className = 'sm-dec-lead sm-dec-cod';
+    p.innerHTML = 'Cotización N.º <b>' + i.codigo + '</b> · emitida el ' + i.fecha + ' · vigente hasta el ' + i.vence + '.';
+    lead.parentNode.insertBefore(p, lead.nextSibling);
+    if (!i.abierta) return;
+    var box = document.createElement('div');
+    box.className = 'sm-dec-prov';
+    var grid = sec.querySelector('.sm-dec-grid');
+    grid.parentNode.insertBefore(box, grid);
+    function pintar(estado, enviado) {
+      if (estado === 'enviado') {
+        box.innerHTML = '<p class="sm-dec-prov-q">✓ Solicitud de registro enviada</p><p class="sm-dec-prov-t">' +
+          (enviado ? 'Enviamos a <b>' + enviado + '</b> la solicitud de registro con el RUT, el certificado de Cámara de Comercio y la certificación bancaria de Simoné.'
+                   : 'Recibimos el correo del área de proveedores. Nathalia les enviará hoy la solicitud de registro con nuestros documentos.') + '</p>';
+        return;
+      }
+      if (estado === 'pedido') {
+        box.innerHTML = '<p class="sm-dec-prov-q">✓ Ya enviamos la solicitud de registro al área de proveedores de su empresa.</p>' +
+          '<p class="sm-dec-prov-t">Si necesitan que la enviemos a otra persona, <button type="button" class="sm-dec-link" data-prov="no">escríbanos el correo aquí</button>.</p>';
+        return;
+      }
+      if (estado === 'no') {
+        box.innerHTML = '<p class="sm-dec-prov-q">¿A quién le enviamos la solicitud de registro?</p>' +
+          '<p class="sm-dec-prov-t">Escriba el correo del área de registro de proveedores (Compras). Le enviaremos directamente la solicitud con nuestro RUT, Cámara de Comercio y certificación bancaria.</p>' +
+          '<form class="sm-dec-prov-f"><input name="prov_nombre" placeholder="Nombre del contacto (opcional)" autocomplete="off">' +
+          '<input name="prov_email" type="email" required placeholder="correo@empresa.com">' +
+          '<input name="prov_tel" type="tel" placeholder="Teléfono (opcional)">' +
+          '<button type="submit">Enviar solicitud</button></form><p class="sm-dec-err">Escriba un correo válido.</p>';
+        var f = box.querySelector('form'); f.querySelector('[name=prov_email]').focus();
+        f.addEventListener('submit', function (ev) {
+          ev.preventDefault();
+          var em = f.prov_email.value.trim();
+          if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { box.querySelector('.sm-dec-err').style.display = 'block'; return; }
+          f.querySelector('button').disabled = true;
+          enviar('no', { prov_email: em, prov_nombre: f.prov_nombre.value.trim(), prov_tel: f.prov_tel.value.trim() });
+        });
+        return;
+      }
+      if (estado === 'si') { box.innerHTML = '<p class="sm-dec-prov-q">✓ Simoné ya está registrado como proveedor en su empresa.</p>'; return; }
+      box.innerHTML = '<p class="sm-dec-prov-q">¿Simoné ya está registrado como proveedor en su empresa?</p>' +
+        '<div class="sm-dec-prov-b"><button type="button" data-prov="si">Sí, ya está registrado</button>' +
+        '<button type="button" data-prov="no">No, necesitamos registrarlo</button>' +
+        '<button type="button" data-prov="nose">No estoy seguro</button></div>' +
+        (estado === 'nose' ? '<p class="sm-dec-prov-t">Gracias. Si su área de compras necesita registrarnos, elija «No, necesitamos registrarlo» y les enviamos la solicitud con nuestros documentos.</p>' : '');
+    }
+    function enviar(v, extra) {
+      var body = new URLSearchParams(); body.append('a', 'proveedor'); body.append('url', URL_PROP); body.append('respuesta', v);
+      Object.keys(extra || {}).forEach(function (k) { body.append(k, extra[k]); });
+      fetch(PANEL + '/api.php', { method: 'POST', body: body }).then(function (r) { return r.json(); })
+        .then(function (d) { pintar(v === 'no' ? 'enviado' : v, d && d.enviado); })
+        .catch(function () { pintar(v === 'no' ? 'enviado' : v, false); });
+    }
+    pintar(i.proveedor === 'no' && i.docs ? 'pedido' : i.proveedor);
+    box.addEventListener('click', function (ev) {
+      var b = ev.target.closest('[data-prov]'); if (!b) return;
+      var v = b.getAttribute('data-prov');
+      if (v === 'no') { pintar('no'); return; }
+      [].forEach.call(box.querySelectorAll('button'), function (x) { x.disabled = true; });
+      enviar(v);
+    });
+  }).catch(function () {});
+  sec.addEventListener('click', function (ev) { if (ev.target.closest('.sm-dec-pdf') && !YO) toPanel('pdf'); });
+
   function toMake(d) {
+    toPanel(key, d);
     var body = new URLSearchParams();
     Object.keys(d).forEach(function (k) { body.append(k, d[k] == null ? '' : d[k]); });
     // no-cors: el navegador entrega el formulario a Make sin esperar permisos de lectura de la respuesta.

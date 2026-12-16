@@ -45,3 +45,19 @@
 @media (max-width:520px) { .sm-dec-row { grid-template-columns:1fr; } }
 @media print { .sm-dec, .sm-dec-modal { display:none !important; } }
 .sm-dec-done { margin:18px 0 0; padding:14px 18px; border-radius:12px; background:var(--d-okbg); color:var(--d-okink); font-weight:700; font-size:15px; max-width:68ch; }
+
+/* Panel comercial: código de la cotización y pregunta de proveedor registrado */
+.sm-dec-cod { margin-top:10px; font-size:14px; }
+.sm-dec-prov { margin-top:22px; padding:18px 22px; border:1px dashed var(--d-line); border-radius:16px; background:var(--d-card); display:flex; flex-direction:column; gap:10px; }
+.sm-dec-prov-q { margin:0; font-weight:700; color:var(--d-ink); font-size:16px; }
+.sm-dec-prov-t { margin:0; color:var(--d-body); font-size:15px; line-height:1.55; }
+.sm-dec-prov-t a { color:var(--d-outline); font-weight:700; }
+.sm-dec-prov-b { display:flex; flex-wrap:wrap; gap:8px; }
+.sm-dec-prov-b button { font:inherit; font-size:14px; font-weight:700; padding:9px 16px; border-radius:999px; border:1.5px solid var(--d-outline); background:transparent; color:var(--d-outline); cursor:pointer; }
+.sm-dec-prov-b button:hover { background:var(--d-outline); color:var(--d-card); }
+.sm-dec-prov-b button:disabled { opacity:.5; cursor:wait; }
+.sm-dec-prov-f { display:grid; grid-template-columns:1fr 1.3fr .9fr auto; gap:8px; }
+.sm-dec-prov-f input { box-sizing:border-box; width:100%; min-width:0; font:inherit; font-size:15px; padding:10px 12px; border-radius:10px; border:1px solid var(--d-line); background:var(--d-bg); color:var(--d-ink); }
+.sm-dec-prov-f button { font:inherit; font-size:14px; font-weight:700; padding:10px 18px; border-radius:999px; border:1.5px solid var(--d-btn); background:var(--d-btn); color:var(--d-btnink); cursor:pointer; }
+.sm-dec-link { font:inherit; background:none; border:0; padding:0; color:var(--d-outline); font-weight:700; text-decoration:underline; cursor:pointer; }
+@media (max-width:760px){ .sm-dec-prov-f { grid-template-columns:1fr; } }
