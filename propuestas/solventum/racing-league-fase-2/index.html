@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Racing League · Fase 2 · Solventum</title>
+<meta name="description" content="Cotización de Simoné para Solventum: Racing League · Fase 2 · Solventum, $5.000.000 + IVA.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+<style>
+  /* Universo Modo Experto: identidad Solventum en su versión clara (fondos menta y blancos, Deep Teal para el texto, Malachite como acento)
+     para distinguirla de las cotizaciones oscuras de cada juego. Una sola apariencia clara por decisión. */
+  :root {
+    --bg: #F3FAF5;
+    --card: #FFFFFF;
+    --mint: #E2F7EA;
+    --mint-2: #CDF1DA;
+    --teal: #01332B;
+    --teal-2: #0B4A3F;
+    --body: #35524B;
+    --muted: #5F7A73;
+    --green: #05DD4D;
+    --green-ink: #047A2E;
+    --line: #CFE6D8;
+    --text: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+    --wrap: 1120px;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--bg); color: var(--teal); font-family: var(--text); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  img { max-width: 100%; display: block; }
+  h1, h2, h3, p, ul, ol { margin: 0; }
+  h1, h2, h3 { text-wrap: balance; }
+  ul, ol { padding: 0; list-style: none; }
+  sup { font-size: .55em; vertical-align: super; line-height: 0; }
+  a { color: var(--green-ink); }
+
+  .wrap { max-width: var(--wrap); margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  main section { padding-block: clamp(56px, 8vw, 100px); scroll-margin-top: 56px; border-top: 1px solid var(--line); }
+  .label { font-size: 12px; font-weight: 700; letter-spacing: .24em; text-transform: uppercase; color: var(--green-ink); }
+  .h2 { font-weight: 800; font-size: clamp(27px, 3.8vw, 42px); line-height: 1.12; letter-spacing: -.01em; }
+  .lead { font-size: clamp(17px, 1.8vw, 20px); color: var(--body); max-width: 64ch; }
+  .head { display: flex; flex-direction: column; gap: 14px; margin-bottom: clamp(28px, 4vw, 44px); }
+  .num { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 50%; background: var(--green); color: var(--teal); font-weight: 800; font-size: 15px; }
+
+  /* Marca */
+  .brandbar { background: #fff; border-bottom: 1px solid var(--line); }
+  .brandbar .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding-block: 16px; }
+  .logo { width: clamp(160px, 19vw, 220px); height: auto; }
+  .for { font-size: 14px; color: var(--muted); }
+  .for b { color: var(--teal); font-weight: 600; }
+
+  /* Hero */
+  .hero { background: linear-gradient(160deg, var(--mint) 0%, var(--bg) 55%, #fff 100%); padding-block: clamp(44px, 7vw, 90px); }
+  .hero .wrap { display: flex; flex-direction: column; gap: clamp(28px, 4vw, 48px); }
+  .hero h1 { font-weight: 800; font-size: clamp(42px, 8vw, 92px); line-height: .98; letter-spacing: -.02em; }
+  .hero h1 span { color: var(--green-ink); }
+  .hero .lead { font-size: clamp(18px, 2.1vw, 23px); color: var(--teal-2); max-width: 48ch; }
+  .facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  .fact { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 4px; }
+  .fact strong { font-weight: 800; font-size: clamp(24px, 3vw, 36px); color: var(--teal); line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .fact span { font-size: 13px; color: var(--muted); line-height: 1.35; }
+
+  /* Nav */
+  nav.toc { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line); backdrop-filter: blur(6px); }
+  nav.toc .wrap { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+  nav.toc .wrap::-webkit-scrollbar { display: none; }
+  nav.toc a { flex: none; color: var(--muted); text-decoration: none; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 15px 12px; border-bottom: 3px solid transparent; }
+  nav.toc a:hover, nav.toc a.on { color: var(--teal); border-bottom-color: var(--green); }
+
+  /* Mapa del universo */
+  .uni { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .uni li { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+  .uni li.home { background: var(--teal); color: #fff; border-color: var(--teal); }
+  .uni li.home .dom { color: var(--green); }
+  .uni li.home p { color: #CFE6DE; }
+  .uni .dom { font-weight: 700; font-size: 14px; color: var(--green-ink); overflow-wrap: anywhere; }
+  .uni h3 { font-size: 19px; font-weight: 800; line-height: 1.25; }
+  .uni p { font-size: 15px; color: var(--body); }
+  .uni .tag { margin-top: auto; align-self: flex-start; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; background: var(--mint); color: var(--teal-2); padding: 5px 10px; border-radius: 999px; }
+  .uni li.home .tag { background: rgba(255,255,255,.12); color: #fff; }
+
+  /* Bloques de sección */
+  .sec-title { display: flex; align-items: center; gap: 14px; }
+  .split { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 48px); align-items: start; }
+  .text { display: flex; flex-direction: column; gap: 16px; color: var(--body); }
+  .text b { color: var(--teal); }
+  .pic { border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: #fff; }
+  .pic img { width: 100%; height: auto; }
+  .pics { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 24px; }
+  .pics img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 14px; border: 1px solid var(--line); }
+  .pics.full img { aspect-ratio: auto; height: auto; }
+
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: clamp(22px, 3vw, 30px); display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+  .card .k { font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--green-ink); }
+  .card h3 { font-size: 20px; font-weight: 800; line-height: 1.25; }
+  .card p { font-size: 15px; color: var(--body); }
+  .amount { font-weight: 800; font-size: clamp(28px, 3.6vw, 40px); line-height: 1.05; font-variant-numeric: tabular-nums; }
+  .amount small { font-size: 14px; font-weight: 600; color: var(--muted); }
+  .cards-2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; margin-top: 28px; }
+
+  .incl li { position: relative; padding: 9px 0 9px 26px; border-bottom: 1px solid var(--line); font-size: 15px; color: var(--body); }
+  .incl li:last-child { border-bottom: 0; }
+  .incl li::before { content: ""; position: absolute; left: 2px; top: 16px; width: 10px; height: 10px; border-radius: 3px; background: var(--green); transform: rotate(45deg); }
+  .incl b { color: var(--teal); }
+  .breakdown { display: grid; gap: 0; }
+  .breakdown div { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+  .breakdown dt { color: var(--body); }
+  .breakdown dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .strike { text-decoration: line-through; color: var(--muted); font-weight: 600; }
+  .note { font-size: 14px; color: var(--body); background: var(--mint); border-radius: 12px; padding: 14px 16px; }
+  .note b { color: var(--teal); }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chips span { font-size: 14px; font-weight: 600; color: var(--teal); background: #fff; border: 1px solid var(--line); padding: 7px 13px; border-radius: 999px; }
+  .chips span b { color: var(--green-ink); }
+
+  .racing-banner { border-radius: 18px; overflow: hidden; border: 1px solid var(--line); margin-bottom: 28px; }
+  .doc-link { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; font-weight: 700; font-size: 15px; color: var(--teal); background: var(--green); padding: 11px 18px; border-radius: 999px; text-decoration: none; }
+  .doc-link:hover { background: #2BE86A; }
+
+  /* Datos */
+  .data { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .data li { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; display: flex; flex-direction: column; gap: 8px; }
+  .data h3 { font-size: 17px; font-weight: 800; }
+  .data p { font-size: 15px; color: var(--body); }
+
+  /* Inversión */
+  .total { background: var(--teal); color: #fff; border-radius: 20px; padding: clamp(26px, 4vw, 40px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(20px, 4vw, 48px); align-items: center; }
+  .total .big { font-weight: 800; font-size: clamp(36px, 5vw, 58px); line-height: 1; color: var(--green); font-variant-numeric: tabular-nums; }
+  .total .cur { display: block; margin-top: 10px; font-size: 15px; color: #CFE6DE; }
+  .total table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .total td { padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,.16); vertical-align: top; }
+  .total td:last-child { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; padding-left: 12px; }
+  .total td small { display: block; color: #A9C9BF; font-size: 13px; }
+  .total tr:last-child td { border-bottom: 0; }
+
+  .pay { margin-top: 28px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  .pay li { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 4px; }
+  .pay .pct { font-weight: 800; font-size: 30px; color: var(--green-ink); line-height: 1; }
+  .pay .when { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  .pay .val { font-weight: 800; font-size: 19px; font-variant-numeric: tabular-nums; }
+  .pay small { font-size: 13px; color: var(--muted); }
+  .phase { margin-top: 24px; font-size: 14px; color: var(--muted); max-width: 90ch; }
+
+  footer { border-top: 1px solid var(--line); padding-block: 28px; font-size: 13px; color: var(--muted); background: #fff; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+  @media (max-width: 960px) {
+    .uni, .pay { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .data { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 760px) {
+    .split, .cards-2, .total { grid-template-columns: 1fr; }
+    .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 520px) {
+    .uni, .pay, .pics { grid-template-columns: 1fr; }
+  }
+</style>
+<link rel="stylesheet" href="../../assets/sm-decision.css">
+<style>.sm-dec { --d-bg:#F3FAF5; --d-card:#FFFFFF; --d-ink:#01332B; --d-body:#35524B; --d-line:#CFE6D8; --d-okbg:#01332B; --d-okink:#FFFFFF; --d-okbody:#CFE6DE; --d-btn:#05DD4D; --d-btnink:#01332B; --d-outline:#047A2E; --d-num:#E2F7EA; --d-numink:#047A2E; }</style>
+<style>
+  .inv { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); border-radius:18px; overflow:hidden; font-size:16px; }
+  .inv th, .inv td { padding:14px 18px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top; }
+  .inv th { font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); background:var(--mint); }
+  .inv td.n, .inv th.n { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .inv td small { display:block; color:var(--muted); font-size:13px; margin-top:4px; }
+  .inv tr.sub td { font-weight:600; }
+  .inv tr.tot td { background:var(--teal); color:#fff; font-weight:800; font-size:18px; border-bottom:0; }
+  .inv tr.tot td.n { color:var(--green); }
+  .meta-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-top:20px; }
+  .meta-grid div { background:#fff; border:1px solid var(--line); border-radius:14px; padding:16px 18px; }
+  .meta-grid dt { font-size:12px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
+  .meta-grid dd { margin:4px 0 0; font-weight:700; font-size:16px; }
+  @media (max-width:760px){ .meta-grid{grid-template-columns:1fr;} .inv th, .inv td{padding:12px;} }
+</style>
+</head>
+<body>
+
+<div class="brandbar">
+  <div class="wrap">
+    <img class="logo" src="img/logo-simone.png" alt="Simoné · Desarrollo humano a través del arte">
+    <p class="for">Cotización para <b>María Paula Ramos · Solventum</b> · Diciembre 2026</p>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div style="display:flex;flex-direction:column;gap:18px">
+      <p class="label">Cotización · Universo Modo Experto</p>
+      <h1>Racing League <span>Fase 2</span></h1>
+      <p class="lead">Diseño de los juegos físicos del primer trimestre y puesta en marcha de la inscripción digital de la temporada en racing.modoexperto.com.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="alcance">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">Alcance</p>
+        <h2 class="h2">Juegos del trimestre 1 e inscripción en la parrilla</h2>
+      </div>
+      <div class="split">
+        <div class="card">
+          <span class="k">Incluye</span>
+          <ul class="incl">
+            <li><b>Diseño de los 2 juegos físicos del trimestre 1,</b> uno por campeonato: Naipes del Portafolio (Distribuidores) y Tarjetas de Pretemporada (Equipo Solventum)</li>
+            <li><b>Inscripción en la parrilla</b> en racing.modoexperto.com</li>
+            <li><b>Garaje</b> con auto personalizable y constructor de logo por escudería</li>
+            <li><b>Pruebas</b> de la inscripción con Solventum antes del lanzamiento</li>
+          </ul>
+        </div>
+        <div class="pic"><img src="img/racing-juegos.jpg" alt="Los juegos físicos de la temporada, uno por trimestre en cada campeonato"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="inversion">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">Inversión</p>
+        <h2 class="h2">Valor de la cotización</h2>
+      </div>
+      <table class="inv">
+        <thead><tr><th>Concepto</th><th class="n">Cant.</th><th class="n">Valor</th></tr></thead>
+        <tbody>
+          <tr><td>Solventum Racing League 2027 · Fase 2<small>Diseño de los juegos físicos del trimestre 1 e inscripción digital (parrilla y garaje)</small></td><td class="n">1</td><td class="n">$5.000.000</td></tr>
+          <tr class="sub"><td colspan="2">Subtotal</td><td class="n">$5.000.000</td></tr>
+          <tr><td colspan="2">IVA 19 %</td><td class="n">$950.000</td></tr>
+          <tr class="tot"><td colspan="2">Total</td><td class="n">$5.950.000</td></tr>
+        </tbody>
+      </table>
+      <dl class="meta-grid">
+        <div><dt>Medio de pago</dt><dd>Orden de compra 2026</dd></div>
+        <div><dt>Facturación</dt><dd>Diciembre de 2026</dd></div>
+        <div><dt>Pago</dt><dd>A 30 días de la factura</dd></div>
+      </dl>
+      <p class="note" style="margin-top:20px"><b>Abono al Universo Modo Experto.</b> Este valor hace parte de Solventum Racing League 2027 ($19.780.000 + IVA) dentro de la propuesta Universo Modo Experto ($70.130.000 + IVA) y se descuenta de ese total. Con las fases 1 y 2 se abonan $15.000.000 en 2026; el saldo de Racing League ($4.780.000) y las demás secciones se facturan en 2027.</p>
+    </div>
+  </section>
+</main>
+
+<!-- Empresas que han confiado en Simoné -->
+<style>
+.sm-clientes{padding:clamp(48px,7vw,80px) 0;font-family:"Lato","Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;color:#01332B;background:#fff;border-top:1px solid #CFE6D8}
+.sm-clientes .sm-in{max-width:1080px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left,0px))}
+.sm-clientes .sm-eb{font-family:"Montserrat",system-ui,sans-serif;font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#047A2E;margin:0}
+.sm-clientes h2{font-family:"Montserrat",system-ui,sans-serif;font-size:clamp(1.6rem,3.6vw,2.3rem);font-weight:800;line-height:1.15;margin:10px 0 0;color:inherit;text-wrap:balance}
+.sm-clientes .sm-lead{color:#35524B;margin:14px 0 32px;max-width:62ch;line-height:1.6}
+.sm-clientes ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.sm-clientes li{background:#fff;border:1px solid #CFE6D8;border-radius:10px;height:120px;display:flex;align-items:center;justify-content:center;padding:18px 22px;min-width:0}
+.sm-clientes img{max-width:100%;max-height:70px;width:auto;height:auto;object-fit:contain;display:block}
+@media (max-width:860px){.sm-clientes ul{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){.sm-clientes ul{grid-template-columns:1fr 1fr}.sm-clientes li{height:96px;padding:14px}.sm-clientes img{max-height:54px}}
+</style>
+<section class="sm-clientes" id="clientes" aria-label="Empresas que han confiado en Simoné">
+  <div class="sm-in">
+    <p class="sm-eb">Experiencia con empresas</p>
+    <h2>Empresas que han confiado en Simoné</h2>
+    <p class="sm-lead">Organizaciones de distintos sectores han vivido con sus equipos nuestras experiencias de desarrollo humano a través del arte.</p>
+    <ul>
+      <li><img src="../../clientes-simone/bancoldex.png" alt="Bancóldex"></li>
+      <li><img src="../../clientes-simone/nueva-eps.png" alt="Nueva EPS"></li>
+      <li><img src="../../clientes-simone/fundacion-santa-fe.png" alt="Fundación Santa Fe de Bogotá"></li>
+      <li><img src="../../clientes-simone/imprenta-nacional.png" alt="Imprenta Nacional de Colombia"></li>
+      <li><img src="../../clientes-simone/camara-comercio-cartagena.png" alt="Cámara de Comercio de Cartagena · Tejiendo Progreso en Bolívar"></li>
+      <li><img src="../../clientes-simone/centro-mayor.png" alt="Centro Mayor Centro Comercial"></li>
+      <li><img src="../../clientes-simone/cavipetrol.png" alt="Cavipetrol"></li>
+      <li><img src="../../clientes-simone/ajover.png" alt="Ajover"></li>
+      <li><img src="../../clientes-simone/tecna.png" alt="Tecna"></li>
+      <li><img src="../../clientes-simone/roche.png" alt="Roche"></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Decisión del cliente: aceptar (con PDF), pedir ajustes o rechazar. Lógica y estilos en ../../assets/sm-decision.js y .css -->
+<section class="sm-dec" id="decision" data-name="Racing League · Fase 2 · Solventum" data-pdf="cotizacion-simone-solventum-racing-league-fase-2.pdf">
+  <noscript><div class="sm-dec-wrap"><h2>¿Cómo seguimos?</h2><p class="sm-dec-lead">Escríbanos a experienciasimone@gmail.com y proyectos@experienciasimone.com para aceptar, pedir ajustes o indicar que la cotización no fue aprobada. <a href="cotizacion-simone-solventum-racing-league-fase-2.pdf" download>Descargar la cotización en PDF</a>.</p></div></noscript>
+</section>
+<script src="../../assets/sm-decision.js" defer></script>
+
+<!-- Datos de la oferta -->
+<style>
+.sm-ficha{border-top:1px solid #CFE6D8;background:#E2F7EA;color:#01332B;font-family:"Lato","Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif}
+.sm-ficha .sm-in{max-width:1080px;margin:0 auto;padding:28px max(20px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;align-items:center;gap:18px 36px}
+.sm-ficha img{height:52px;width:auto;background:#fff;border-radius:8px;padding:6px 10px;display:block}
+.sm-ficha dl{display:flex;flex-wrap:wrap;gap:12px 32px;margin:0}
+.sm-ficha dl > div{min-width:0}
+.sm-ficha dt{font-family:"Montserrat",system-ui,sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#5F7A73;margin:0}
+.sm-ficha dd{margin:2px 0 0;font-family:"Montserrat",system-ui,sans-serif;font-weight:700;font-size:.95rem;font-variant-numeric:tabular-nums}
+.sm-ficha dd small{font-weight:500;color:#5F7A73;font-size:.8rem}
+.sm-ficha a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor}
+.sm-ficha .sm-notas{flex-basis:100%;border-top:1px solid #CFE6D8;padding-top:16px}
+.sm-ficha .sm-notas p.t{font-family:"Montserrat",system-ui,sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#5F7A73;margin:0 0 8px}
+.sm-ficha .sm-notas ul{margin:0;padding-left:1.1em;display:grid;gap:4px;font-size:.88rem;line-height:1.5;max-width:80ch;list-style:disc}
+</style>
+<aside class="sm-ficha" aria-label="Datos de la oferta">
+  <div class="sm-in">
+    <img src="img/logo-simone.png" alt="Simoné · Desarrollo humano a través del arte">
+    <dl>
+      <div><dt>Fecha de emisión</dt><dd>17 de diciembre de 2026</dd></div>
+      <div><dt>NIT</dt><dd>901.838.283-3</dd></div>
+      <div><dt>Teléfono</dt><dd><a href="tel:+573217738039">321 773 8039</a></dd></div>
+      <div><dt>Validez de la oferta</dt><dd>30 días <small>· hasta el 16 de enero de 2027</small></dd></div>
+    </dl>
+    <div class="sm-notas">
+      <p class="t">Notas finales</p>
+      <ul>
+        <li>Somos facturadores electrónicos y responsables de IVA.</li>
+        <li>Nos acogemos a la norma de pagos a 30 días para pymes. De ser necesario, enviamos la carta de certificación Mipyme.</li>
+        <li>Pertenecemos al Régimen Simple de Tributación, por lo que la única retención que deben practicarnos es un reteIVA del 15%.</li>
+      </ul>
+    </div>
+  </div>
+</aside>
+<footer>
+  <div class="wrap">
+    <span>Simoné · Nathalia Velasco</span>
+    <span>nathalia@experienciasimone.com · experienciasimone@gmail.com</span>
+  </div>
+</footer>
+</body>
+</html>
