@@ -1,0 +1,25 @@
+PALETA SIMONÉ
+
+Colores principales
+Verde bosque: #484D12  RGB (72, 77, 18)  CMYK (6, 0, 77, 70)
+Verde oliva: #717827  RGB (113, 120, 39)  CMYK (6, 0, 68, 53)
+Verde hoja: #8C9438  RGB (140, 148, 56)  CMYK (5, 0, 62, 42)
+Verde brote: #ABB358  RGB (171, 179, 88)  CMYK (4, 0, 51, 30)
+
+Colores secundarios, los del corazón
+Terracota: #8C3300  RGB (140, 51, 0)  CMYK (0, 64, 100, 45)
+Magenta: #C21688  RGB (194, 22, 136)  CMYK (0, 89, 30, 24)
+Naranja: #F5A33A  RGB (245, 163, 58)  CMYK (0, 33, 76, 4)
+
+Colores complementarios
+Crema: #EDD79C  RGB (237, 215, 156)  CMYK (0, 9, 34, 7)
+Arena: #DDC581  RGB (221, 197, 129)  CMYK (0, 11, 42, 13)
+Ocre claro: #C7AF6D  RGB (199, 175, 109)  CMYK (0, 12, 45, 22)
+Ocre: #9C864B  RGB (156, 134, 75)  CMYK (0, 14, 52, 39)
+Tierra: #9E6B3C  RGB (158, 107, 60)  CMYK (0, 32, 62, 38)
+
+Logo
+Verde del nombre: #373B0B  RGB (55, 59, 11)  CMYK (7, 0, 81, 77)
+Terracota del descriptor: #8C3300  RGB (140, 51, 0)  CMYK (0, 64, 100, 45)
+
+Los valores CMYK son una conversión de referencia. Antes de imprimir en volumen, pide prueba de color.
